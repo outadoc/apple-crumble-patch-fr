@@ -372,7 +372,7 @@ msgstr "C’est Millie qui s’est mise à tirer partout !"
 #: act1/ACT1_cutscene_discoball.txt:41
 msgctxt "ACT1_cutscene_discoball_MOM_08"
 msgid "That was a unique handmade disco ball I picked up in Barcelona!!"
-msgstr "C’était une boule à facettes artisanale unique, que j’avais ramenée de Barcelone !!"
+msgstr "C’était une boule à facettes artisanale unique, que j’avais ramenée de Barcelona !!"
 
 #. Jess (Angry)
 #. Cutscene, section START
@@ -477,7 +477,7 @@ msgstr "…….."
 #: act1/ACT1_cutscene_discoball.txt:93
 msgctxt "ACT1_cutscene_discoball_JES_23"
 msgid "I'm 25 years old, I can't believe this...."
-msgstr "J’ai 25 ans, je n’arrive pas à y croire...."
+msgstr "J’ai 25 ans, j’arrive pas à y croire...."
 
 #. Mom (Angry)
 #. Cutscene, section START
@@ -1192,7 +1192,7 @@ msgstr "Salle de sport"
 #: act1/ACT1_hannah_options.txt:21
 msgctxt "ACT1_hannah_options_START_option_3"
 msgid "Golden Syrup"
-msgstr "Golden syrup"
+msgstr "Sirop d’or"
 
 #. Choice option
 #. Cutscene, section START
@@ -1255,7 +1255,7 @@ msgstr "Pas maintenant, Jess, j’ai trop de paperasse à faire."
 #: act1/ACT1_hannah_options.txt:61
 msgctxt "ACT1_hannah_options_JES_07"
 msgid "Can you believe it?!"
-msgstr "Tu y crois, toi ?!"
+msgstr "T’y crois, toi ?!"
 
 #. Jess (Surprised)
 #. Cutscene, section GYM
@@ -1291,7 +1291,7 @@ msgstr "......."
 #: act1/ACT1_hannah_options.txt:71
 msgctxt "ACT1_hannah_options_JES_12"
 msgid "_Well, she could just tidy it up..."
-msgstr "_Bah, elle n’a qu’à ranger…"
+msgstr "_Bah, elle a qu’à ranger…"
 
 #. Jess (Angry)
 #. Cutscene, section BIRTHDAY
@@ -2547,7 +2547,7 @@ msgstr "Salle de sport"
 #: act1/ACT1_millie_options.txt:21
 msgctxt "ACT1_millie_options_START_option_3"
 msgid "Golden Syrup"
-msgstr "Golden syrup"
+msgstr "Sirop d’or"
 
 #. Choice option
 #. Cutscene, section START
@@ -2884,7 +2884,7 @@ msgstr "Anniversaire de Maman"
 #: act1/ACT1_mom_options.txt:23
 msgctxt "ACT1_mom_options_START_option_4"
 msgid "Golden Syrup"
-msgstr "Golden syrup"
+msgstr "Sirop d’or"
 
 #. Choice option
 #. Cutscene, section START
@@ -3915,7 +3915,7 @@ msgstr "Pistolet"
 #: act1/ACT1_uncle_options.txt:21
 msgctxt "ACT1_uncle_options_START_option_3"
 msgid "Golden Syrup"
-msgstr "Golden syrup"
+msgstr "Sirop d’or"
 
 #. Choice option
 #. Cutscene, section START
@@ -3978,7 +3978,7 @@ msgstr "C’est ton casque ?"
 #: act1/ACT1_uncle_options.txt:65
 msgctxt "ACT1_uncle_options_UNC_08"
 msgid "Hah, that's right!"
-msgstr "Ha, exactement !"
+msgstr "Ha, hé ouais !"
 
 #. Uncle (Happy)
 #. Cutscene, section HELMET

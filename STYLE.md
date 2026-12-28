@@ -52,7 +52,7 @@ instructions, the family plays along, and Millie bakes the apple crumble.
 | shed | cabane (du jardin) |
 | owls | chouettes |
 | air pistol | pistolet à air comprimé |
-| golden syrup | golden syrup |
+| golden syrup | sirop d’or |
 | will | testament |
 | USB stick | clé USB |
 | disco ball | boule à facettes |

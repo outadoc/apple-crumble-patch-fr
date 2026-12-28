@@ -651,7 +651,7 @@ msgstr "Il doit y avoir d’autres indices sur ce qui se passe."
 
 msgctxt "Quest.Act3.BdayCake.Recipe"
 msgid "find golden syrup cake recipe"
-msgstr "trouver la recette du gâteau au golden syrup"
+msgstr "trouver la recette du gâteau au sirop d’or"
 
 msgctxt "Quest.Act3.BdayCake.Recipe.Desc"
 msgid "I need to find Grandma's recipe book."
@@ -663,7 +663,7 @@ msgstr "faire un gâteau d’anniversaire pour Mamie"
 
 msgctxt "Quest.Act3.BdayCake.Ingredients.Desc"
 msgid "I need to make the best golden syrup cake for Grandma."
-msgstr "Il faut que je fasse le meilleur gâteau au golden syrup pour Mamie."
+msgstr "Il faut que je fasse le meilleur gâteau au sirop d’or pour Mamie."
 
 msgctxt "Quest.Act3.BdayCake.AppleCrumble"
 msgid "throw away apple crumble"
@@ -827,7 +827,7 @@ msgstr "L’ingrédient de base de tout bon gâteau."
 
 msgctxt "Items.GoldenSyrup"
 msgid "Golden Syrup"
-msgstr "Golden syrup"
+msgstr "Sirop d’or"
 
 msgctxt "Items.GoldenSyrup.Desc"
 msgid "A sticky delight."
@@ -1107,7 +1107,7 @@ msgstr "Farine"
 
 msgctxt "Object.Kitchen.GoldenSyrup"
 msgid "Golden Syrup"
-msgstr "Golden syrup"
+msgstr "Sirop d’or"
 
 msgctxt "Object.Kitchen.MixingBowl"
 msgid "Mixing Bowl"
@@ -1287,7 +1287,7 @@ msgstr "virement bancaire"
 
 msgctxt "Quiz.Title"
 msgid "Evaluation Test"
-msgstr "Test d’évaluation"
+msgstr "Évaluation"
 
 msgctxt "Quiz.Author"
 msgid "by Dr. Matthew Goodwin"
@@ -1765,7 +1765,7 @@ msgstr "Terminer le jeu."
 
 msgctxt "EndStatScreen.Title"
 msgid "Evaluation Test Results"
-msgstr "Résultats du test d’évaluation"
+msgstr "Résultats de l’évaluation"
 
 msgctxt "EndStatScreen.Q1"
 msgid "Who do you think you can trust the least?"

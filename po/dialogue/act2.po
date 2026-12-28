@@ -1045,7 +1045,7 @@ msgstr "Maman a changé le mot de passe et ne veut pas me le donner."
 #: act2/ACT2_garden_hannah_wifi_eastereggs.txt:27
 msgctxt "ACT2_garden_hannah_wifi_eastereggs_JES_07"
 msgid "Well… She probably just doesn’t want you to work while you’re here."
-msgstr "Bah… Elle ne veut sûrement pas que tu bosses pendant que tu es ici."
+msgstr "Bah… Elle veut sûrement pas que tu bosses pendant que tu es ici."
 
 #. Hannah (Normal)
 #. Cutscene, section START

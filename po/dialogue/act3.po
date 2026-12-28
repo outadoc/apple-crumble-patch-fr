@@ -994,7 +994,7 @@ msgstr "Et aussi…"
 #: act3/ACT3_cutscene_thera_after_forest.txt:67
 msgctxt "ACT3_cutscene_thera_after_forest_THE_18"
 msgid "I think it's time... for the cake."
-msgstr "Je crois qu’il est temps… de passer au gâteau."
+msgstr "Je crois que c’est l’heure… du gâteau."
 
 #. Jess (Happy)
 #. Cutscene, section START
@@ -1326,7 +1326,7 @@ msgstr "L’ingrédient le plus important !"
 #: act3/ACT3_kitchen_golden_syrup.txt:13
 msgctxt "ACT3_kitchen_golden_syrup_JES_02"
 msgid "...What actually IS golden syrup?"
-msgstr "… C’est quoi, en vrai, le golden syrup ?"
+msgstr "… C’est quoi, en vrai, le sirop d’or ?"
 
 #. Jess (Sad)
 #. Cutscene, section START
