@@ -1,0 +1,81 @@
+# Textures with text, reviewed by eye (OCR shortlist + visual pass over all 717).
+# priority: A = story text, translate; B = visible signs/titles, nice to have;
+#           C = keep (brands, names, numbers, logos, too small); - = no text.
+# Textures not listed have no text. Never put game text in this file.
+texture	asset_file	path_id	size	priority	kind
+Icon_Casette	resources.assets	135	512x512	A	handwritten label (item icon)
+Icon_GrandmasWill	resources.assets	189	512x512	A	handwritten sticky note (item icon)
+RD_Hal_ChickenUSB_Text01	resources.assets	134	512x512	A	handwritten sign
+RD_Quest_Cassette	resources.assets	141	1024x1024	A	handwritten label
+RD_Quest_GrandmasWill_Text1	resources.assets	182	2048x2048	A	document + handwritten note
+RD_BedHannah_Drawing_front	sharedassets13.assets	108	2048x1024	A	handwritten labels on drawings
+RD_BedMillie_Postits_lock	sharedassets13.assets	125	2048x2048	A	handwritten sticky note
+RD_Quest_Cookbook_text_new	sharedassets13.assets	82	2048x2048	A	recipe page
+RD_UI_screen_phone_mockup	sharedassets13.assets	127	2048x2048	A	phone screen
+RD_UI_screen_phone_mockup_eduardo	sharedassets13.assets	86	2048x2048	A	phone screen
+RD_Quest_Gravestone_new	sharedassets16.assets	13	2048x2048	A	inscription
+Steam_Achievement_Decorater	sharedassets2.assets	117	1024x1024	A	banner (item icon)
+RD_Kit_Pinboard_Notes	sharedassets9.assets	120	1024x1024	A	handwritten notes
+RD_Quest_UnclesMovieScript	sharedassets9.assets	109	4096x4096	A	document pages
+Icon_BdayCandles	resources.assets	154	512x512	B	packaging label (item icon)
+Icon_BdayDecorations	resources.assets	187	512x512	B	packaging label (item icon)
+Icon_Bonbons	resources.assets	199	512x512	B	packaging (item icon)
+Icon_CleaningBill	resources.assets	126	512x512	B	invoice (item icon)
+Icon_Flour	resources.assets	168	512x512	B	packaging label (item icon)
+RD_QuestItem_Picola_color	resources.assets	121	2048x2048	B	packaging
+RD_Quest_BirthdayCandlePackage	resources.assets	173	2048x2048	B	packaging label
+RD_Quest_CleaningProductBill	resources.assets	123	2048x2048	B	invoice, small print
+RD_Backyard_Shed_Props	sharedassets10.assets	145	2048x2048	B	poster
+RD_Bat_Deko_BaseColor	sharedassets10.assets	90	2048x2048	B	sign
+RD_Misc_Door_Bathroom	sharedassets10.assets	85	2048x2048	B	door sign
+RD_Backyard_Shed_Props	sharedassets12.assets	36	2048x2048	B	poster
+RD_BedMom_Posters_Full	sharedassets13.assets	111	2048x2048	B	posters
+RD_BedMom_Shelves	sharedassets13.assets	73	2048x2048	B	sign
+RD_Quest_Caveman_Book_EN	sharedassets13.assets	99	2048x2048	B	book covers + blurbs
+RD_Quest_Cookbook_new	sharedassets13.assets	95	2048x2048	B	book cover
+RD_Quest_Trophy01_new	sharedassets13.assets	104	2048x2048	B	trophy plaque
+RD_Quest_Trophy02_new	sharedassets13.assets	90	2048x2048	B	plaque
+RD_Quest_Trophy03	sharedassets13.assets	107	2048x2048	B	trophy plaque
+RD_Quest_CleaningProductBill_new	sharedassets14.assets	37	2048x2048	B	invoice, small print
+RD_Quest_Trophy_Mum_new	sharedassets14.assets	27	2048x2048	B	plaque
+RD_Quest_Cigarette_Package	sharedassets15.assets	88	1024x1024	B	packaging warning
+RD_UI_screen_pc_bg_4_by_3	sharedassets15.assets	75	2560x1920	B	desktop icon labels
+RD_UI_screen_pc_window_popup_back	sharedassets15.assets	73	2048x1024	B	window title
+Polaroid_shrabble	sharedassets2.assets	159	1024x1024	B	banner in illustration
+RD_Hal_Book_Business01_Basecolor	sharedassets8.assets	91	2048x2048	B	book cover
+RD_Misc_EasterDecoration_04	sharedassets9.assets	106	2048x2048	B	bunting, one letter per flag
+RD_Quest_BirthdayDecoration01	sharedassets9.assets	117	2048x2048	B	bunting, one letter per flag
+RD_Quest_Mangas	sharedassets9.assets	102	2048x2048	B	trading cards with text
+RD_Quest_MilliesPortfolio_new	sharedassets9.assets	108	2048x2048	B	portfolio title
+RD_Quest_Shrabble_Box	sharedassets9.assets	113	2048x2048	B	board game box
+Icon_HannahKey	resources.assets	125	512x512	C	name tag (item icon)
+Icon_MomKey	resources.assets	178	512x512	C	name tag (item icon)
+RD_Kit_CerealsETC_BaseColor	resources.assets	193	2048x2048	C	packaging, tiny
+RD_Liv_BirthdayDecorations01	resources.assets	169	2048x2048	C	tiny print
+RD_Quest_GoldenSyrup	resources.assets	190	2048x2048	C	brand
+RD_Quest_Key	resources.assets	143	1024x1024	C	name tags
+RD_Bat_Sink01_new	sharedassets10.assets	122	2048x2048	C	brand
+RD_BedMillie_Postits_WyvernSphere	sharedassets10.assets	79	2048x2048	C	brand / game title
+RD_Quest_SecurityPanel	sharedassets10.assets	150	2048x2048	C	keypad
+RD_Shed_CleaningProducts1	sharedassets10.assets	135	2048x2048	C	packaging, tiny
+RD_Shed_CleaningProducts1_transparent	sharedassets10.assets	131	2048x2048	C	packaging, tiny
+RD_Misc_CarWreck_Numberplate	sharedassets11.assets	25	2048x2048	C	brand
+RD_BedHannah_Cartridge1	sharedassets13.assets	120	2048x2048	C	game box art
+RD_BedHannah_Drawing_back	sharedassets13.assets	129	2048x1024	C	signature
+RD_BedHannah_GamePrism_Gamepad	sharedassets13.assets	114	2048x2048	C	brand
+RD_Misc_Door_Mom	sharedassets13.assets	123	2048x2048	C	decor lettering
+RD_BedMillie_GameConsole	sharedassets15.assets	67	2048x2048	C	brand
+HappyBroccoliLogo_500px	sharedassets2.assets	243	500x428	C	developer logo
+AppleCrumbleLOGO-white	sharedassets4.assets	49	2048x1260	C	game logo
+RD_Money01_Basecolor	sharedassets8.assets	88	2048x2048	C	currency
+RD_Kit_Ceramics02_BaseColor	sharedassets9.assets	98	2048x2048	C	labels, tiny
+RD_Liv_QuestItem_Gun_color	sharedassets9.assets	156	2048x2048	C	brand
+dreamforest_brush	sharedassets11.assets	34	1024x1024	-	no text (OCR false positive)
+RD_Backyard_Trellis	sharedassets12.assets	56	2048x2048	-	no text (OCR false positive)
+RD_BedMillie_Plushie_Dog01	sharedassets15.assets	106	2048x2048	-	no text (OCR false positive)
+lighthouse_texture	sharedassets15.assets	110	64x128	-	no text (OCR false positive)
+Polaroid_tattoo	sharedassets2.assets	148	1024x1024	-	no text (OCR false positive)
+RD_UI_evaluation_test_X_sheet	sharedassets2.assets	160	1024x768	-	no text (OCR false positive)
+Steam_Achievement_Thief	sharedassets2.assets	195	1024x1024	-	no text (OCR false positive)
+RD_Uncle_basecolor	sharedassets8.assets	59	2048x2048	-	no text (OCR false positive)
+RD_Kit_ShelfStuff_BaseColor	sharedassets9.assets	91	2048x2048	-	no text (OCR false positive)

@@ -257,10 +257,24 @@ All in `tools/`, run with `uv run` (see README).
 - [x] Build step lint: reject `œ Œ Ÿ`, U+202F and 1-character lines
       (done in `tools/build.py`, step 1).
 - [ ] Check length in fixed-width UI (buttons, settings rows, journal).
-- [ ] In-game images with text (post-its, polaroids, signs, title):
-      no `Localizable*` image components are used, so list the textures
-      with text by hand and replace them at runtime, keyed by texture
-      name. Decide per image whether it's worth it.
+- [x] **Images with text: inventory done** (2026-12-28).
+      `tools/extract_images.py` dumps all 744 `Texture2D` (717 written,
+      the rest tiny / non-color / half-float data) to `en/textures/`;
+      `tools/scan_images.py` OCRs them (RapidOCR) → 69 flagged; then a
+      visual pass over all 717. Result in `images/review.tsv` (names and
+      kinds only): **14 A** (story text: documents, phone screens,
+      handwritten notes and labels, inscription, recipe, some item
+      icons), **31 B** (signs, posters, book covers, packaging, plaques,
+      buntings), 22 C (brands, names, logos, too small: keep). One A/B
+      name appears in two scenes with the same image, so keying by
+      texture name works.
+- [ ] Images: **decided: A only** (14 textures; B and C stay English).
+      Per image: redraw a French PNG from the original (`fr/textures/<name>.png`,
+      same size), and a plugin patch that swaps textures by name on scene
+      load (`Texture2D.LoadImage` into the existing texture, or replace
+      material / sprite references). Hard cases: buntings (one letter per
+      flag), long documents, item icons (also check where icons are
+      shown, they may be `Sprite`s cut from an atlas).
 - [ ] Voice acting stays English, with French subtitles.
 
 ### 4. QA

@@ -82,7 +82,14 @@ ilspycmd -p -o /tmp/ac-src "$GAME/Apple Crumble_Data/Managed/Assembly-CSharp.dll
 uv run tools/scan_code.py /tmp/ac-src         # -> en/code_strings.tsv
 # Key names and prompts live in the input assembly, check it too
 ilspycmd -p -o /tmp/ac-src-input "$GAME/Apple Crumble_Data/Managed/AllTheBees.InputSystemPlus.dll"
+
+# Images: dump all textures, OCR them to flag text (slow, ~15 min)
+uv run tools/extract_images.py --game "$GAME"  # -> en/textures/
+uv run tools/scan_images.py                    # -> en/textures/ocr.tsv
 ```
+
+`images/review.tsv` records, per texture with text, whether to translate
+it (decided by eye; names and kinds only, no game text).
 
 `tools/acunity.py` holds the shared raw-data readers (the build has no
 type trees for game scripts).
