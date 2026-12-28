@@ -80,6 +80,8 @@ uv run tools/scan_fonts.py --game "$GAME"
 # String literals in game code that may reach the screen
 ilspycmd -p -o /tmp/ac-src "$GAME/Apple Crumble_Data/Managed/Assembly-CSharp.dll"
 uv run tools/scan_code.py /tmp/ac-src         # -> en/code_strings.tsv
+# Key names and prompts live in the input assembly, check it too
+ilspycmd -p -o /tmp/ac-src-input "$GAME/Apple Crumble_Data/Managed/AllTheBees.InputSystemPlus.dll"
 ```
 
 `tools/acunity.py` holds the shared raw-data readers (the build has no

@@ -92,6 +92,21 @@ settings menu.
     code at runtime.
   - The opening scenes (`Intro_Car/Outside/Hallway` = `level6`–`8`) have
     21 handwritten TMP texts, 19 already localized through UI keys.
+  - **Extraction audit (2026-12-28)**, sources of on-screen text:
+    `EnglishUI` (all of it), conversations, static TMP text, and keyboard
+    key names. Nothing else: no asset bundles (StreamingAssets holds only
+    FMOD banks and debug saves); ScriptableObjects store UI keys only
+    (`nameKey`, `nameKey + ".Desc"`, `QuestionKey`); speaker names are UI
+    keys (`DialogueCharacter.Id`); the 28 `KeybindText` components have
+    no override strings. A key missing from both tables shows **blank**
+    (`GetLocalisedText` returns null), not the key.
+  - **Key names** come from Unity's input system at runtime
+    (`KeybindDisplay.GetKeyDisplayString` in
+    `AllTheBees.InputSystemPlus.dll`, not in `Assembly-CSharp`): English
+    "Escape", "Left Arrow"… in `%interact` prompts, `KeybindText` labels
+    and the rebind menu. Space and mouse buttons are icons; letters
+    follow the keyboard layout. Default named keys (in
+    `globalgamemanagers.assets`): tab, escape, shift, ctrl, arrows.
   - 9 `LocalizableTMPText` keys set in scenes are missing from
     `EnglishUI` (also broken in English, so not ours to fix).
   - **Hard-coded strings** (`tools/scan_code.py`): nothing in English
@@ -209,6 +224,9 @@ All in `tools/`, run with `uv run` (see README).
 - [x] Hard-coded English strings: none on PC (see Findings).
 - [ ] Optional: `%` typography (`42 %` with U+00A0) in the 5 percentage
       labels, by postfixing their setters. Low priority.
+- **Decided: key names stay English** (see Findings), low value. If
+  wanted later: postfix `KeybindDisplay.GetKeyDisplayString`, map the
+  binding's control path to a French name.
 - [ ] **Static scene text** (see Findings). **Decided: translate.**
   - [x] Extraction: `extract.py` writes `en/pot/static.pot` (125 texts
         after skipping debug canvases), msgctxt = `static.` + first 10 hex
