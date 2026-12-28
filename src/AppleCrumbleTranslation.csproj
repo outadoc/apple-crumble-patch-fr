@@ -1,0 +1,64 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    Mod name, GUID and title come from the [mod] section of ../language.toml,
+    so a fork for another language only edits that file. Values are read with
+    a regex on their `key = "value"` line, then compiled into ModInfo.g.cs.
+  -->
+  <PropertyGroup>
+    <LanguageToml>$([System.IO.File]::ReadAllText('$(MSBuildProjectDirectory)/../language.toml'))</LanguageToml>
+    <ModSection>$([System.Text.RegularExpressions.Regex]::Replace($(LanguageToml), '(?ms)\A.*?^\[mod\][ \t]*\r?\n(.*?)(^\[.*)?\z', '$1'))</ModSection>
+    <ModName>$([System.Text.RegularExpressions.Regex]::Replace($(ModSection), '(?ms)\A.*?^name\s*=\s*"([^"\r\n]*)".*\z', '$1'))</ModName>
+    <ModGuid>$([System.Text.RegularExpressions.Regex]::Replace($(ModSection), '(?ms)\A.*?^guid\s*=\s*"([^"\r\n]*)".*\z', '$1'))</ModGuid>
+    <ModTitle>$([System.Text.RegularExpressions.Regex]::Replace($(ModSection), '(?ms)\A.*?^title\s*=\s*"([^"\r\n]*)".*\z', '$1'))</ModTitle>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>$(ModName)</AssemblyName>
+    <RootNamespace>AppleCrumbleTranslation</RootNamespace>
+    <LangVersion>12</LangVersion>
+    <Nullable>disable</Nullable>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <!-- Path to the game install; override with -p:GameDir=... -->
+    <GameDir Condition="'$(GameDir)' == ''">/var/mnt/data/Games/SteamLibrary/steamapps/common/Apple Crumble</GameDir>
+    <ManagedDir>$(GameDir)/Apple Crumble_Data/Managed</ManagedDir>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="$(GameDir)/BepInEx/core/BepInEx.dll" Private="false" />
+    <Reference Include="$(GameDir)/BepInEx/core/0Harmony.dll" Private="false" />
+    <Reference Include="$(ManagedDir)/Assembly-CSharp.dll" Private="false" />
+    <Reference Include="$(ManagedDir)/AllTheBees.InputSystemPlus.dll" Private="false" />
+    <Reference Include="$(ManagedDir)/UnityEngine.dll" Private="false" />
+    <Reference Include="$(ManagedDir)/UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="$(ManagedDir)/UnityEngine.UI.dll" Private="false" />
+    <Reference Include="$(ManagedDir)/Unity.TextMeshPro.dll" Private="false" />
+  </ItemGroup>
+
+  <Target Name="GenerateModInfo" BeforeTargets="CoreCompile">
+    <PropertyGroup>
+      <!-- Set here: IntermediateOutputPath is not known yet when the top PropertyGroups are read. -->
+      <ModInfoFile>$(IntermediateOutputPath)ModInfo.g.cs</ModInfoFile>
+    </PropertyGroup>
+    <Error Condition="$(ModName.Contains('&#10;')) Or $(ModGuid.Contains('&#10;')) Or $(ModTitle.Contains('&#10;')) Or '$(ModName)' == '' Or '$(ModGuid)' == ''"
+           Text="language.toml: [mod] name, guid and title must each be set on one line as key = &quot;value&quot;." />
+    <WriteLinesToFile File="$(ModInfoFile)" Overwrite="true" WriteOnlyWhenDifferent="true"
+                      Lines="// Generated from language.toml by the csproj, do not edit;namespace AppleCrumbleTranslation { internal static class ModInfo { public const string Name = &quot;$(ModName)&quot;%3B public const string Guid = &quot;$(ModGuid)&quot;%3B public const string Title = &quot;$(ModTitle)&quot;%3B } }" />
+    <ItemGroup>
+      <Compile Include="$(ModInfoFile)" />
+      <FileWrites Include="$(ModInfoFile)" />
+    </ItemGroup>
+  </Target>
+
+  <!-- Copy the DLL and the generated lang/ data next to each other in the game's plugins folder -->
+  <Target Name="DeployToGame" AfterTargets="Build" Condition="'$(Deploy)' == 'true'">
+    <ItemGroup>
+      <LangData Include="$(MSBuildProjectDirectory)/../lang/**/*" />
+    </ItemGroup>
+    <Error Condition="'@(LangData)' == ''" Text="../lang/ is empty: run tools/build.py first." />
+    <RemoveDir Directories="$(GameDir)/BepInEx/plugins/$(ModName)/lang" />
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(GameDir)/BepInEx/plugins/$(ModName)" />
+    <Copy SourceFiles="@(LangData)" DestinationFolder="$(GameDir)/BepInEx/plugins/$(ModName)/lang/%(RecursiveDir)" />
+  </Target>
+</Project>

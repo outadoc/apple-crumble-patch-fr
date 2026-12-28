@@ -132,9 +132,11 @@ README.md
 CHANGELOG.md
 BepInEx/plugins/AppleCrumbleFR/
   AppleCrumbleFR.dll
-  fr/ui.csv
-  fr/dialogue/*.csv
-  fr/sprites/*.png    # file names match LocalizableSprite/Image keys
+  lang/language.txt   # id= and name=, from language.toml
+  lang/ui.csv
+  lang/dialogue/*.csv
+  lang/static.csv
+  lang/textures/*.png # planned, see step 3
 ```
 
 ## Steps
@@ -190,7 +192,7 @@ All in `tools/`, run with `uv run` (see README).
 - [x] Build step `.po` → game CSV: `tools/build.py`. Quotes every field,
       escapes `"`, skips untranslated/fuzzy. Lint errors: `œ Œ Ÿ`,
       U+202F, line breaks, < 2 chars, tag mismatch, `_` mismatch.
-      Warnings: plain space before `: ; ! ? »`, straight `'`. `fr/` is
+      Warnings: plain space before `: ; ! ? »`, straight `'`. `lang/` is
       generated (git-ignored).
 - [x] Key diff tool: `tools/diff_keys.py old.tsv new.tsv` on
       `en/keys.tsv`. Detects index shifts as "moved".
@@ -210,7 +212,7 @@ All in `tools/`, run with `uv run` (see README).
 
 - [x] Postfix `LocalizationService.LoadAvailableLanguages` (done in the
       test plugin): builds `LanguageData { NameKey = "Français",
-      Identifier = "fr" }` from `fr/ui.csv` and `fr/dialogue/*.csv` as
+      Identifier = "fr" }` from `lang/ui.csv` and `lang/dialogue/*.csv` as
       runtime `TextAsset`s, adds it to `AvailableLanguages`,
       `_languageData` and `LanguageService.Languages`, and re-enables the
       language row.
@@ -232,15 +234,34 @@ All in `tools/`, run with `uv run` (see README).
         after skipping debug canvases), msgctxt = `static.` + first 10 hex
         of SHA-1 of the exact English text; comments give scene + object
         path, font, credits / ASCII-only / duplicate notes. `build.py`
-        writes `fr/static.csv` (line breaks allowed, escaped as `\n`).
+        writes `lang/static.csv` (line breaks allowed, escaped as `\n`).
         A changed English text gets a new key (old one goes obsolete, not
         fuzzy).
-  - [ ] Plugin: on scene load and on language change, for TMP components
-        without an active `LocalizableTMPText`, hash the text and swap in
-        the French; restore English when switching back. Also catch text
-        set later (e.g. credits opened from the menu).
+  - [x] Plugin (`src/StaticText.cs`): postfixes on TMP `OnEnable`
+        (UGUI and world), the `text` setter, `SetText(string[, bool])` and
+        `LoadLanguage`. Skips components with a non-ignored
+        `LocalizableTMPText` (same rule as `scan_text.py`) and input
+        fields. Keeps the English per component (weak table) to restore it
+        when switching back; forgets it once code writes another text.
+        Config `LogStaticText` logs key + object path (never the text) for
+        swapped / untranslated / overwritten-by-code.
+  - [ ] Test in game with a few translated entries (needs a French
+        `static.po` entry; none yet).
   - [ ] Check in game which ones code overwrites anyway (rebind menu,
-        cutscene box look like placeholders).
+        cutscene box look like placeholders): `LogStaticText` reports
+        them as "overwritten".
+- [x] **Survive game updates** (2026-12-28): each patch group is a
+      `Feature` (`src/Feature.cs`) applied on its own; a failing patch or
+      hook exception disables that feature only, never throws into game
+      code. `update_po.py` carries changed static texts over as fuzzy by
+      object path, and keeps `previous_msgid` across merges (polib
+      dropped it).
+- [x] **Language-agnostic** (2026-12-28), so the mod can be forked for
+      other languages: all language specifics in `language.toml` (read by
+      the tools; the csproj generates `ModInfo` GUID / title / DLL name;
+      the plugin reads `lang/language.txt` at runtime). Data folder
+      renamed `fr/` → `lang/`. Still French-specific: `FORBIDDEN` in
+      `build.py` (font gaps), `package/` texts, README translation rules.
 - **Decided: don't default to French.** The game stays in English until
   the player picks French in the settings, even on a French system.
 - [x] Config: `LogMissingKeys` (prints keys not found in `fr`) to track
@@ -269,7 +290,7 @@ All in `tools/`, run with `uv run` (see README).
       name appears in two scenes with the same image, so keying by
       texture name works.
 - [ ] Images: **decided: A only** (14 textures; B and C stay English).
-      Per image: redraw a French PNG from the original (`fr/textures/<name>.png`,
+      Per image: redraw a French PNG from the original (`lang/textures/<name>.png`,
       same size), and a plugin patch that swaps textures by name on scene
       load (`Texture2D.LoadImage` into the existing texture, or replace
       material / sprite references). Hard cases: buntings (one letter per

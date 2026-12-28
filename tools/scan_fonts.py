@@ -2,7 +2,7 @@
 # requires-python = ">=3.11,<3.14"
 # dependencies = ["UnityPy==1.25.4"]
 # ///
-"""Check which French characters each TMP font asset can render.
+"""Check which of the translation's characters (language.toml) each TMP font asset can render.
 
     uv run tools/scan_fonts.py --game "/path/to/Apple Crumble"
 
@@ -21,8 +21,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import acunity  # noqa: E402
-
-FRENCH = "éèêëàâäçôöûùüïîÿœæÉÈÊËÀÂÄÇÔÖÛÙÜÏÎŸŒÆ«»’‘“”…–—  "
+import aclanguage as lang  # noqa: E402
 
 
 def character_table(raw: bytes) -> set[int]:
@@ -68,7 +67,7 @@ def main() -> None:
                 print(f"{path.name}: {name}: no static character table (dynamic?)")
                 continue
             ascii_only = max(chars) < 0x80
-            missing = [show(c) for c in FRENCH if ord(c) not in chars]
+            missing = [show(c) for c in lang.CHARACTERS if ord(c) not in chars]
             print(f"{path.name}: {name}: {len(chars)} chars{' (ASCII only)' if ascii_only else ''}, "
                   f"missing: {' '.join(missing) if missing else 'none'}")
 

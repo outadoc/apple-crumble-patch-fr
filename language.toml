@@ -1,0 +1,42 @@
+# Everything specific to this translation. To translate the game into
+# another language, fork the repo, edit this file, empty po/ and run the
+# workflow in README.md. The plugin code and tools read their settings from
+# here; nothing else should need to change.
+#
+# Read by tools/*.py (tomllib) and by src/AppleCrumbleFR.csproj (regex on
+# `key = "value"` lines: keep values on one line, in double quotes).
+
+[language]
+# Game language identifier, and folder name for this language's data.
+id = "fr"
+# Shown in the game's language menu, in the language itself. The game
+# saves this name in its settings file: don't change it after release.
+name = "Français"
+# For messages and descriptions.
+english_name = "French"
+# gettext Plural-Forms header of po/ files.
+plural_forms = "nplurals=2; plural=(n > 1);"
+# Non-ASCII characters the translation needs. tools/scan_fonts.py reports
+# which ones each game font lacks; list those in FORBIDDEN in tools/build.py.
+# Includes U+00A0 (no-break space) and U+202F (narrow no-break space).
+characters = "éèêëàâäçôöûùüïîÿœæÉÈÊËÀÂÄÇÔÖÛÙÜÏÎŸŒÆ«»’‘“”…–—\u00a0\u202f"
+
+[mod]
+# Package, DLL and plugin folder name. Unique per language, so that
+# translations into several languages can be installed together.
+name = "AppleCrumbleFR"
+# BepInEx plugin GUID (also names the config file in BepInEx/config/).
+guid = "fr.applecrumble.translation"
+# BepInEx plugin display name.
+title = "Apple Crumble - Traduction française"
+# Thunderstore description (250 characters max).
+description = "Unofficial French translation (traduction française non officielle)."
+
+[lint]
+# tools/build.py warns when one of these characters follows a plain space
+# instead of U+00A0 (no-break space). Empty to disable.
+nbsp_before = ":;!?»"
+# ... or when one of these precedes a plain space.
+nbsp_after = "«"
+# Warn on ' (U+0027) where ’ (U+2019) is expected.
+curly_apostrophe = true

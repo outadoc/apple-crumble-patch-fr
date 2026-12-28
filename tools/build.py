@@ -2,9 +2,9 @@
 # requires-python = ">=3.11,<3.14"
 # dependencies = ["polib==1.2.0"]
 # ///
-"""Build the game CSVs (fr/) from the French .po files (po/), with lint.
+"""Build the game CSVs (lang/) from the translated .po files (po/), with lint.
 
-    uv run tools/build.py          # writes fr/ui.csv, fr/dialogue/actN.csv, fr/static.csv
+    uv run tools/build.py          # writes lang/ui.csv, lang/dialogue/actN.csv, lang/static.csv, lang/language.txt
     uv run tools/build.py --check  # lint only
 
 Only translated, non-fuzzy entries are written; the game falls back to
@@ -21,10 +21,12 @@ from pathlib import Path
 
 import polib
 
-ROOT = Path(__file__).resolve().parent.parent
-LANGUAGE_NAME = "Français"
+import aclanguage as lang
 
-# Characters the game fonts lack (see PLAN.md, Findings > Fonts).
+ROOT = Path(__file__).resolve().parent.parent
+
+# Characters the game fonts lack (see PLAN.md, Findings > Fonts; recheck
+# with tools/scan_fonts.py for another language).
 FORBIDDEN = {
     "œ": "write 'oe'",
     "Œ": "write 'OE'",
@@ -33,7 +35,10 @@ FORBIDDEN = {
 }
 # Markup that must survive translation unchanged (same count as in English).
 TAG_RE = re.compile(r"%interact|</?[A-Za-z][^<>]*>")
-NBSP_BEFORE = re.compile(r" ([:;!?»])|(«) ")
+# Typography rules of the target language, from language.toml [lint].
+_nbsp = [f" [{re.escape(lang.LINT_NBSP_BEFORE)}]"] if lang.LINT_NBSP_BEFORE else []
+_nbsp += [f"[{re.escape(lang.LINT_NBSP_AFTER)}] "] if lang.LINT_NBSP_AFTER else []
+NBSP_RE = re.compile("|".join(_nbsp)) if _nbsp else None
 # Set by tools/extract.py on keys drawn in an ASCII-only font (PixelifySans).
 ASCII_ONLY_MARK = "ASCII only:"
 
@@ -50,16 +55,16 @@ def lint(entry: polib.POEntry, where: str, static: bool = False) -> tuple[list[s
     if "\r" in dst or ("\n" in dst and not static):
         errors.append("contains a line break (use <newLine>)")
     if static and src.count("\n") != dst.count("\n"):
-        warnings.append(f"{src.count(chr(10))} line break(s) in English, {dst.count(chr(10))} in French")
+        warnings.append(f"{src.count(chr(10))} line break(s) in English, {dst.count(chr(10))} in translation")
     if len(dst) < 2:
         errors.append("is shorter than 2 characters (the game's parser would crash)")
     if Counter(TAG_RE.findall(src)) != Counter(TAG_RE.findall(dst)):
         errors.append(f"tags differ: {sorted(TAG_RE.findall(src))} -> {sorted(TAG_RE.findall(dst))}")
     if src.startswith("_") != dst.startswith("_"):
         errors.append("leading '_' (inner monologue marker) must match the English")
-    if NBSP_BEFORE.search(dst):
-        warnings.append("regular space before : ; ! ? » or after « (use U+00A0)")
-    if "'" in dst and not ascii_only:
+    if NBSP_RE and NBSP_RE.search(dst):
+        warnings.append(f"regular space before {lang.LINT_NBSP_BEFORE} or after {lang.LINT_NBSP_AFTER} (use U+00A0)")
+    if lang.LINT_CURLY_APOSTROPHE and "'" in dst and not ascii_only:
         warnings.append("straight apostrophe ' (use ’)")
     return [f"{where}: {e}" for e in errors], [f"{where}: {w}" for w in warnings]
 
@@ -71,14 +76,14 @@ def csv_line(key: str, text: str) -> str:
 
 
 def static_line(key: str, text: str) -> str:
-    """fr/static.csv line: like csv_line, with \\ and \\n escapes (read by the plugin, not the game)."""
+    """lang/static.csv line: like csv_line, with \\ and \\n escapes (read by the plugin, not the game)."""
     return csv_line(key, text.replace("\\", "\\\\").replace("\n", "\\n"))
 
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--po", type=Path, default=ROOT / "po")
-    ap.add_argument("--out", type=Path, default=ROOT / "fr")
+    ap.add_argument("--out", type=Path, default=lang.DATA_DIR)
     ap.add_argument("--check", action="store_true", help="lint only, write nothing")
     ap.add_argument("--quiet-warnings", action="store_true")
     args = ap.parse_args()
@@ -91,7 +96,7 @@ def main() -> None:
         lines = [f"// Generated from po/{rel} by tools/build.py, do not edit"]
         if rel == Path("ui.po"):
             # Menu label for the language itself, plus English's own label.
-            lines += [csv_line(LANGUAGE_NAME, LANGUAGE_NAME), csv_line("English", "English")]
+            lines += [csv_line(lang.NAME, lang.NAME), csv_line("English", "English")]
         static = rel == Path("static.po")
         n = 0
         for e in po:
@@ -121,13 +126,16 @@ def main() -> None:
     if args.check:
         return
 
-    # fr/ is fully generated: remove stale CSVs first.
+    # The output folder is fully generated: remove stale CSVs first.
     for old in args.out.rglob("*.csv"):
         old.unlink()
     for rel, content in outputs.items():
         (args.out / rel).parent.mkdir(parents=True, exist_ok=True)
         (args.out / rel).write_text(content, encoding="utf-8")
-    print(f"Wrote {len(outputs)} file(s) to {args.out}")
+    # Language identity for the plugin (key=value, one per line).
+    info = f"id={lang.ID}\nname={lang.NAME}\n"
+    (args.out / lang.INFO_FILE).write_text(info, encoding="utf-8")
+    print(f"Wrote {len(outputs) + 1} file(s) to {args.out}")
 
 
 if __name__ == "__main__":
