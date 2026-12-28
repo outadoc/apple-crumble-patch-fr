@@ -55,7 +55,7 @@ def main() -> None:
     manifest = {
         "name": lang.MOD_NAME,
         "version_number": ver,
-        "website_url": "",
+        "website_url": "https://github.com/outadoc/apple-crumble-patch-fr",
         "description": lang.MOD_DESCRIPTION,
         "dependencies": DEPENDENCIES,
     }
