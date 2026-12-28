@@ -11,79 +11,79 @@ msgstr ""
 
 msgctxt "Start.Start"
 msgid "Start"
-msgstr ""
+msgstr "Commencer"
 
 msgctxt "Start.Menu.Play"
 msgid "New Game"
-msgstr ""
+msgstr "Nouvelle partie"
 
 msgctxt "Start.Menu.Options"
 msgid "Settings"
-msgstr ""
+msgstr "Paramètres"
 
 msgctxt "Start.Menu.Quit"
 msgid "Quit"
-msgstr ""
+msgstr "Quitter"
 
 msgctxt "Start.Menu.SaveQuit"
 msgid "Save & Quit"
-msgstr ""
+msgstr "Sauvegarder et quitter"
 
 msgctxt "Start.Menu.Resume"
 msgid "Resume"
-msgstr ""
+msgstr "Reprendre"
 
 msgctxt "Start.Menu.Load"
 msgid "Load"
-msgstr ""
+msgstr "Charger"
 
 msgctxt "Start.Menu.Save"
 msgid "Save"
-msgstr ""
+msgstr "Sauvegarder"
 
 msgctxt "Start.Menu.Continue"
 msgid "Continue"
-msgstr ""
+msgstr "Continuer"
 
 msgctxt "Start.Menu.Close"
 msgid "Close"
-msgstr ""
+msgstr "Fermer"
 
 msgctxt "Start.Menu.Credits"
 msgid "Credits"
-msgstr ""
+msgstr "Crédits"
 
 msgctxt "Start.Menu.Journal"
 msgid "Journal"
-msgstr ""
+msgstr "Journal"
 
 msgctxt "Menu.End"
 msgid "THE END"
-msgstr ""
+msgstr "FIN"
 
 msgctxt "Game.Title"
 msgid "APPLE CRUMBLE"
-msgstr ""
+msgstr "APPLE CRUMBLE"
 
 msgctxt "Act1"
 msgid "Act 1: The Guest"
-msgstr ""
+msgstr "Acte 1 : L’invitée"
 
 msgctxt "Act2"
 msgid "Act 2: The Gun"
-msgstr ""
+msgstr "Acte 2 : Le pistolet"
 
 msgctxt "Act3"
 msgid "Act 3: The Shed"
-msgstr ""
+msgstr "Acte 3 : La cabane"
 
 msgctxt "Act4"
 msgid "Act 4: The Cake"
-msgstr ""
+msgstr "Acte 4 : Le gâteau"
 
 msgctxt "Act5"
 msgid "act 5: The Cycle"
-msgstr ""
+msgstr "Acte 5 : Le cycle"
 
 msgctxt "Settings.Settings"
 msgid "Settings"
@@ -91,15 +91,15 @@ msgstr "Paramètres"
 
 msgctxt "Settings.Rebind"
 msgid "Rebind"
-msgstr ""
+msgstr "Réassigner"
 
 msgctxt "Settings.On"
 msgid "On"
-msgstr ""
+msgstr "Activé"
 
 msgctxt "Settings.Off"
 msgid "Off"
-msgstr ""
+msgstr "Désactivé"
 
 msgctxt "Settings.Language"
 msgid "Language"
@@ -107,1427 +107,1427 @@ msgstr "Langue"
 
 msgctxt "Settings.ScreenRes"
 msgid "Screen Resolution"
-msgstr ""
+msgstr "Résolution"
 
 msgctxt "Settings.Windowed"
 msgid "Windowed"
-msgstr ""
+msgstr "Fenêtré"
 
 msgctxt "Settings.Vibration"
 msgid "Vibration"
-msgstr ""
+msgstr "Vibrations"
 
 msgctxt "Settings.Screenshake"
 msgid "Screenshake"
-msgstr ""
+msgstr "Tremblement de l’écran"
 
 msgctxt "Settings.KeyBind"
 msgid "Keyboard Binding"
-msgstr ""
+msgstr "Touches du clavier"
 
 msgctxt "Settings.Subtitles"
 msgid "Subtitles"
-msgstr ""
+msgstr "Sous-titres"
 
 msgctxt "Settings.HeadBob"
 msgid "Head Bob"
-msgstr ""
+msgstr "Balancement de la tête"
 
 msgctxt "Settings.HeadSway"
 msgid "Head Sway"
-msgstr ""
+msgstr "Oscillation de la tête"
 
 msgctxt "Settings.InputSmooth"
 msgid "Input Smoothing"
-msgstr ""
+msgstr "Lissage des commandes"
 
 msgctxt "Settings.BlurFade"
 msgid "Depth Blurring"
-msgstr ""
+msgstr "Flou de profondeur"
 
 msgctxt "Settings.Music"
 msgid "Music Volume"
-msgstr ""
+msgstr "Volume de la musique"
 
 msgctxt "Settings.SFX"
 msgid "SFX Volume"
-msgstr ""
+msgstr "Volume des effets"
 
 msgctxt "Settings.Voice"
 msgid "Voice Volume"
-msgstr ""
+msgstr "Volume des voix"
 
 msgctxt "Settings.Configure"
 msgid "Configure"
-msgstr ""
+msgstr "Configurer"
 
 msgctxt "English"
 msgid "English"
-msgstr ""
+msgstr "English"
 
 msgctxt "French"
 msgid "Français"
-msgstr ""
+msgstr "Français"
 
 msgctxt "German"
 msgid "Deutsch"
-msgstr ""
+msgstr "Deutsch"
 
 msgctxt "Chinese"
 msgid "简体中文"
-msgstr ""
+msgstr "简体中文"
 
 msgctxt "Japanese"
 msgid "日本語"
-msgstr ""
+msgstr "日本語"
 
 msgctxt "Settings.General"
 msgid "General"
-msgstr ""
+msgstr "Général"
 
 msgctxt "Settings.Audio"
 msgid "Audio"
-msgstr ""
+msgstr "Audio"
 
 msgctxt "Settings.Video"
 msgid "Graphics"
-msgstr ""
+msgstr "Graphismes"
 
 msgctxt "Settings.Input"
 msgid "Input"
-msgstr ""
+msgstr "Commandes"
 
 msgctxt "Settings.InvertY"
 msgid "Invert Vertical"
-msgstr ""
+msgstr "Inverser l’axe vertical"
 
 msgctxt "Settings.InvertX"
 msgid "Invert Horizontal"
-msgstr ""
+msgstr "Inverser l’axe horizontal"
 
 msgctxt "Settings.Sensitvity"
 msgid "Look Sensitivity"
-msgstr ""
+msgstr "Sensibilité de la caméra"
 
 msgctxt "Settings.FOV"
 msgid "Field of View"
-msgstr ""
+msgstr "Champ de vision"
 
 msgctxt "Settings.VSync"
 msgid "VSync"
-msgstr ""
+msgstr "Synchronisation verticale"
 
 msgctxt "Settings.AnisotropicFiltering"
 msgid "Anisotropic Filtering"
-msgstr ""
+msgstr "Filtrage anisotrope"
 
 msgctxt "Settings.TargetFrameRate"
 msgid "Target Frame Rate"
-msgstr ""
+msgstr "Fréquence d’images cible"
 
 msgctxt "Settings.Native"
 msgid "Native"
-msgstr ""
+msgstr "Native"
 
 msgctxt "Settings.TextureMipMap"
 msgid "Graphics Quality"
-msgstr ""
+msgstr "Qualité graphique"
 
 msgctxt "Settings.TextureMipMap.2"
 msgid "High"
-msgstr ""
+msgstr "Élevée"
 
 msgctxt "Settings.TextureMipMap.1"
 msgid "Medium"
-msgstr ""
+msgstr "Moyenne"
 
 msgctxt "Settings.TextureMipMap.0"
 msgid "Low"
-msgstr ""
+msgstr "Basse"
 
 msgctxt "Settings.antiAliasing"
 msgid "MSAA"
-msgstr ""
+msgstr "Anticrénelage (MSAA)"
 
 msgctxt "Settings.antiAliasing.0"
 msgid "Disabled"
-msgstr ""
+msgstr "Désactivé"
 
 msgctxt "Settings.antiAliasing.1"
 msgid "2x"
-msgstr ""
+msgstr "2x"
 
 msgctxt "Settings.antiAliasing.2"
 msgid "4x"
-msgstr ""
+msgstr "4x"
 
 msgctxt "Rebind.Waiting"
 msgid "Waiting for input"
-msgstr ""
+msgstr "En attente d’une touche"
 
 msgctxt "SaveLoad.Saves"
 msgid "Saves"
-msgstr ""
+msgstr "Sauvegardes"
 
 msgctxt "SaveLoad.Load"
 msgid "Load"
-msgstr ""
+msgstr "Charger"
 
 msgctxt "SaveLoad.ConfirmSave"
 msgid "This will delete your progress!<newLine>Are you sure?"
-msgstr ""
+msgstr "Votre progression sera effacée !<newLine>Êtes-vous sûr(e) ?"
 
 msgctxt "SaveLoad.Yes"
 msgid "YES"
-msgstr ""
+msgstr "OUI"
 
 msgctxt "SaveLoad.No"
 msgid "NO"
-msgstr ""
+msgstr "NON"
 
 msgctxt "SaveLoad.Success"
 msgid "Save successful!"
-msgstr ""
+msgstr "Sauvegarde réussie !"
 
 msgctxt "SaveLoad.AutoSave"
 msgid "AutoSave"
-msgstr ""
+msgstr "Sauvegarde auto"
 
 msgctxt "Controls.Inspect"
 msgid "Inspect"
-msgstr ""
+msgstr "Examiner"
 
 msgctxt "Controls.Talk"
 msgid "Talk"
-msgstr ""
+msgstr "Parler"
 
 msgctxt "Controls.Enter"
 msgid "Enter"
-msgstr ""
+msgstr "Entrer"
 
 msgctxt "Controls.Interact"
 msgid "Interact"
-msgstr ""
+msgstr "Interagir"
 
 msgctxt "Controls.Move"
 msgid "Move"
-msgstr ""
+msgstr "Se déplacer"
 
 msgctxt "Controls.PickUp"
 msgid "Pick up"
-msgstr ""
+msgstr "Ramasser"
 
 msgctxt "Controls.Use"
 msgid "Use"
-msgstr ""
+msgstr "Utiliser"
 
 msgctxt "Controls.Open"
 msgid "Open"
-msgstr ""
+msgstr "Ouvrir"
 
 msgctxt "Controls.Unlock"
 msgid "Unlock"
-msgstr ""
+msgstr "Déverrouiller"
 
 msgctxt "Controls.Reset"
 msgid "Reset to default"
-msgstr ""
+msgstr "Par défaut"
 
 msgctxt "Rebinds.EnterKey"
 msgid "Enter new key"
-msgstr ""
+msgstr "Appuyez sur une touche"
 
 msgctxt "Rebinds.RightClickClear"
 msgid "Right-click to clear"
-msgstr ""
+msgstr "Clic droit pour effacer"
 
 msgctxt "Rebinds.Title"
 msgid "Key Rebinding"
-msgstr ""
+msgstr "Configuration des touches"
 
 msgctxt "Rebinds.Up"
 msgid "Up"
-msgstr ""
+msgstr "Haut"
 
 msgctxt "Rebinds.Down"
 msgid "Down"
-msgstr ""
+msgstr "Bas"
 
 msgctxt "Rebinds.Left"
 msgid "Left"
-msgstr ""
+msgstr "Gauche"
 
 msgctxt "Rebinds.Right"
 msgid "Right"
-msgstr ""
+msgstr "Droite"
 
 msgctxt "Rebinds.Sprint"
 msgid "Sprint"
-msgstr ""
+msgstr "Courir"
 
 msgctxt "Rebinds.Zoom"
 msgid "Zoom"
-msgstr ""
+msgstr "Zoom"
 
 msgctxt "Rebinds.Interact"
 msgid "Interact/Accept"
-msgstr ""
+msgstr "Interagir/Valider"
 
 msgctxt "Rebinds.Reject"
 msgid "Decline"
-msgstr ""
+msgstr "Refuser"
 
 msgctxt "Rebinds.PlayerMenu"
 msgid "Player Menu"
-msgstr ""
+msgstr "Menu du joueur"
 
 msgctxt "Rebinds.LeftTab"
 msgid "Tab Left"
-msgstr ""
+msgstr "Onglet gauche"
 
 msgctxt "Rebinds.RightTab"
 msgid "Tab Right"
-msgstr ""
+msgstr "Onglet droit"
 
 msgctxt "PlayerMenu.Achievements"
 msgid "Achievements"
-msgstr ""
+msgstr "Succès"
 
 msgctxt "PlayerMenu.Unstuck"
 msgid "Unstuck"
-msgstr ""
+msgstr "Débloquer"
 
 msgctxt "PlayerMenu.Select"
 msgid "Select"
-msgstr ""
+msgstr "Sélectionner"
 
 msgctxt "PlayerMenu.Back"
 msgid "Back"
-msgstr ""
+msgstr "Retour"
 
 msgctxt "PlayerMenu.Next"
 msgid "Next"
-msgstr ""
+msgstr "Suivant"
 
 msgctxt "PlayerMenu.Button.System"
 msgid "System"
-msgstr ""
+msgstr "Système"
 
 msgctxt "PlayerMenu.Button.Inventory"
 msgid "Inventory"
-msgstr ""
+msgstr "Inventaire"
 
 msgctxt "PlayerMenu.Inventory"
 msgid "Inventory"
-msgstr ""
+msgstr "Inventaire"
 
 msgctxt "PlayerMenu.Quests"
 msgid "To-do List"
-msgstr ""
+msgstr "Choses à faire"
 
 msgctxt "PlayerMenu.Photos"
 msgid "Photoalbum"
-msgstr ""
+msgstr "Album photo"
 
 msgctxt "PlayerMenu.Quests.Done"
 msgid "Done"
-msgstr ""
+msgstr "Fait"
 
 msgctxt "PlayerMenu.Savings"
 msgid "Savings"
-msgstr ""
+msgstr "Économies"
 
 msgctxt "PlayerMenu.Paused"
 msgid "PAUSED"
-msgstr ""
+msgstr "PAUSE"
 
 msgctxt "PlayerMenu.ZoomIn"
 msgid "Zoom"
-msgstr ""
+msgstr "Zoom"
 
 msgctxt "PlayerMenu.ZoomOut"
 msgid "Zoom"
-msgstr ""
+msgstr "Zoom"
 
 msgctxt "PlayerMenu.Rotate"
 msgid "Rotate"
-msgstr ""
+msgstr "Pivoter"
 
 msgctxt "???"
 msgid "???"
-msgstr ""
+msgstr "???"
 
 msgctxt "Menu.Notify.Added"
 msgid "picked up"
-msgstr ""
+msgstr "Objet récupéré :"
 
 msgctxt "Menu.Notify.Achievement"
 msgid " achieved"
-msgstr ""
+msgstr " débloqué"
 
 msgctxt "Menu.Notify.Quest"
 msgid "To do:"
-msgstr ""
+msgstr "À faire :"
 
 msgctxt "Notify.Polaroid.Received"
 msgid " picked up polaroid"
-msgstr ""
+msgstr " Polaroid récupéré"
 
 msgctxt "Quest.ShoesOff"
 msgid "take my shoes off"
-msgstr ""
+msgstr "enlever mes chaussures"
 
 msgctxt "Quest.ShoesOff.Desc"
 msgid "Mum wants me to put my shoes in the shoe cabinet."
-msgstr ""
+msgstr "Maman veut que je range mes chaussures dans le meuble à chaussures."
 
 msgctxt "Quest.HallwayBday"
 msgid "find birthday decorations"
-msgstr ""
+msgstr "trouver les décorations d’anniversaire"
 
 msgctxt "Quest.HallwayBday.Desc"
 msgid "I'm sure Mum has \"tidied\" the birthday decorations in some cupboard in the hallway."
-msgstr ""
+msgstr "Je parie que Maman a « rangé » les décorations d’anniversaire dans un placard du couloir."
 
 msgctxt "Quest.HallwayLetter"
 msgid "read my letter"
-msgstr ""
+msgstr "lire ma lettre"
 
 msgctxt "Quest.HallwayLetter.Desc"
 msgid "Mum must've left my letter in the cupboard by the front door."
-msgstr ""
+msgstr "Maman a dû laisser ma lettre dans le placard près de la porte d’entrée."
 
 msgctxt "Quest.USB"
 msgid "open USB stick on my computer"
-msgstr ""
+msgstr "ouvrir la clé USB sur mon ordi"
 
 msgctxt "Quest.USB.Desc"
 msgid "I need to get to my PC in my old bedroom to see what's on the creepy USB stick."
-msgstr ""
+msgstr "Il faut que j’aille sur mon PC dans mon ancienne chambre pour voir ce qu’il y a sur cette clé USB flippante."
 
 msgctxt "Quest.USB.2"
 msgid "ask Mum where my computer went"
-msgstr ""
+msgstr "demander à Maman où est passé mon ordi"
 
 msgctxt "Quest.USB.2.Desc"
 msgid "I need to find my computer so I can see what's on this USB stick."
-msgstr ""
+msgstr "Il faut que je retrouve mon ordi pour voir ce qu’il y a sur cette clé USB."
 
 msgctxt "Quest.USB.3"
 msgid "get to PC in Millie's room"
-msgstr ""
+msgstr "accéder au PC dans la chambre de Millie"
 
 msgctxt "Quest.USB.3.Desc"
 msgid "I need to work out how to crack Millie's passcode. Wasn't there a sticker next to her door?<newLine>Maybe the code has something to do with that."
-msgstr ""
+msgstr "Il faut que je trouve comment craquer le mot de passe de Millie. Il n’y avait pas un autocollant à côté de sa porte ?<newLine>Le code a peut-être un rapport avec ça."
 
 msgctxt "Quest.USB.4"
 msgid "confront Dr. Goodwin"
-msgstr ""
+msgstr "confronter le Dr Goodwin"
 
 msgctxt "Quest.USB.4.Desc"
 msgid "He lied to me..."
-msgstr ""
+msgstr "Il m’a menti…"
 
 msgctxt "Quest.USB.5"
 msgid "speak with my family"
-msgstr ""
+msgstr "parler à ma famille"
 
 msgctxt "Quest.USB.5.Desc"
 msgid "It's time to face my family."
-msgstr ""
+msgstr "Il est temps d’affronter ma famille."
 
 msgctxt "Quest.Act1.Bday"
 msgid "find birthday decorations"
-msgstr ""
+msgstr "trouver les décorations d’anniversaire"
 
 msgctxt "Quest.Act1.Bday.Desc"
 msgid "There must be decorations somewhere around the house."
-msgstr ""
+msgstr "Il doit bien y avoir des décorations quelque part dans la maison."
 
 msgctxt "Quest.Act1.Tea"
 msgid "make tea"
-msgstr ""
+msgstr "faire le thé"
 
 msgctxt "Quest.Act1.Tea.Desc"
 msgid "Mum wants someone to help her make tea."
-msgstr ""
+msgstr "Maman veut que quelqu’un l’aide à faire le thé."
 
 msgctxt "Quest.Act1.AppleCrumble"
 msgid "help Millie with apple crumble"
-msgstr ""
+msgstr "aider Millie avec le crumble aux pommes"
 
 msgctxt "Quest.Act1.AppleCrumble.Desc"
 msgid "I need to throw away the burnt apple crumble."
-msgstr ""
+msgstr "Il faut que je jette le crumble aux pommes brûlé."
 
 msgctxt "Quest.Act1.Backpack"
 msgid "bring backpack to my room"
-msgstr ""
+msgstr "monter mon sac à dos dans ma chambre"
 
 msgctxt "Quest.Act1.Backpack.Desc"
 msgid "Mum asked me to bring my stuff to my room."
-msgstr ""
+msgstr "Maman m’a demandé de monter mes affaires dans ma chambre."
 
 msgctxt "Quest.Act1.Bonbons"
 msgid "find bonbons"
-msgstr ""
+msgstr "trouver des bonbons"
 
 msgctxt "Quest.Act1.Bonbons.Desc"
 msgid "Grandma loves Picola bonbons. I bet I still have some in my room."
-msgstr ""
+msgstr "Mamie adore les bonbons Picola. Je parie qu’il m’en reste dans ma chambre."
 
 msgctxt "Quest.Act1.5.BonbonsGrandma"
 msgid "give Grandma bonbons"
-msgstr ""
+msgstr "donner les bonbons à Mamie"
 
 msgctxt "Quest.Act1.5.BonbonsGrandma.Desc"
 msgid "Grandma loves these sweets!"
-msgstr ""
+msgstr "Mamie adore ces bonbons !"
 
 msgctxt "Quest.Act1.5.Doorbell"
 msgid "don't open the front door"
-msgstr ""
+msgstr "ne pas ouvrir la porte d’entrée"
 
 msgctxt "Quest.Act1.5.Doorbell.Desc"
 msgid "Mum doesn't want me to let in Alan."
-msgstr ""
+msgstr "Maman ne veut pas que je laisse entrer Alan."
 
 msgctxt "Quest.Act2.Room"
 msgid "go to my room"
-msgstr ""
+msgstr "aller dans ma chambre"
 
 msgctxt "Quest.Act2.Room.Desc"
 msgid "I can't believe I'm being put into time out."
-msgstr ""
+msgstr "J’arrive pas à croire qu’on me mette au coin."
 
 msgctxt "Quest.Act2.EggHunt"
 msgid "easter egg hunt"
-msgstr ""
+msgstr "chasse aux oeufs"
 
 msgctxt "Quest.Act2.EggHunt.Desc"
 msgid "Mum really wants us to do this, even though we're all adults now."
-msgstr ""
+msgstr "Maman tient vraiment à ce qu’on la fasse, même si on est tous adultes maintenant."
 
 msgctxt "Quest.Act2.InvestigateShed"
 msgid "investigate shed"
-msgstr ""
+msgstr "fouiller la cabane"
 
 msgctxt "Quest.Act2.InvestigateShed.Desc"
 msgid "I bet there are clues to what's going on in the shed."
-msgstr ""
+msgstr "Je parie qu’il y a des indices sur ce qui se passe dans la cabane."
 
 msgctxt "Quest.Act2.InvestigateMom"
 msgid "snoop in Mum's room"
-msgstr ""
+msgstr "fouiner dans la chambre de Maman"
 
 msgctxt "Quest.Act2.InvestigateMom.Desc"
 msgid "I bet there's more clues to this madness in Mum's room."
-msgstr ""
+msgstr "Je parie qu’il y a d’autres indices sur toute cette folie dans la chambre de Maman."
 
 msgctxt "Quest.Act2.MomLock"
 msgid "unlock Mum's nightstand"
-msgstr ""
+msgstr "déverrouiller la table de chevet de Maman"
 
 msgctxt "Quest.Act2.MomLock.Desc"
 msgid "I can't remember her birthday, but surely someone else can."
-msgstr ""
+msgstr "Je me souviens pas de sa date d’anniversaire, mais quelqu’un d’autre doit bien s’en souvenir."
 
 msgctxt "Quest.Act2.ReturnTherapist"
 msgid "show evidence to Dr. Goodwin"
-msgstr ""
+msgstr "montrer les preuves au Dr Goodwin"
 
 msgctxt "Quest.Act2.ReturnTherapist.Desc"
 msgid "I think I have the proof I need to convince Dr. Goodwin my family are up to no good."
-msgstr ""
+msgstr "Je crois que j’ai de quoi convaincre le Dr Goodwin que ma famille mijote quelque chose de louche."
 
 msgctxt "Quest.Act3.HannahRoom"
 msgid "explore Hannah's room"
-msgstr ""
+msgstr "explorer la chambre d’Hannah"
 
 msgctxt "Quest.Act3.HannahRoom.Desc"
 msgid "There have to be more clues to what's going on."
-msgstr ""
+msgstr "Il doit y avoir d’autres indices sur ce qui se passe."
 
 msgctxt "Quest.Act3.BdayCake.Recipe"
 msgid "find golden syrup cake recipe"
-msgstr ""
+msgstr "trouver la recette du gâteau au golden syrup"
 
 msgctxt "Quest.Act3.BdayCake.Recipe.Desc"
 msgid "I need to find Grandma's recipe book."
-msgstr ""
+msgstr "Il faut que je trouve le livre de recettes de Mamie."
 
 msgctxt "Quest.Act3.BdayCake.Ingredients"
 msgid "make birthday cake for grandma"
-msgstr ""
+msgstr "faire un gâteau d’anniversaire pour Mamie"
 
 msgctxt "Quest.Act3.BdayCake.Ingredients.Desc"
 msgid "I need to make the best golden syrup cake for Grandma."
-msgstr ""
+msgstr "Il faut que je fasse le meilleur gâteau au golden syrup pour Mamie."
 
 msgctxt "Quest.Act3.BdayCake.AppleCrumble"
 msgid "throw away apple crumble"
-msgstr ""
+msgstr "jeter le crumble aux pommes"
 
 msgctxt "Quest.Act3.BdayCake.AppleCrumble.Desc"
 msgid "I can't bloody believe this. Grandma didn't deserve this."
-msgstr ""
+msgstr "J’y crois pas, purée. Mamie méritait pas ça."
 
 msgctxt "Quest.PlaceBdayDecorations"
 msgid "place birthday decorations"
-msgstr ""
+msgstr "installer les décorations d’anniversaire"
 
 msgctxt "Quest.PlaceBdayDecorations.Desc"
 msgid "I need to replace all the Easter decorations with the birthday ones I found."
-msgstr ""
+msgstr "Il faut que je remplace toutes les décorations de Pâques par celles d’anniversaire que j’ai trouvées."
 
 msgctxt "Grandma"
 msgid "Grandma"
-msgstr ""
+msgstr "Mamie"
 
 msgctxt "Hannah"
 msgid "Hannah"
-msgstr ""
+msgstr "Hannah"
 
 msgctxt "Jess"
 msgid "Jess"
-msgstr ""
+msgstr "Jess"
 
 msgctxt "Millie"
 msgid "Millie"
-msgstr ""
+msgstr "Millie"
 
 msgctxt "Mom"
 msgid "Mum"
-msgstr ""
+msgstr "Maman"
 
 msgctxt "Thera"
 msgid "Dr. Goodwin"
-msgstr ""
+msgstr "Dr Goodwin"
 
 msgctxt "Uncle"
 msgid "Alan"
-msgstr ""
+msgstr "Alan"
 
 msgctxt "Boy"
 msgid "Boy"
-msgstr ""
+msgstr "Garçon"
 
 msgctxt "Demo.Wishlist.Now"
 msgid "Wishlist Now!"
-msgstr ""
+msgstr "Ajoutez à votre liste de souhaits !"
 
 msgctxt "Demo.Wishlist"
 msgid "Wishlist"
-msgstr ""
+msgstr "Liste de souhaits"
 
 msgctxt "Demo.Exit"
 msgid "Main Menu"
-msgstr ""
+msgstr "Menu principal"
 
 msgctxt "Demo.Thanks"
 msgid "Thanks for playing!"
-msgstr ""
+msgstr "Merci d’avoir joué !"
 
 msgctxt "Demo.Discord"
 msgid "Discord"
-msgstr ""
+msgstr "Discord"
 
 msgctxt "Items.Test"
 msgid "Mom's Key"
-msgstr ""
+msgstr "Clé de Maman"
 
 msgctxt "Items.Bonbons"
 msgid "Bonbons"
-msgstr ""
+msgstr "Bonbons"
 
 msgctxt "Items.Bonbons.Desc"
 msgid "Grandma loves these, I'm sure they will cheer her up."
-msgstr ""
+msgstr "Mamie adore ces bonbons, ça va sûrement lui remonter le moral."
 
 msgctxt "Items.ChickenUSB"
 msgid "USB Stick"
-msgstr ""
+msgstr "Clé USB"
 
 msgctxt "Items.ChickenUSB.Desc"
 msgid "Weirdly ominous."
-msgstr ""
+msgstr "Bizarrement inquiétante."
 
 msgctxt "Items.BurntAppleCrumble"
 msgid "Burnt Apple Crumble"
-msgstr ""
+msgstr "Crumble aux pommes brûlé"
 
 msgctxt "Items.BurntAppleCrumble.Desc"
 msgid "Millie always get distracted while cooking."
-msgstr ""
+msgstr "Millie se laisse toujours distraire quand elle cuisine."
 
 msgctxt "Items.BdayDecorations"
 msgid "Birthday Decorations"
-msgstr ""
+msgstr "Décorations d’anniversaire"
 
 msgctxt "Items.BdayDecorations.Desc"
 msgid "I need to put these up so Grandma has a great birthday."
-msgstr ""
+msgstr "Il faut que je les installe pour que Mamie passe un super anniversaire."
 
 msgctxt "Items.EasterEgg"
 msgid "Easter Egg Nest"
-msgstr ""
+msgstr "Nid d’oeufs de Pâques"
 
 msgctxt "Items.EasterEgg.Desc"
 msgid "Wow, Mum really put in a lot of effort this year."
-msgstr ""
+msgstr "Ouah, Maman s’est vraiment donné du mal cette année."
 
 msgctxt "Items.MomKey"
 msgid "Key to Mum's room"
-msgstr ""
+msgstr "Clé de la chambre de Maman"
 
 msgctxt "Items.MomKey.Desc"
 msgid "I'm sure there will be some clues in Mum's room."
-msgstr ""
+msgstr "Je suis sûre qu’il y aura des indices dans la chambre de Maman."
 
 msgctxt "Items.GrandmaWill"
 msgid "Grandma's Will"
-msgstr ""
+msgstr "Testament de Mamie"
 
 msgctxt "Items.GrandmaWill.Desc"
 msgid "Why is everything left to Alan?"
-msgstr ""
+msgstr "Pourquoi tout revient à Alan ?"
 
 msgctxt "Items.HannahKey"
 msgid "Key to Hannah's room"
-msgstr ""
+msgstr "Clé de la chambre d’Hannah"
 
 msgctxt "Items.HannahKey.Desc"
 msgid "How did Dr. Goodwin have this key? I should really see what's in Hannah's room."
-msgstr ""
+msgstr "Comment le Dr Goodwin a eu cette clé ? Il faut vraiment que j’aille voir ce qu’il y a dans la chambre d’Hannah."
 
 msgctxt "Items.Milk"
 msgid "Milk"
-msgstr ""
+msgstr "Lait"
 
 msgctxt "Items.Milk.Desc"
 msgid "Blue milk, best milk."
-msgstr ""
+msgstr "Lait entier, meilleur lait."
 
 msgctxt "Items.Eggs"
 msgid "Eggs"
-msgstr ""
+msgstr "Oeufs"
 
 msgctxt "Items.Eggs.Desc"
 msgid "I hope Mum bought the free range ones."
-msgstr ""
+msgstr "J’espère que Maman a pris des oeufs de poules en plein air."
 
 msgctxt "Items.Flour"
 msgid "Flour"
-msgstr ""
+msgstr "Farine"
 
 msgctxt "Items.Flour.Desc"
 msgid "The base ingredient for every good cake."
-msgstr ""
+msgstr "L’ingrédient de base de tout bon gâteau."
 
 msgctxt "Items.GoldenSyrup"
 msgid "Golden Syrup"
-msgstr ""
+msgstr "Golden syrup"
 
 msgctxt "Items.GoldenSyrup.Desc"
 msgid "A sticky delight."
-msgstr ""
+msgstr "Un délice qui colle aux doigts."
 
 msgctxt "Items.BdayCakeTin"
 msgid "Cake Mixture"
-msgstr ""
+msgstr "Pâte à gâteau"
 
 msgctxt "Items.BdayCakeTin.Desc"
 msgid "Grandma's going to love this."
-msgstr ""
+msgstr "Mamie va adorer."
 
 msgctxt "Items.AppleCrumble"
 msgid "Fresh Apple Crumble"
-msgstr ""
+msgstr "Crumble aux pommes tout frais"
 
 msgctxt "Items.AppleCrumble.Desc"
 msgid "NOT a birthday cake."
-msgstr ""
+msgstr "PAS un gâteau d’anniversaire."
 
 msgctxt "Items.BangBangBill"
 msgid "Bang Bang Clean Bill"
-msgstr ""
+msgstr "Facture Bang Bang Clean"
 
 msgctxt "Items.BangBangBill.Desc"
 msgid "Mum always impulse buys when she's stressed but this is a bit much."
-msgstr ""
+msgstr "Maman fait toujours des achats compulsifs quand elle est stressée, mais là, c’est un peu beaucoup."
 
 msgctxt "Items.Cassette"
 msgid "Cassette"
-msgstr ""
+msgstr "Cassette"
 
 msgctxt "Items.Cassette.Desc"
 msgid "What secrets are hiding within this tape?"
-msgstr ""
+msgstr "Quels secrets se cachent dans cette cassette ?"
 
 msgctxt "Polaroid.2022.1"
 msgid "Christmas, 2022<newLine>Hannah and Eduardo"
-msgstr ""
+msgstr "Noël 2022<newLine>Hannah et Eduardo"
 
 msgctxt "Polaroid.2017.2"
 msgid "Jess' first club night, 2017<newLine>Hannah and Jess"
-msgstr ""
+msgstr "Première soirée en boîte de Jess, 2017<newLine>Hannah et Jess"
 
 msgctxt "Polaroid.2016.1"
 msgid "The Peak District Hike, 2016<newLine>Alan and Susan (and Cathy)"
-msgstr ""
+msgstr "Randonnée dans le Peak District, 2016<newLine>Alan et Susan (et Cathy)"
 
 msgctxt "Polaroid.2015.1"
 msgid "Barcelona Holiday, 2015<newLine>Millie, Jess and Susan"
-msgstr ""
+msgstr "Vacances à Barcelone, 2015<newLine>Millie, Jess et Susan"
 
 msgctxt "Polaroid.1995.1"
 msgid "Alan and Cathy's anniversary, 1995<newLine>Alan and Cathy"
-msgstr ""
+msgstr "Anniversaire de mariage d’Alan et Cathy, 1995<newLine>Alan et Cathy"
 
 msgctxt "Polaroid.2012.1"
 msgid "Easter Shrabble Match, 2012<newLine>Millie, Hannah, Jess, Susan and Agnes"
-msgstr ""
+msgstr "Partie de Shrabble à Pâques, 2012<newLine>Millie, Hannah, Jess, Susan et Agnes"
 
 msgctxt "Polaroid.2011.1"
 msgid "Dino Park with Grandma, 2011<newLine>Jess and Millie"
-msgstr ""
+msgstr "Parc des dinosaures avec Mamie, 2011<newLine>Jess et Millie"
 
 msgctxt "Polaroid.2011.2"
 msgid "Hannah's room, 2011<newLine>Hannah, Millie and Jess"
-msgstr ""
+msgstr "La chambre de Hannah, 2011<newLine>Hannah, Millie et Jess"
 
 msgctxt "Polaroid.2008.1"
 msgid "Halloween, 2008<newLine>Susan and Jess"
-msgstr ""
+msgstr "Halloween 2008<newLine>Susan et Jess"
 
 msgctxt "Polaroid.2008.2"
 msgid "Baby Millie, 2008<newLine>Millie and Jess"
-msgstr ""
+msgstr "Millie bébé, 2008<newLine>Millie et Jess"
 
 msgctxt "Polaroid.2007.1"
 msgid "Jess' birthday, 2007<newLine>Jess and Hannah"
-msgstr ""
+msgstr "Anniversaire de Jess, 2007<newLine>Jess et Hannah"
 
 msgctxt "Polaroid.2002.1"
 msgid "Agnes' garden, 2002<newLine> Agnes and Jess"
-msgstr ""
+msgstr "Le jardin d’Agnes, 2002<newLine> Agnes et Jess"
 
 msgctxt "Polaroid.1989.1"
 msgid "Agnes' garden, 1989<newLine>Susan and Alan"
-msgstr ""
+msgstr "Le jardin d’Agnes, 1989<newLine>Susan et Alan"
 
 msgctxt "Polaroid.1959.1"
 msgid "Mr and Mrs Huntsley, 1959<newLine>Richard and Agnes"
-msgstr ""
+msgstr "M. et Mme Huntsley, 1959<newLine>Richard et Agnes"
 
 msgctxt "Object.Polaroid"
 msgid "Polaroid Photo"
-msgstr ""
+msgstr "Photo Polaroid"
 
 msgctxt "Object.Hallway.MillieShoe"
 msgid "Millie's Shoe"
-msgstr ""
+msgstr "Chaussure de Millie"
 
 msgctxt "Object.Hallway.ShoeMom"
 msgid "Mum's Shoe"
-msgstr ""
+msgstr "Chaussure de Maman"
 
 msgctxt "Object.Hallway.ShoeHannah"
 msgid "Hannah's Shoe"
-msgstr ""
+msgstr "Chaussure de Hannah"
 
 msgctxt "Object.Hallway.BusinessBook"
 msgid "Business Book"
-msgstr ""
+msgstr "Livre de business"
 
 msgctxt "Object.Hallway.Canvas"
 msgid "Painting"
-msgstr ""
+msgstr "Tableau"
 
 msgctxt "Object.Hallway.Letter"
 msgid "Letter"
-msgstr ""
+msgstr "Lettre"
 
 msgctxt "Object.Hallway.USB"
 msgid "USB Stick"
-msgstr ""
+msgstr "Clé USB"
 
 msgctxt "Object.Hallway.ShoeSpace"
 msgid "Place Shoes"
-msgstr ""
+msgstr "Ranger les chaussures"
 
 msgctxt "Object.Kitchen.Teapot"
 msgid "Teapot"
-msgstr ""
+msgstr "Théière"
 
 msgctxt "Object.Kitchen.BdayDeco"
 msgid "Birthday Decoration"
-msgstr ""
+msgstr "Décoration d’anniversaire"
 
 msgctxt "Object.Kitchen.BurntAppleCrumble"
 msgid "Burnt Apple Crumble"
-msgstr ""
+msgstr "Crumble aux pommes brûlé"
 
 msgctxt "Object.Kitchen.PlaceBurntAC"
 msgid "Throw Apple Crumble"
-msgstr ""
+msgstr "Jeter le crumble aux pommes"
 
 msgctxt "Object.Kitchen.Aloe"
 msgid "Aloe Drink"
-msgstr ""
+msgstr "Boisson à l’aloe vera"
 
 msgctxt "Object.Kitchen.ChickenPlush"
 msgid "Chicken Plush"
-msgstr ""
+msgstr "Poulet en peluche"
 
 msgctxt "Object.LivRoom.MotorbikeHelmet"
 msgid "Motorbike Helmet"
-msgstr ""
+msgstr "Casque de moto"
 
 msgctxt "Object.LivRoom.FilmScript"
 msgid "Film Script Draft"
-msgstr ""
+msgstr "Brouillon de scénario"
 
 msgctxt "Object.LivRoom.Vape"
 msgid "Vape"
-msgstr ""
+msgstr "Vapoteuse"
 
 msgctxt "Object.LivRoom.Shrabble"
 msgid "Shrabble"
-msgstr ""
+msgstr "Shrabble"
 
 msgctxt "Object.LivRoom.Cassette"
 msgid "Cassette Tape"
-msgstr ""
+msgstr "Cassette audio"
 
 msgctxt "Object.LivRoom.MilliePortfolio"
 msgid "Millie's Portfolio"
-msgstr ""
+msgstr "Portfolio de Millie"
 
 msgctxt "Object.LivRoom.Decoration"
 msgid "Replace Decoration"
-msgstr ""
+msgstr "Remplacer la décoration"
 
 msgctxt "Object.LivRoom.Chair"
 msgid "Sit Down"
-msgstr ""
+msgstr "S’asseoir"
 
 msgctxt "Object.BedJess.Tea"
 msgid "Tea"
-msgstr ""
+msgstr "Thé"
 
 msgctxt "Object.BedJess.BodyPillow"
 msgid "Body Pillow"
-msgstr ""
+msgstr "Dakimakura"
 
 msgctxt "Object.BedJess.Backpack"
 msgid "Place Backpack"
-msgstr ""
+msgstr "Poser le sac à dos"
 
 msgctxt "Obkect.BedJess.Bonbons"
 msgid "Bonbons"
-msgstr ""
+msgstr "Bonbons"
 
 msgctxt "Object.BedJess.BdayCandles"
 msgid "Birthday Candles"
-msgstr ""
+msgstr "Bougies d’anniversaire"
 
 msgctxt "Object.BedJess.HannahKey"
 msgid "Room Key"
-msgstr ""
+msgstr "Clé de chambre"
 
 msgctxt "Object.BedJess.Manga"
 msgid "Manga"
-msgstr ""
+msgstr "Manga"
 
 msgctxt "Object.Yard.EasterEgg"
 msgid "Easter Egg Nest"
-msgstr ""
+msgstr "Nid d’oeufs de Pâques"
 
 msgctxt "Object.Shed.MomKey"
 msgid "Mum's Room Key"
-msgstr ""
+msgstr "Clé de la chambre de Maman"
 
 msgctxt "Object.Shed.BangBangBill"
 msgid "Receipt"
-msgstr ""
+msgstr "Facture"
 
 msgctxt "Object.Shed.OwlFigurine"
 msgid "Porcelain Owl"
-msgstr ""
+msgstr "Chouette en porcelaine"
 
 msgctxt "Object.Shed.Trophy"
 msgid "Trophy"
-msgstr ""
+msgstr "Trophée"
 
 msgctxt "Object.Shed.CassettePlayer"
 msgid "Cassette Player"
-msgstr ""
+msgstr "Lecteur de cassettes"
 
 msgctxt "Object.MomRoom.GrandmaWill"
 msgid "Grandma's Will"
-msgstr ""
+msgstr "Testament de Mamie"
 
 msgctxt "Object.MomRoom.CavemanBook"
 msgid "Caveman Book?"
-msgstr ""
+msgstr "Livre d’homme des cavernes ?"
 
 msgctxt "Object.MomRoom.Lock"
 msgid "Lock"
-msgstr ""
+msgstr "Cadenas"
 
 msgctxt "Object.MomRoom.Painting"
 msgid "Painting"
-msgstr ""
+msgstr "Tableau"
 
 msgctxt "Object.MomRoom.PictureFrame"
 msgid "Picture Frame"
-msgstr ""
+msgstr "Cadre photo"
 
 msgctxt "Object.MomRoom.PostItNote"
 msgid "Sticky Note"
-msgstr ""
+msgstr "Post-it"
 
 msgctxt "Object.MomRoom.WeddingDress"
 msgid "Wedding Dress"
-msgstr ""
+msgstr "Robe de mariée"
 
 msgctxt "Object.Kitchen.Eggs"
 msgid "Eggs"
-msgstr ""
+msgstr "Oeufs"
 
 msgctxt "Object.Kitchen.Milk"
 msgid "Milk"
-msgstr ""
+msgstr "Lait"
 
 msgctxt "Object.Kitchen.Flour"
 msgid "Flour"
-msgstr ""
+msgstr "Farine"
 
 msgctxt "Object.Kitchen.GoldenSyrup"
 msgid "Golden Syrup"
-msgstr ""
+msgstr "Golden syrup"
 
 msgctxt "Object.Kitchen.MixingBowl"
 msgid "Mixing Bowl"
-msgstr ""
+msgstr "Saladier"
 
 msgctxt "Object.HannahRoom.Cookbook"
 msgid "Cookbook"
-msgstr ""
+msgstr "Livre de recettes"
 
 msgctxt "Object.HannahRoom.Trophy"
 msgid "Trophy"
-msgstr ""
+msgstr "Trophée"
 
 msgctxt "Object.HannahRoom.GameCartridge"
 msgid "Game Cartridge"
-msgstr ""
+msgstr "Cartouche de jeu"
 
 msgctxt "Object.HannahRoom.Phone"
 msgid "Phone"
-msgstr ""
+msgstr "Téléphone"
 
 msgctxt "Object.HannahRoom.Drawing"
 msgid "Drawing"
-msgstr ""
+msgstr "Dessin"
 
 msgctxt "Object.HannahRoom.TShirt"
 msgid "Band T-Shirt"
-msgstr ""
+msgstr "T-shirt de groupe"
 
 msgctxt "Object.Kitchen.CakeTin"
 msgid "Cake Batter"
-msgstr ""
+msgstr "Pâte à gâteau"
 
 msgctxt "Object.Kitchen.AppleCrumble"
 msgid "Apple Crumble"
-msgstr ""
+msgstr "Crumble aux pommes"
 
 msgctxt "Object.Kitchen.CakeSpace"
 msgid "Place Cake"
-msgstr ""
+msgstr "Poser le gâteau"
 
 msgctxt "Object.Kitchen.Candles"
 msgid "Place Birthday Candles"
-msgstr ""
+msgstr "Planter les bougies d’anniversaire"
 
 msgctxt "Object.Bathroom.HairDye"
 msgid "Pink Hair Dye"
-msgstr ""
+msgstr "Teinture rose"
 
 msgctxt "Object.Bathroom.CleaningProduct"
 msgid "Cleaning Product"
-msgstr ""
+msgstr "Produit ménager"
 
 msgctxt "Object.Attic.Cigarettes"
 msgid "Cigarettes"
-msgstr ""
+msgstr "Cigarettes"
 
 msgctxt "Object.Attic.ButterflyBellJar"
 msgid "Bell Jar"
-msgstr ""
+msgstr "Cloche en verre"
 
 msgctxt "Object.Attic.Plushie"
 msgid "Plushie"
-msgstr ""
+msgstr "Peluche"
 
 msgctxt "Object.Attic.Coin"
 msgid "Ancient Coin"
-msgstr ""
+msgstr "Pièce ancienne"
 
 msgctxt "Object.Attic.Computer"
 msgid "Computer"
-msgstr ""
+msgstr "Ordinateur"
 
 msgctxt "Object.Attic.SecurityPanel"
 msgid "Security Panel"
-msgstr ""
+msgstr "Digicode"
 
 msgctxt "Credits.Title"
 msgid "CREDITS"
-msgstr ""
+msgstr "CRÉDITS"
 
 msgctxt "Credits.Freelance"
 msgid "Freelance"
-msgstr ""
+msgstr "Freelances"
 
 msgctxt "Credits.VA"
 msgid "Voice Actors"
-msgstr ""
+msgstr "Comédiens de doublage"
 
 msgctxt "Credits.FF"
 msgid "Future Friends"
-msgstr ""
+msgstr "Future Friends"
 
 msgctxt "Credits.Plugins"
 msgid "Plugins"
-msgstr ""
+msgstr "Plugins"
 
 msgctxt "Credits.Thanks"
 msgid "Special Thanks"
-msgstr ""
+msgstr "Remerciements"
 
 msgctxt "Credits.Translation"
 msgid "Translation"
-msgstr ""
+msgstr "Traduction"
 
 msgctxt "Letter.Address"
 msgid "Jessica Huntsley<newLine>17 Highfield Avenue<newLine>NR37 7RD Eldershot"
-msgstr ""
+msgstr "Jessica Huntsley<newLine>17 Highfield Avenue<newLine>NR37 7RD Eldershot"
 
 msgctxt "Letter.Date"
 msgid "7th April 2025"
-msgstr ""
+msgstr "7 avril 2025"
 
 msgctxt "Letter.Body"
 msgid "Dear Jessica Huntsley,<newLine><newLine>This is a reminder that your <b>Worksearcher's Allowance</b> is running out by <b>April 30th</b> 2025.<newLine>Please get in contact with your work coach <b>Ronald Cheddar</b> to talk about your options."
-msgstr ""
+msgstr "Madame Jessica Huntsley,<newLine><newLine>Nous vous rappelons que vos droits à l’<b>Allocation de recherche d’emploi</b> prendront fin le <b>30 avril</b> 2025.<newLine>Merci de prendre contact avec votre conseiller emploi, <b>Ronald Cheddar</b>, afin d’étudier les options qui s’offrent à vous."
 
 msgctxt "Letter.SignOff"
 msgid "Priscilla Randolph<newLine>Administrative Staff<newLine>Work Centre Plus"
-msgstr ""
+msgstr "Priscilla Randolph<newLine>Personnel administratif<newLine>Work Centre Plus"
 
 msgctxt "BangBangBill.Address"
 msgid "Susan Huntsley<newLine>17 Highfield Avenue<newLine>NR37 7RD Eldershot"
-msgstr ""
+msgstr "Susan Huntsley<newLine>17 Highfield Avenue<newLine>NR37 7RD Eldershot"
 
 msgctxt "BangBangBill.Invoice"
 msgid "Invoice"
-msgstr ""
+msgstr "Facture"
 
 msgctxt "BangBangBill.InvoiceNo"
 msgid "invoice number"
-msgstr ""
+msgstr "numéro de facture"
 
 msgctxt "BangBangBill.InvoiceNo.Desc"
 msgid "201399"
-msgstr ""
+msgstr "201399"
 
 msgctxt "BangBangBill.BillingDate"
 msgid "billing date"
-msgstr ""
+msgstr "date de facturation"
 
 msgctxt "BangBangBill.BillingDate.Desc"
 msgid "01.03.2025"
-msgstr ""
+msgstr "01.03.2025"
 
 msgctxt "BangBangBill.OrderDate"
 msgid "order date"
-msgstr ""
+msgstr "date de commande"
 
 msgctxt "BangBangBill.OrderDate.Desc"
 msgid "24.02.2025"
-msgstr ""
+msgstr "24.02.2025"
 
 msgctxt "BangBangBill.PaymentDate"
 msgid "payment date"
-msgstr ""
+msgstr "date de paiement"
 
 msgctxt "BangBangBill.PaymentDate.Desc"
 msgid "01.03.2025"
-msgstr ""
+msgstr "01.03.2025"
 
 msgctxt "BangBangBill.ShippingDate"
 msgid "shipping date"
-msgstr ""
+msgstr "date d’expédition"
 
 msgctxt "BangBangBill.ShippingDate.Desc"
 msgid "03.03.2025"
-msgstr ""
+msgstr "03.03.2025"
 
 msgctxt "BangBangBill.PaymentMethod"
 msgid "payment method"
-msgstr ""
+msgstr "mode de paiement"
 
 msgctxt "BangBangBill.PaymentMethod.Desc"
 msgid "bank transfer"
-msgstr ""
+msgstr "virement bancaire"
 
 msgctxt "Quiz.Title"
 msgid "Evaluation Test"
-msgstr ""
+msgstr "Test d’évaluation"
 
 msgctxt "Quiz.Author"
 msgid "by Dr. Matthew Goodwin"
-msgstr ""
+msgstr "par le Dr Matthew Goodwin"
 
 msgctxt "Quiz.Answer.StrongAgree"
 msgid "Strongly Agree"
-msgstr ""
+msgstr "Tout à fait d’accord"
 
 msgctxt "Quiz.Answer.Agree"
 msgid "Agree"
-msgstr ""
+msgstr "D’accord"
 
 msgctxt "Quiz.Answer.Disagree"
 msgid "Disagree"
-msgstr ""
+msgstr "Pas d’accord"
 
 msgctxt "Quiz.Answer.StrongDisagree"
 msgid "Strongly Disagree"
-msgstr ""
+msgstr "Pas du tout d’accord"
 
 msgctxt "Quiz.Answer.Yes"
 msgid "Yes"
-msgstr ""
+msgstr "Oui"
 
 msgctxt "Quiz.Answer.No"
 msgid "No"
-msgstr ""
+msgstr "Non"
 
 msgctxt "Quiz.Answer.Anger"
 msgid "Anger"
-msgstr ""
+msgstr "Colère"
 
 msgctxt "Quiz.Answer.Disgust"
 msgid "Disgust"
-msgstr ""
+msgstr "Dégoût"
 
 msgctxt "Quiz.Answer.Fear"
 msgid "Fear"
-msgstr ""
+msgstr "Peur"
 
 msgctxt "Quiz.Answer.Relief"
 msgid "Relief"
-msgstr ""
+msgstr "Soulagement"
 
 msgctxt "Quiz01.Question01"
 msgid "It's been a while since you've last visited home, Jessica. What does home mean to you?"
-msgstr ""
+msgstr "Cela fait longtemps que vous n’êtes pas rentrée chez vous, Jessica. Que représente la maison pour vous ?"
 
 msgctxt "Quiz01.Question02"
 msgid "Didn't it seem strange how your mother greeted Grandma?<newLine>Why do you think she was so cold towards her?"
-msgstr ""
+msgstr "N’avez-vous pas trouvé étrange la façon dont votre mère a accueilli votre grand-mère ?<newLine>Pourquoi, selon vous, s’est-elle montrée si froide avec elle ?"
 
 msgctxt "Quiz01.Question03"
 msgid "Your two sisters seemed to be hiding something.<newLine>Why do you think you were left out of their discussion?"
-msgstr ""
+msgstr "Vos deux soeurs semblaient cacher quelque chose.<newLine>Pourquoi, selon vous, avez-vous été tenue à l’écart de leur conversation ?"
 
 msgctxt "Quiz01.Question04"
 msgid "What did it make you feel when you saw Millie had burnt the apple crumble?"
-msgstr ""
+msgstr "Qu’avez-vous ressenti en voyant que Millie avait brûlé le crumble aux pommes ?"
 
 msgctxt "Quiz01.Question05"
 msgid "Do you think your family can trust you, Jessica?"
-msgstr ""
+msgstr "Pensez-vous que votre famille peut vous faire confiance, Jessica ?"
 
 msgctxt "Quiz01.Question06"
 msgid "Who do you think you can trust the most right now?"
-msgstr ""
+msgstr "En qui pensez-vous pouvoir avoir le plus confiance en ce moment ?"
 
 msgctxt "Quiz01.Question07"
 msgid "Who do you think you can trust the least?"
-msgstr ""
+msgstr "En qui pensez-vous pouvoir avoir le moins confiance ?"
 
 msgctxt "Quiz01.Question01.Answer01"
 msgid "Misery"
-msgstr ""
+msgstr "La tristesse"
 
 msgctxt "Quiz01.Question01.Answer02"
 msgid "Fear"
-msgstr ""
+msgstr "La peur"
 
 msgctxt "Quiz01.Question01.Answer03"
 msgid "Embarrassment"
-msgstr ""
+msgstr "La honte"
 
 msgctxt "Quiz01.Question01.Answer04"
 msgid "Deception"
-msgstr ""
+msgstr "Le mensonge"
 
 msgctxt "Quiz01.Question02.Answer01"
 msgid "She owes Grandma a lot of money."
-msgstr ""
+msgstr "Elle doit beaucoup d’argent à Mamie."
 
 msgctxt "Quiz01.Question02.Answer02"
 msgid "Mum is planning something."
-msgstr ""
+msgstr "Maman prépare quelque chose."
 
 msgctxt "Quiz01.Question02.Answer03"
 msgid "I arrived late with Grandma."
-msgstr ""
+msgstr "Je suis arrivée en retard avec Mamie."
 
 msgctxt "Quiz01.Question02.Answer04"
 msgid "Mum holds grudges for mistakes."
-msgstr ""
+msgstr "Maman est rancunière."
 
 msgctxt "Quiz01.Question03.Answer01"
 msgid "They're plotting to harm Grandma."
-msgstr ""
+msgstr "Elles complotent pour faire du mal à Mamie."
 
 msgctxt "Quiz01.Question03.Answer02"
 msgid "Nothing has changed since we were kids."
-msgstr ""
+msgstr "Rien n’a changé depuis qu’on est gamines."
 
 msgctxt "Quiz01.Question03.Answer03"
 msgid "My mum has put them up to something."
-msgstr ""
+msgstr "Maman les a montées contre moi."
 
 msgctxt "Quiz01.Question03.Answer04"
 msgid "It was nothing, I'm sure."
-msgstr ""
+msgstr "C’était rien, j’en suis sûre."
 
 msgctxt "Quiz02.Question01"
 msgid "Your uncle Alan is quite the character.<newLine>How did you feel when you saw him at the door?"
-msgstr ""
+msgstr "Votre oncle Alan est un sacré personnage.<newLine>Qu’avez-vous ressenti en le voyant à la porte ?"
 
 msgctxt "Quiz02.Question02"
 msgid "It seemed very irresponsible of Alan to give Millie his airgun.<newLine>Why do you think he chose her to give it to?"
-msgstr ""
+msgstr "Il était très irresponsable de la part d’Alan de donner son pistolet à air comprimé à Millie.<newLine>Pourquoi, selon vous, l’a-t-il donné à elle en particulier ?"
 
 msgctxt "Quiz02.Question03"
 msgid "Why do you think your mother was so angry with you after the disco ball fell, Jessica?"
-msgstr ""
+msgstr "Pourquoi, selon vous, votre mère était-elle si en colère contre vous après la chute de la boule à facettes, Jessica ?"
 
 msgctxt "Quiz02.Question04"
 msgid "I am someone who is willing to forgive others.<newLine>How strongly do you agree with this statement?"
-msgstr ""
+msgstr "Je suis quelqu’un qui sait pardonner.<newLine>Dans quelle mesure êtes-vous d’accord avec cette affirmation ?"
 
 msgctxt "Quiz02.Question05"
 msgid "Who do you think is the most forgiving?"
-msgstr ""
+msgstr "Selon vous, qui est la personne la plus prompte à pardonner ?"
 
 msgctxt "Quiz02.Question06"
 msgid "Are you an angry person, Jessica?"
-msgstr ""
+msgstr "Êtes-vous quelqu’un de colérique, Jessica ?"
 
 msgctxt "Quiz02.Question07"
 msgid "Everyone deserves a second chance. Do you agree?"
-msgstr ""
+msgstr "Tout le monde mérite une seconde chance. Êtes-vous d’accord ?"
 
 msgctxt "Quiz02.Question02.Answer01"
 msgid "They're working together."
-msgstr ""
+msgstr "Ils sont de mèche."
 
 msgctxt "Quiz02.Question02.Answer02"
 msgid "Millie is always the favourite."
-msgstr ""
+msgstr "Millie a toujours été la chouchoute."
 
 msgctxt "Quiz02.Question02.Answer03"
 msgid "Alan wants to annoy Mum."
-msgstr ""
+msgstr "Alan veut embêter Maman."
 
 msgctxt "Quiz02.Question02.Answer04"
 msgid "Alan is trying to frame Millie."
-msgstr ""
+msgstr "Alan essaie de faire accuser Millie."
 
 msgctxt "Quiz02.Question03.Answer01"
 msgid "She blames me."
-msgstr ""
+msgstr "Elle me tient pour responsable."
 
 msgctxt "Quiz02.Question03.Answer02"
 msgid "She doesn't like that I'm protecting Grandma."
-msgstr ""
+msgstr "Elle n’aime pas que je protège Mamie."
 
 msgctxt "Quiz02.Question03.Answer03"
 msgid "It just doesn't make any sense."
-msgstr ""
+msgstr "Ça n’a aucun sens."
 
 msgctxt "Quiz02.Question03.Answer04"
 msgid "I'm not good enough for her."
-msgstr ""
+msgstr "Je ne suis pas assez bien pour elle."
 
 msgctxt "Quiz03.Question01"
 msgid "It seemed very important to your mother that you did the Easter egg hunt.<newLine>Why do you think that was the case?"
-msgstr ""
+msgstr "Votre mère semblait tenir énormément à ce que vous fassiez la chasse aux oeufs.<newLine>Pourquoi, selon vous ?"
 
 msgctxt "Quiz03.Question02"
 msgid "Why do you think Hannah chose not to do the Easter egg hunt?"
-msgstr ""
+msgstr "Pourquoi, selon vous, Hannah a-t-elle choisi de ne pas faire la chasse aux oeufs ?"
 
 msgctxt "Quiz03.Question03"
 msgid "How did it make you feel to see Millie crying in the bathroom?"
-msgstr ""
+msgstr "Qu’avez-vous ressenti en voyant Millie pleurer dans la salle de bain ?"
 
 msgctxt "Quiz03.Question04"
 msgid "I am someone who is there for others.<newLine>How strongly do you agree with this statement?"
-msgstr ""
+msgstr "Je suis quelqu’un sur qui les autres peuvent compter.<newLine>Dans quelle mesure êtes-vous d’accord avec cette affirmation ?"
 
 msgctxt "Quiz03.Question05"
 msgid "Does your family love you, Jessica?"
-msgstr ""
+msgstr "Votre famille vous aime-t-elle, Jessica ?"
 
 msgctxt "Quiz03.Question06"
 msgid "Who do you think is the most supportive?"
-msgstr ""
+msgstr "Selon vous, qui vous soutient le plus ?"
 
 msgctxt "Quiz03.Question07"
 msgid "Are you a good person, Jessica?"
-msgstr ""
+msgstr "Êtes-vous quelqu’un de bien, Jessica ?"
 
 msgctxt "Quiz03.Question01.Answer01"
 msgid "To try and make us all ignore Grandma's birthday."
-msgstr ""
+msgstr "Pour qu’on oublie tous l’anniversaire de Mamie."
 
 msgctxt "Quiz03.Question01.Answer02"
 msgid "It's a distraction while she prepares her plot."
-msgstr ""
+msgstr "C’est une diversion pendant qu’elle prépare son coup."
 
 msgctxt "Quiz03.Question01.Answer03"
 msgid "It's to remind us she is in control."
-msgstr ""
+msgstr "C’est pour nous rappeler que c’est elle qui commande."
 
 msgctxt "Quiz03.Question01.Answer04"
 msgid "It's not for us, it's for her."
-msgstr ""
+msgstr "Ce n’est pas pour nous, c’est pour elle."
 
 msgctxt "Quiz03.Question02.Answer01"
 msgid "She thinks she's better than everyone else."
-msgstr ""
+msgstr "Elle se croit supérieure à tout le monde."
 
 msgctxt "Quiz03.Question02.Answer02"
 msgid "She's busy planning something behind everyone's back."
-msgstr ""
+msgstr "Elle est occupée à manigancer quelque chose dans le dos de tout le monde."
 
 msgctxt "Quiz03.Question02.Answer03"
 msgid "Work is more important to Hannah than family."
-msgstr ""
+msgstr "Pour Hannah, le travail passe avant la famille."
 
 msgctxt "Quiz03.Question02.Answer04"
 msgid "It's too painful to move forwards."
-msgstr ""
+msgstr "C’est trop douloureux d’aller de l’avant."
 
 #. Puzzle word (PasswordButton): keep consistent with any in-game clue
 #. ASCII only: PixelifySans font has no accents (write e, not é)
@@ -1681,104 +1681,104 @@ msgstr ""
 
 msgctxt "Achievement_Locked"
 msgid "Hidden until unlocked."
-msgstr ""
+msgstr "Masqué jusqu’au déblocage."
 
 msgctxt "Achievement_Snoop"
 msgid "Snoop"
-msgstr ""
+msgstr "Fouineuse"
 
 msgctxt "Achievement_Snoop_Desc"
 msgid "Find the USB stick."
-msgstr ""
+msgstr "Trouver la clé USB."
 
 msgctxt "Achievement_Decorator"
 msgid "Decorator"
-msgstr ""
+msgstr "Décoratrice"
 
 msgctxt "Achievement_Decorator_Desc"
 msgid "Put up all the birthday decorations."
-msgstr ""
+msgstr "Installer toutes les décorations d’anniversaire."
 
 msgctxt "Achievement_Producer"
 msgid "Producer"
-msgstr ""
+msgstr "Productrice"
 
 msgctxt "Achievement_Producer_Desc"
 msgid "Read Alan's film script."
-msgstr ""
+msgstr "Lire le scénario d’Alan."
 
 msgctxt "Achievement_EasterEggs"
 msgid "Winner"
-msgstr ""
+msgstr "Gagnante"
 
 msgctxt "Achievement_EasterEggs_Desc"
 msgid "Find all the Easter eggs."
-msgstr ""
+msgstr "Trouver tous les oeufs de Pâques."
 
 msgctxt "Achievement_Thief"
 msgid "Thief"
-msgstr ""
+msgstr "Voleuse"
 
 msgctxt "Achievement_Thief_Desc"
 msgid "Find the evidence in the locked nightstand."
-msgstr ""
+msgstr "Trouver la preuve dans la table de chevet verrouillée."
 
 msgctxt "Achievement_Chef"
 msgid "Chef"
-msgstr ""
+msgstr "Cheffe"
 
 msgctxt "Achievement_Chef_Desc"
 msgid "Make a birthday cake."
-msgstr ""
+msgstr "Préparer un gâteau d’anniversaire."
 
 msgctxt "Achievement_Detective"
 msgid "Detective"
-msgstr ""
+msgstr "Détective"
 
 msgctxt "Achievement_Detective_Desc"
 msgid "Enter Millie's room."
-msgstr ""
+msgstr "Entrer dans la chambre de Millie."
 
 msgctxt "Achievement_Critic"
 msgid "Critic"
-msgstr ""
+msgstr "Critique"
 
 msgctxt "Achievement_Critic_Desc"
 msgid "Give Millie advice on her portfolio."
-msgstr ""
+msgstr "Conseiller Millie sur son portfolio."
 
 msgctxt "Achievement_Photographer"
 msgid "Photographer"
-msgstr ""
+msgstr "Photographe"
 
 msgctxt "Achievement_Photographer_Desc"
 msgid "Find all the polaroids."
-msgstr ""
+msgstr "Trouver tous les polaroids."
 
 msgctxt "Achievement_Daughter"
 msgid "Daughter"
-msgstr ""
+msgstr "Fille"
 
 msgctxt "Achievement_Daughter_Desc"
 msgid "Finish the game."
-msgstr ""
+msgstr "Terminer le jeu."
 
 msgctxt "EndStatScreen.Title"
 msgid "Evaluation Test Results"
-msgstr ""
+msgstr "Résultats du test d’évaluation"
 
 msgctxt "EndStatScreen.Q1"
 msgid "Who do you think you can trust the least?"
-msgstr ""
+msgstr "En qui pensez-vous pouvoir avoir le moins confiance ?"
 
 msgctxt "EndStatScreen.Q2"
 msgid "Who do you think is the most supportive?"
-msgstr ""
+msgstr "Selon vous, qui vous soutient le plus ?"
 
 msgctxt "EndStatScreen.Q3"
 msgid "Do you think your family loves you?"
-msgstr ""
+msgstr "Pensez-vous que votre famille vous aime ?"
 
 msgctxt "EndStatScreen.Exit"
 msgid "To Main Menu"
-msgstr ""
+msgstr "Retour au menu principal"

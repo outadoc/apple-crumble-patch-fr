@@ -273,8 +273,13 @@ All in `tools/`, run with `uv run` (see README).
 
 ### 3. Translation
 
-- [ ] UI (~650 strings), then dialogue in act order.
-- [ ] Style guide: tu/vous per character pair, Jess's inner-monologue
+- [x] First full pass (2026-12-28): all dialogue (acts 0–4), static text and
+      UI translated; `build.py` lint clean. Not translated on purpose: the
+      25 `MillieLock.*` single letters (identical in French, and 1-character
+      lines fail the lint). Needs an in-game proofreading pass (see QA),
+      especially the notification fragments joined to item names
+      (`Menu.Notify.*`, `Notify.Polaroid.Received`).
+- [x] Style guide (`STYLE.md`): tu/vous per character pair, Jess's inner-monologue
       style (lines starting with `_`), names unchanged, typography
       (U+00A0 non-breaking space before `: ; ! ?` and inside « », never
       U+202F; ’ apostrophe; write `oe`/`OE` instead of `œ`/`Œ`, which

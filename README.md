@@ -19,6 +19,7 @@ see [Translating into another language](#translating-into-another-language).
   next to the DLL. Git-ignored.
 - `package/` — files shipped in the release zip (player README, changelog,
   icon). `dist/` holds the built zips (git-ignored).
+- `STYLE.md` — French style guide: tone, tu/vous, terminology.
 - `PLAN.md` — the localization plan: findings about the game, decisions,
   progress.
 
@@ -130,6 +131,9 @@ type trees for game scripts). `tools/aclanguage.py` reads `language.toml`.
    translation rules below.
 
 ## Translation rules for French (enforced by `tools/build.py`)
+
+Terminology, tone and register are in [STYLE.md](STYLE.md).
+
 
 - Keep tags exactly: `%interact`, `<yellow>…</yellow>`, `<newLine>`,
   `<bulletPoint>`, and any other `<…>` tag.

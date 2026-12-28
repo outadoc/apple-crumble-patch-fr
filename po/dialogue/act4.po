@@ -14,112 +14,112 @@ msgstr ""
 #: act4/ACT4_bedjess_thera.txt:13
 msgctxt "ACT4_bedjess_thera_THE_01"
 msgid "It's important that we face the things we're scared of."
-msgstr ""
+msgstr "Il est important d’affronter ce qui nous fait peur."
 
 #. Jess (Angry)
 #. Cutscene, section START
 #: act4/ACT4_bedjess_thera.txt:17
 msgctxt "ACT4_bedjess_thera_JES_02"
 msgid "<shake>I'm not scared!"
-msgstr ""
+msgstr "<shake>Je n’ai pas peur !"
 
 #. Thera (Happy)
 #. Cutscene, section START
 #: act4/ACT4_bedjess_thera.txt:19
 msgctxt "ACT4_bedjess_thera_THE_03"
 msgid "Good."
-msgstr ""
+msgstr "Bien."
 
 #. Thera (Normal)
 #. Cutscene, section AFTER
 #: act4/ACT4_bedjess_thera.txt:37
 msgctxt "ACT4_bedjess_thera_THE_04"
 msgid "You're doing well, Jessica."
-msgstr ""
+msgstr "Vous vous en sortez bien, Jessica."
 
 #. Jess (Sad)
 #. Cutscene, section AFTER
 #: act4/ACT4_bedjess_thera.txt:39
 msgctxt "ACT4_bedjess_thera_JES_05"
 msgid "I really don't think so."
-msgstr ""
+msgstr "Je ne crois vraiment pas, non."
 
 #. Jess (Normal)
 #. Monologue, section START
 #: act4/ACT4_forest_car.txt:11
 msgctxt "ACT4_forest_car_JES_01"
 msgid "Oh, I'm in Grandma's car...?"
-msgstr ""
+msgstr "Oh, je suis dans la voiture de Mamie… ?"
 
 #. Jess (Normal)
 #. Monologue, section START
 #: act4/ACT4_forest_car.txt:13
 msgctxt "ACT4_forest_car_JES_02"
 msgid "What happened here...?"
-msgstr ""
+msgstr "Qu’est-ce qui s’est passé ici… ?"
 
 #. Jess (Surprised)
 #. Cutscene, section START
 #: act4/ACT4_forest_car_splatter.txt:13
 msgctxt "ACT4_forest_car_splatter_JES_01"
 msgid "N-Nooo!! No!!"
-msgstr ""
+msgstr "N-Noooon !! Non !!"
 
 #. Jess (Surprised)
 #. Cutscene, section START
 #: act4/ACT4_forest_car_splatter.txt:15
 msgctxt "ACT4_forest_car_splatter_JES_02"
 msgid "I didn't do anything!!"
-msgstr ""
+msgstr "Je n’ai rien fait !!"
 
 #. Jess (Sad)
 #. Cutscene, section START
 #: act4/ACT4_forest_grave.txt:13
 msgctxt "ACT4_forest_grave_JES_01"
 msgid "Ohh..."
-msgstr ""
+msgstr "Ohh…"
 
 #. Jess (Sad)
 #. Cutscene, section START
 #: act4/ACT4_forest_grave.txt:15
 msgctxt "ACT4_forest_grave_JES_02"
 msgid "What have I done..."
-msgstr ""
+msgstr "Qu’est-ce que j’ai fait…"
 
 #. Mom (Sad)
 #. Cutscene, section START
 #: act4/ACT4_forest_mom.txt:13
 msgctxt "ACT4_forest_mom_MOM_01"
 msgid "You were always her favourite grandchild, you know."
-msgstr ""
+msgstr "Tu as toujours été sa petite-fille préférée, tu sais."
 
 #. Jess (Sad)
 #. Cutscene, section START
 #: act4/ACT4_forest_mom.txt:15
 msgctxt "ACT4_forest_mom_JES_02"
 msgid "Mum..."
-msgstr ""
+msgstr "Maman…"
 
 #. Jess (Sad)
 #. Cutscene, section START
 #: act4/ACT4_forest_mom.txt:19
 msgctxt "ACT4_forest_mom_JES_03"
 msgid "I didn't mean to..."
-msgstr ""
+msgstr "Je ne voulais pas…"
 
 #. Jess (Sad)
 #. Cutscene, section START
 #: act4/ACT4_forest_mom.txt:23
 msgctxt "ACT4_forest_mom_JES_04"
 msgid "I-I didn't do it on purpose, okay..."
-msgstr ""
+msgstr "J-Je ne l’ai pas fait exprès, d’accord…"
 
 #. Jess (Sad)
 #. Cutscene, section START
 #: act4/ACT4_forest_mom.txt:27
 msgctxt "ACT4_forest_mom_JES_05"
 msgid "Everything happened so quickly and..."
-msgstr ""
+msgstr "Tout s’est passé si vite et…"
 
 #. Jess (Sad)
 #. Cutscene, section START
@@ -127,7 +127,7 @@ msgstr ""
 #: act4/ACT4_forest_mom.txt:31
 msgctxt "ACT4_forest_mom_JES_06_OCT"
 msgid "The apple crumble..."
-msgstr ""
+msgstr "Le crumble aux pommes…"
 
 #. Jess (Sad)
 #. Cutscene, section START
@@ -135,7 +135,7 @@ msgstr ""
 #: act4/ACT4_forest_mom.txt:33
 msgctxt "ACT4_forest_mom_JES_07_OCT"
 msgid "G-Grandma even told me to hold on and...-"
-msgstr ""
+msgstr "M-Mamie m’a même dit de bien m’accrocher et…-"
 
 #. Jess (Sad)
 #. Cutscene, section START
@@ -143,7 +143,7 @@ msgstr ""
 #: act4/ACT4_forest_mom.txt:37
 msgctxt "ACT4_forest_mom_JES_06"
 msgid "I-I could tell that something was wrong but..."
-msgstr ""
+msgstr "J-Je sentais bien que quelque chose n’allait pas, mais…"
 
 #. Jess (Sad)
 #. Cutscene, section START
@@ -151,7 +151,7 @@ msgstr ""
 #: act4/ACT4_forest_mom.txt:41
 msgctxt "ACT4_forest_mom_JES_07"
 msgid "I mean I could feel we were no longer on the road."
-msgstr ""
+msgstr "Enfin, je sentais qu’on n’était plus sur la route."
 
 #. Jess (Sad)
 #. Cutscene, section START
@@ -159,7 +159,7 @@ msgstr ""
 #: act4/ACT4_forest_mom.txt:45
 msgctxt "ACT4_forest_mom_JES_08"
 msgid "And I s-should have grabbed the steering wheel, but...-"
-msgstr ""
+msgstr "Et j’aurais d-dû attraper le volant, mais…-"
 
 #. Jess (Sad)
 #. Cutscene, section START
@@ -167,7 +167,7 @@ msgstr ""
 #: act4/ACT4_forest_mom.txt:47
 msgctxt "ACT4_forest_mom_JES_09"
 msgid "I-I was just frozen in place."
-msgstr ""
+msgstr "J-J’étais complètement paralysée."
 
 #. Jess (Sad)
 #. Cutscene, section START
@@ -175,7 +175,7 @@ msgstr ""
 #: act4/ACT4_forest_mom.txt:51
 msgctxt "ACT4_forest_mom_JES_10"
 msgid "Staring at that apple tree."
-msgstr ""
+msgstr "À fixer ce pommier."
 
 #. Jess (Sad)
 #. Cutscene, section START
@@ -183,7 +183,7 @@ msgstr ""
 #: act4/ACT4_forest_mom.txt:55
 msgctxt "ACT4_forest_mom_JES_11"
 msgid "'These are my last thoughts.'"
-msgstr ""
+msgstr "’Ce sont mes dernières pensées.’"
 
 #. Jess (Sad)
 #. Cutscene, section START
@@ -191,7 +191,7 @@ msgstr ""
 #: act4/ACT4_forest_mom.txt:57
 msgctxt "ACT4_forest_mom_JES_12"
 msgid "That's what went through my head."
-msgstr ""
+msgstr "C’est ce qui m’est passé par la tête."
 
 #. Jess (Sad)
 #. Cutscene, section START
@@ -199,7 +199,7 @@ msgstr ""
 #: act4/ACT4_forest_mom.txt:61
 msgctxt "ACT4_forest_mom_JES_13"
 msgid "And, and then it was Grandma..."
-msgstr ""
+msgstr "Et, et puis c’est Mamie qui…"
 
 #. Jess (Sad)
 #. Cutscene, section START
@@ -207,7 +207,7 @@ msgstr ""
 #: act4/ACT4_forest_mom.txt:65
 msgctxt "ACT4_forest_mom_JES_14"
 msgid "It was Grandma who..."
-msgstr ""
+msgstr "C’est Mamie qui…"
 
 #. Jess (Sad)
 #. Cutscene, section START
@@ -215,7 +215,7 @@ msgstr ""
 #: act4/ACT4_forest_mom.txt:67
 msgctxt "ACT4_forest_mom_JES_15"
 msgid "........."
-msgstr ""
+msgstr "........."
 
 #. Jess (Sad)
 #. Cutscene, section START
@@ -223,7 +223,7 @@ msgstr ""
 #: act4/ACT4_forest_mom.txt:69
 msgctxt "ACT4_forest_mom_JES_16"
 msgid "Selfish, isn't it?!"
-msgstr ""
+msgstr "C’est égoïste, hein ?!"
 
 #. Mom (Sad)
 #. Cutscene, section START
@@ -231,7 +231,7 @@ msgstr ""
 #: act4/ACT4_forest_mom.txt:73
 msgctxt "ACT4_forest_mom_MOM_17"
 msgid "No, you're not selfish, my love."
-msgstr ""
+msgstr "Non, tu n’es pas égoïste, mon amour."
 
 #. Jess (Sad)
 #. Cutscene, section START
@@ -239,7 +239,7 @@ msgstr ""
 #: act4/ACT4_forest_mom.txt:77
 msgctxt "ACT4_forest_mom_JES_18"
 msgid "Mum, I am such a mess!"
-msgstr ""
+msgstr "Maman, je suis une vraie catastrophe !"
 
 #. Jess (Sad)
 #. Cutscene, section START
@@ -247,7 +247,7 @@ msgstr ""
 #: act4/ACT4_forest_mom.txt:79
 msgctxt "ACT4_forest_mom_JES_19"
 msgid "I can't even keep a job!"
-msgstr ""
+msgstr "Je n’arrive même pas à garder un boulot !"
 
 #. Jess (Sad)
 #. Cutscene, section START
@@ -255,7 +255,7 @@ msgstr ""
 #: act4/ACT4_forest_mom.txt:83
 msgctxt "ACT4_forest_mom_JES_20"
 msgid "Aren't you mad at me?!"
-msgstr ""
+msgstr "Tu ne m’en veux pas ?!"
 
 #. Mom (Normal)
 #. Cutscene, section START
@@ -263,7 +263,7 @@ msgstr ""
 #: act4/ACT4_forest_mom.txt:87
 msgctxt "ACT4_forest_mom_MOM_21"
 msgid "........."
-msgstr ""
+msgstr "........."
 
 #. Mom (Normal)
 #. Cutscene, section START
@@ -271,7 +271,7 @@ msgstr ""
 #: act4/ACT4_forest_mom.txt:91
 msgctxt "ACT4_forest_mom_MOM_22"
 msgid "Of course not, pumpkin."
-msgstr ""
+msgstr "Bien sûr que non, ma puce."
 
 #. Mom (Normal)
 #. Cutscene, section START
@@ -279,7 +279,7 @@ msgstr ""
 #: act4/ACT4_forest_mom.txt:95
 msgctxt "ACT4_forest_mom_MOM_23"
 msgid "I'm always so proud of you."
-msgstr ""
+msgstr "Je suis toujours si fière de toi."
 
 #. Mom (Normal)
 #. Cutscene, section START
@@ -287,7 +287,7 @@ msgstr ""
 #: act4/ACT4_forest_mom.txt:99
 msgctxt "ACT4_forest_mom_MOM_24"
 msgid "You moved out right after you turned 18."
-msgstr ""
+msgstr "Tu es partie de la maison juste après tes 18 ans."
 
 #. Mom (Normal)
 #. Cutscene, section START
@@ -295,7 +295,7 @@ msgstr ""
 #: act4/ACT4_forest_mom.txt:103
 msgctxt "ACT4_forest_mom_MOM_25"
 msgid "And you always manage to pull through on your own."
-msgstr ""
+msgstr "Et tu t’en sors toujours toute seule."
 
 #. Mom (Normal)
 #. Cutscene, section START
@@ -303,7 +303,7 @@ msgstr ""
 #: act4/ACT4_forest_mom.txt:105
 msgctxt "ACT4_forest_mom_MOM_26"
 msgid "You've never asked for help."
-msgstr ""
+msgstr "Tu n’as jamais demandé d’aide."
 
 #. Mom (Normal)
 #. Cutscene, section START
@@ -311,7 +311,7 @@ msgstr ""
 #: act4/ACT4_forest_mom.txt:109
 msgctxt "ACT4_forest_mom_MOM_27"
 msgid "I... I could've lost you that day."
-msgstr ""
+msgstr "J’ai… J’aurais pu te perdre, ce jour-là."
 
 #. Mom (Normal)
 #. Cutscene, section START
@@ -319,266 +319,266 @@ msgstr ""
 #: act4/ACT4_forest_mom.txt:113
 msgctxt "ACT4_forest_mom_MOM_28"
 msgid "And I'm just so grateful to still have you."
-msgstr ""
+msgstr "Et je suis tellement reconnaissante de t’avoir encore."
 
 #. Thera (Normal)
 #. Cutscene, section START
 #: act4/ACT4_forest_thera.txt:11
 msgctxt "ACT4_forest_thera_THE_01"
 msgid "Calm breaths, Jessica."
-msgstr ""
+msgstr "Respirez calmement, Jessica."
 
 #. Thera (Normal)
 #. Cutscene, section START
 #: act4/ACT4_forest_thera.txt:13
 msgctxt "ACT4_forest_thera_THE_02"
 msgid "You're doing so well."
-msgstr ""
+msgstr "Vous vous en sortez très bien."
 
 #. Jess (Angry)
 #. Cutscene, section START
 #: act4/ACT4_living_confrontation.txt:13
 msgctxt "ACT4_living_confrontation_JES_01"
 msgid "There's... Something I need to make clear."
-msgstr ""
+msgstr "Il y a… Quelque chose que je dois mettre au clair."
 
 #. Millie (Happy)
 #. Cutscene, section START
 #: act4/ACT4_living_confrontation.txt:17
 msgctxt "ACT4_living_confrontation_MIL_02"
 msgid "Pffff. You sound so serious, Jess!"
-msgstr ""
+msgstr "Pffff. T’as l’air trop sérieuse, Jess !"
 
 #. Hannah (Normal)
 #. Cutscene, section START
 #: act4/ACT4_living_confrontation.txt:21
 msgctxt "ACT4_living_confrontation_HAN_03"
 msgid "She'll finally admit I'm better at Shrabble than her."
-msgstr ""
+msgstr "Elle va enfin admettre que je suis meilleure qu’elle au Shrabble."
 
 #. Jess (Angry)
 #. Cutscene, section START
 #: act4/ACT4_living_confrontation.txt:25
 msgctxt "ACT4_living_confrontation_JES_04"
 msgid "I... I know you're all blaming me for...-"
-msgstr ""
+msgstr "Je… Je sais que vous m’en voulez tous pour…-"
 
 #. Jess (Angry)
 #. Cutscene, section START
 #: act4/ACT4_living_confrontation.txt:27
 msgctxt "ACT4_living_confrontation_JES_05"
 msgid "-...what happened."
-msgstr ""
+msgstr "-…ce qui s’est passé."
 
 #. Jess (Angry)
 #. Cutscene, section START
 #: act4/ACT4_living_confrontation.txt:29
 msgctxt "ACT4_living_confrontation_JES_06"
 msgid "To Grandma."
-msgstr ""
+msgstr "Pour Mamie."
 
 #. Millie (Surprised)
 #. Cutscene, section START
 #: act4/ACT4_living_confrontation.txt:33
 msgctxt "ACT4_living_confrontation_MIL_07"
 msgid "*She gasps."
-msgstr ""
+msgstr "*Elle a le souffle coupé."
 
 #. Mom (Angry)
 #. Cutscene, section START
 #: act4/ACT4_living_confrontation.txt:37
 msgctxt "ACT4_living_confrontation_MOM_08"
 msgid "Jess...!"
-msgstr ""
+msgstr "Jess… !"
 
 #. Jess (Angry)
 #. Cutscene, section START
 #: act4/ACT4_living_confrontation.txt:41
 msgctxt "ACT4_living_confrontation_JES_09"
 msgid "I know you all think it's my fault!!"
-msgstr ""
+msgstr "Je sais que vous pensez tous que c’est ma faute !!"
 
 #. Jess (Angry)
 #. Cutscene, section START
 #: act4/ACT4_living_confrontation.txt:45
 msgctxt "ACT4_living_confrontation_JES_10"
 msgid "<shake>But it's not!!"
-msgstr ""
+msgstr "<shake>Mais c’est faux !!"
 
 #. Uncle (Sad)
 #. Cutscene, section START
 #: act4/ACT4_living_confrontation.txt:49
 msgctxt "ACT4_living_confrontation_UNC_11"
 msgid "Uh..."
-msgstr ""
+msgstr "Euh…"
 
 #. Jess (Angry)
 #. Cutscene, section START
 #: act4/ACT4_living_confrontation.txt:53
 msgctxt "ACT4_living_confrontation_JES_12"
 msgid "<shake>I didn't do anything!!"
-msgstr ""
+msgstr "<shake>Je n’ai rien fait !!"
 
 #. Jess (Angry)
 #. Cutscene, section START
 #: act4/ACT4_living_confrontation.txt:55
 msgctxt "ACT4_living_confrontation_JES_13"
 msgid "I was just there, and, and, the apple crumble..."
-msgstr ""
+msgstr "J’étais juste là, et, et, le crumble aux pommes…"
 
 #. Jess (Angry)
 #. Cutscene, section START
 #: act4/ACT4_living_confrontation.txt:57
 msgctxt "ACT4_living_confrontation_JES_14"
 msgid "And the bend...!!"
-msgstr ""
+msgstr "Et le virage… !!"
 
 #. Jess (Angry)
 #. Cutscene, section START
 #: act4/ACT4_living_confrontation.txt:59
 msgctxt "ACT4_living_confrontation_JES_15"
 msgid "I got hurt in the crash too!"
-msgstr ""
+msgstr "Moi aussi, j’ai été blessée dans l’accident !"
 
 #. Jess (Angry)
 #. Cutscene, section START
 #: act4/ACT4_living_confrontation.txt:61
 msgctxt "ACT4_living_confrontation_JES_16"
 msgid "But no one cares."
-msgstr ""
+msgstr "Mais tout le monde s’en fiche."
 
 #. Jess (Angry)
 #. Cutscene, section START
 #: act4/ACT4_living_confrontation.txt:63
 msgctxt "ACT4_living_confrontation_JES_17"
 msgid "And, and..."
-msgstr ""
+msgstr "Et, et…"
 
 #. Jess (Angry)
 #. Cutscene, section START
 #: act4/ACT4_living_confrontation.txt:65
 msgctxt "ACT4_living_confrontation_JES_18"
 msgid "None of YOU are perfect either!!"
-msgstr ""
+msgstr "Aucun de VOUS n’est parfait non plus !!"
 
 #. Hannah (Sad)
 #. Cutscene, section START
 #: act4/ACT4_living_confrontation.txt:69
 msgctxt "ACT4_living_confrontation_HAN_19"
 msgid "Dear god..."
-msgstr ""
+msgstr "Mon Dieu…"
 
 #. Jess (Angry)
 #. Cutscene, section START
 #: act4/ACT4_living_confrontation.txt:73
 msgctxt "ACT4_living_confrontation_JES_20"
 msgid "Uncle Alan cheated on Cathy with an 18 year old!"
-msgstr ""
+msgstr "Oncle Alan a trompé Cathy avec une fille de 18 ans !"
 
 #. Jess (Angry)
 #. Cutscene, section START
 #: act4/ACT4_living_confrontation.txt:75
 msgctxt "ACT4_living_confrontation_JES_21"
 msgid "That's... younger than Millie!"
-msgstr ""
+msgstr "Elle est… plus jeune que Millie !"
 
 #. Mom (Sad)
 #. Cutscene, section START
 #: act4/ACT4_living_confrontation.txt:79
 msgctxt "ACT4_living_confrontation_MOM_22"
 msgid "Yes, we all know."
-msgstr ""
+msgstr "Oui, on est tous au courant."
 
 #. Jess (Angry)
 #. Cutscene, section START
 #: act4/ACT4_living_confrontation.txt:83
 msgctxt "ACT4_living_confrontation_JES_23"
 msgid "How messed up is that?!"
-msgstr ""
+msgstr "C’est pas tordu, ça ?!"
 
 #. Uncle (Sad)
 #. Cutscene, section START
 #: act4/ACT4_living_confrontation.txt:87
 msgctxt "ACT4_living_confrontation_UNC_24"
 msgid "*He coughs."
-msgstr ""
+msgstr "*Il tousse."
 
 #. Jess (Angry)
 #. Cutscene, section START
 #: act4/ACT4_living_confrontation.txt:91
 msgctxt "ACT4_living_confrontation_JES_25"
 msgid "And, uh... Mum!"
-msgstr ""
+msgstr "Et, euh… Maman !"
 
 #. Mom (Sad)
 #. Cutscene, section START
 #: act4/ACT4_living_confrontation.txt:95
 msgctxt "ACT4_living_confrontation_MOM_26"
 msgid "....."
-msgstr ""
+msgstr "....."
 
 #. Jess (Angry)
 #. Cutscene, section START
 #: act4/ACT4_living_confrontation.txt:99
 msgctxt "ACT4_living_confrontation_JES_27"
 msgid "You blew all your money on this stupid MLM scheme!!"
-msgstr ""
+msgstr "Tu as claqué tout ton argent dans cette arnaque de vente pyramidale !!"
 
 #. Jess (Angry)
 #. Cutscene, section START
 #: act4/ACT4_living_confrontation.txt:101
 msgctxt "ACT4_living_confrontation_JES_28"
 msgid "Spent a whopping 20 grand on some stupid cleaning products!"
-msgstr ""
+msgstr "Pas moins de 20 000 livres dépensées en produits ménagers débiles !"
 
 #. Uncle (Angry)
 #. Cutscene, section START
 #: act4/ACT4_living_confrontation.txt:105
 msgctxt "ACT4_living_confrontation_UNC_29"
 msgid "<shake>Really Susan?!"
-msgstr ""
+msgstr "<shake>Sérieux, Susan ?!"
 
 #. Mom (Angry)
 #. Cutscene, section START
 #: act4/ACT4_living_confrontation.txt:109
 msgctxt "ACT4_living_confrontation_MOM_30"
 msgid "It's... It's a career opportunity for me!!"
-msgstr ""
+msgstr "C’est… C’est une opportunité de carrière pour moi !!"
 
 #. Jess (Angry)
 #. Cutscene, section CIGARETTE
 #: act4/ACT4_living_confrontation.txt:127
 msgctxt "ACT4_living_confrontation_JES_31"
 msgid "And did you know that Millie smokes?!"
-msgstr ""
+msgstr "Et tu savais que Millie fumait ?!"
 
 #. Mom (Surprised)
 #. Cutscene, section CIGARETTE
 #: act4/ACT4_living_confrontation.txt:131
 msgctxt "ACT4_living_confrontation_MOM_32"
 msgid "*She gasps."
-msgstr ""
+msgstr "*Elle a le souffle coupé."
 
 #. Mom (Angry)
 #. Cutscene, section CIGARETTE
 #: act4/ACT4_living_confrontation.txt:133
 msgctxt "ACT4_living_confrontation_MOM_33"
 msgid "<shake>What?!"
-msgstr ""
+msgstr "<shake>Quoi ?!"
 
 #. Millie (Surprised)
 #. Cutscene, section CIGARETTE
 #: act4/ACT4_living_confrontation.txt:137
 msgctxt "ACT4_living_confrontation_MIL_34"
 msgid "U-uh..."
-msgstr ""
+msgstr "E-euh…"
 
 #. Hannah (Angry)
 #. Cutscene, section END
 #: act4/ACT4_living_confrontation.txt:153
 msgctxt "ACT4_living_confrontation_HAN_35"
 msgid "Jess, what are you trying to do here?"
-msgstr ""
+msgstr "Jess, tu cherches à faire quoi, là ?"
 
 #. Hannah (Angry)
 #. Cutscene, section END
@@ -586,7 +586,7 @@ msgstr ""
 #: act4/ACT4_living_confrontation.txt:155
 msgctxt "ACT4_living_confrontation_HAN_36_OCT"
 msgid "We were trying to have a serious discussion with...-"
-msgstr ""
+msgstr "On essayait d’avoir une discussion sérieuse avec…-"
 
 #. Jess (Angry)
 #. Cutscene, section END
@@ -594,7 +594,7 @@ msgstr ""
 #: act4/ACT4_living_confrontation.txt:159
 msgctxt "ACT4_living_confrontation_JES_36"
 msgid "And while we're at it!"
-msgstr ""
+msgstr "Et tant qu’on y est !"
 
 #. Jess (Angry)
 #. Cutscene, section END
@@ -602,7 +602,7 @@ msgstr ""
 #: act4/ACT4_living_confrontation.txt:161
 msgctxt "ACT4_living_confrontation_JES_37"
 msgid "Did you know, Mum, that Hannah broke up with Eduardo?!"
-msgstr ""
+msgstr "Tu savais, Maman, que Hannah avait rompu avec Eduardo ?!"
 
 #. Mom (Surprised)
 #. Cutscene, section END
@@ -610,7 +610,7 @@ msgstr ""
 #: act4/ACT4_living_confrontation.txt:165
 msgctxt "ACT4_living_confrontation_MOM_38"
 msgid "<shake>No...!!"
-msgstr ""
+msgstr "<shake>Non… !!"
 
 #. Hannah (Sad)
 #. Cutscene, section END
@@ -618,7 +618,7 @@ msgstr ""
 #: act4/ACT4_living_confrontation.txt:169
 msgctxt "ACT4_living_confrontation_HAN_39"
 msgid "Ugh..."
-msgstr ""
+msgstr "Pff…"
 
 #. Hannah (Sad)
 #. Cutscene, section END
@@ -626,7 +626,7 @@ msgstr ""
 #: act4/ACT4_living_confrontation.txt:171
 msgctxt "ACT4_living_confrontation_HAN_40"
 msgid "Jess, you need to shut up...!"
-msgstr ""
+msgstr "Jess, tais-toi… !"
 
 #. Mom (Surprised)
 #. Cutscene, section END
@@ -634,7 +634,7 @@ msgstr ""
 #: act4/ACT4_living_confrontation.txt:175
 msgctxt "ACT4_living_confrontation_MOM_41"
 msgid "I-I just bought a wedding dress for you!"
-msgstr ""
+msgstr "J-Je viens de t’acheter une robe de mariée !"
 
 #. Hannah (Angry)
 #. Cutscene, section END
@@ -642,7 +642,7 @@ msgstr ""
 #: act4/ACT4_living_confrontation.txt:179
 msgctxt "ACT4_living_confrontation_HAN_42"
 msgid "<shake>You did what?!"
-msgstr ""
+msgstr "<shake>Tu as fait quoi ?!"
 
 #. Jess (Angry)
 #. Cutscene, section END
@@ -650,7 +650,7 @@ msgstr ""
 #: act4/ACT4_living_confrontation.txt:183
 msgctxt "ACT4_living_confrontation_JES_43"
 msgid "As you can see you're all less than perfect!"
-msgstr ""
+msgstr "Comme vous voyez, vous êtes tous loin d’être parfaits !"
 
 #. Jess (Angry)
 #. Cutscene, section END
@@ -658,7 +658,7 @@ msgstr ""
 #: act4/ACT4_living_confrontation.txt:187
 msgctxt "ACT4_living_confrontation_JES_44"
 msgid "And, and therefore you have no right to accuse me...-"
-msgstr ""
+msgstr "Et, et donc vous n’avez aucun droit de m’accuser…-"
 
 #. Jess (Angry)
 #. Cutscene, section END
@@ -666,7 +666,7 @@ msgstr ""
 #: act4/ACT4_living_confrontation.txt:191
 msgctxt "ACT4_living_confrontation_JES_45"
 msgid "<shake>-...of killing Grandma!!"
-msgstr ""
+msgstr "<shake>-…d’avoir tué Mamie !!"
 
 #. Jess (Angry)
 #. Cutscene, section END
@@ -674,7 +674,7 @@ msgstr ""
 #: act4/ACT4_living_confrontation.txt:195
 msgctxt "ACT4_living_confrontation_JES_46"
 msgid "*Heavy breathing."
-msgstr ""
+msgstr "*Respiration haletante."
 
 #. Hannah (Sad)
 #. Cutscene, section END
@@ -682,7 +682,7 @@ msgstr ""
 #: act4/ACT4_living_confrontation.txt:197
 msgctxt "ACT4_living_confrontation_HAN_47"
 msgid "Are you okay, Jess?"
-msgstr ""
+msgstr "Ça va, Jess ?"
 
 #. Jess (Sad)
 #. Cutscene, section END
@@ -690,123 +690,123 @@ msgstr ""
 #: act4/ACT4_living_confrontation.txt:199
 msgctxt "ACT4_living_confrontation_JES_48"
 msgid "I... don't feel so..."
-msgstr ""
+msgstr "Je… ne me sens pas très…"
 
 #. Jess (Normal)
 #. Monologue, section START
 #: act4/ACT4_living_door_locked.txt:11
 msgctxt "ACT4_living_door_locked_JES_01"
 msgid "I can't run away now..."
-msgstr ""
+msgstr "Je ne peux pas m’enfuir maintenant…"
 
 #. Mom (Normal)
 #. Cutscene, section START
 #: act4/ACT4_living_enter.txt:13
 msgctxt "ACT4_living_enter_MOM_01"
 msgid "There you are!"
-msgstr ""
+msgstr "Te voilà !"
 
 #. Mom (Normal)
 #. Cutscene, section START
 #: act4/ACT4_living_enter.txt:15
 msgctxt "ACT4_living_enter_MOM_02"
 msgid "Come and have a seat!"
-msgstr ""
+msgstr "Viens t’asseoir !"
 
 #. Mom (Normal)
 #. Cutscene, section START
 #: act4/ACT4_living_enter.txt:17
 msgctxt "ACT4_living_enter_MOM_03"
 msgid "We're getting ready to have the wonderful cake you baked."
-msgstr ""
+msgstr "On s’apprête à goûter le merveilleux gâteau que tu as fait."
 
 #. Hannah (Happy)
 #. Cutscene, section START
 #: act4/ACT4_living_hannah.txt:11
 msgctxt "ACT4_living_hannah_HAN_01"
 msgid "Ready to get demolished at Shrabble?"
-msgstr ""
+msgstr "Prête à te faire écraser au Shrabble ?"
 
 #. Hannah (Normal)
 #. Cutscene, section START
 #: act4/ACT4_living_hannah.txt:15
 msgctxt "ACT4_living_hannah_HAN_02"
 msgid "......"
-msgstr ""
+msgstr "......"
 
 #. Hannah (Normal)
 #. Cutscene, section START
 #: act4/ACT4_living_hannah.txt:17
 msgctxt "ACT4_living_hannah_HAN_03"
 msgid "You look a bit tense..."
-msgstr ""
+msgstr "Tu as l’air un peu tendue…"
 
 #. Hannah (Normal)
 #. Cutscene, section AFTER
 #: act4/ACT4_living_hannah.txt:31
 msgctxt "ACT4_living_hannah_HAN_04"
 msgid "So what do you say?"
-msgstr ""
+msgstr "Alors, qu’est-ce que t’en dis ?"
 
 #. Hannah (Normal)
 #. Cutscene, section AFTER
 #: act4/ACT4_living_hannah.txt:33
 msgctxt "ACT4_living_hannah_HAN_05"
 msgid "Shrabble or no Shrabble?"
-msgstr ""
+msgstr "Shrabble ou pas Shrabble ?"
 
 #. Millie (Happy)
 #. Cutscene, section START
 #: act4/ACT4_living_millie.txt:11
 msgctxt "ACT4_living_millie_MIL_01"
 msgid "Cake, cake, cake!!"
-msgstr ""
+msgstr "Gâteau, gâteau, gâteau !!"
 
 #. Millie (Sad)
 #. Cutscene, section AFTER
 #: act4/ACT4_living_millie.txt:25
 msgctxt "ACT4_living_millie_MIL_02"
 msgid "Uh... Aren't you excited for the cake...?"
-msgstr ""
+msgstr "Euh… T’as pas hâte de manger le gâteau… ?"
 
 #. Mom (Happy)
 #. Cutscene, section START
 #: act4/ACT4_living_mom.txt:11
 msgctxt "ACT4_living_mom_MOM_01"
 msgid "You want to sit down?"
-msgstr ""
+msgstr "Tu veux t’asseoir ?"
 
 #. Mom (Happy)
 #. Cutscene, section START
 #: act4/ACT4_living_mom.txt:13
 msgctxt "ACT4_living_mom_MOM_02"
 msgid "We can all have a slice of your beautiful cake."
-msgstr ""
+msgstr "On peut tous prendre une part de ton magnifique gâteau."
 
 #. Mom (Sad)
 #. Cutscene, section AFTER
 #: act4/ACT4_living_mom.txt:27
 msgctxt "ACT4_living_mom_MOM_03"
 msgid "Is something wrong, Jess?"
-msgstr ""
+msgstr "Quelque chose ne va pas, Jess ?"
 
 #. Uncle (Happy)
 #. Cutscene, section START
 #: act4/ACT4_living_uncle.txt:11
 msgctxt "ACT4_living_uncle_UNC_01"
 msgid "Hey Jessler!"
-msgstr ""
+msgstr "Salut Jessler !"
 
 #. Uncle (Happy)
 #. Cutscene, section START
 #: act4/ACT4_living_uncle.txt:13
 msgctxt "ACT4_living_uncle_UNC_02"
 msgid "We've been waiting for you."
-msgstr ""
+msgstr "On t’attendait."
 
 #. Uncle (Sad)
 #. Cutscene, section AFTER
 #: act4/ACT4_living_uncle.txt:27
 msgctxt "ACT4_living_uncle_UNC_03"
 msgid "Uh... You alright there, Jessy?"
-msgstr ""
+msgstr "Euh… Ça va, Jessy ?"

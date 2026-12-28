@@ -14,175 +14,175 @@ msgstr ""
 #: act1/ACT1_bathroom_painting.txt:11
 msgctxt "ACT1_bathroom_painting_JES_01"
 msgid "I mean, this one I kind of like."
-msgstr ""
+msgstr "Bon, celui-là, je l’aime plutôt bien."
 
 #. Jess (Normal)
 #. Monologue, section START
 #: act1/ACT1_bedroomjess_door_locked.txt:15
 msgctxt "ACT1_bedroomjess_door_locked_JES_01"
 msgid "I should put down my backpack first...-"
-msgstr ""
+msgstr "Je devrais d’abord poser mon sac à dos…-"
 
 #. Jess (Normal)
 #. Monologue, section START
 #: act1/ACT1_bedroomjess_door_locked.txt:17
 msgctxt "ACT1_bedroomjess_door_locked_JES_02"
 msgid "-...or Mum will lose it."
-msgstr ""
+msgstr "-… sinon Maman va péter un câble."
 
 #. Jess (Normal)
 #. Monologue, section PICOLA
 #: act1/ACT1_bedroomjess_door_locked.txt:31
 msgctxt "ACT1_bedroomjess_door_locked_JES_03"
 msgid "Ah, hold on!"
-msgstr ""
+msgstr "Ah, attends !"
 
 #. Jess (Normal)
 #. Monologue, section PICOLA
 #: act1/ACT1_bedroomjess_door_locked.txt:33
 msgctxt "ACT1_bedroomjess_door_locked_JES_04"
 msgid "I was gonna look for the Picola bonbons."
-msgstr ""
+msgstr "Je voulais chercher les bonbons Picola."
 
 #. Jess (Sad)
 #. Cutscene, section START
 #: act1/ACT1_bedroomjess_pc_gone.txt:13
 msgctxt "ACT1_bedroomjess_pc_gone_JES_01"
 msgid "What happened to my PC...?"
-msgstr ""
+msgstr "Il est passé où, mon PC… ?"
 
 #. Jess (Sad)
 #. Cutscene, section START
 #: act1/ACT1_bedroomjess_pc_gone.txt:15
 msgctxt "ACT1_bedroomjess_pc_gone_JES_02"
 msgid "Oh god, I hope Mum didn't sell it..."
-msgstr ""
+msgstr "Oh mon dieu, j’espère que Maman ne l’a pas vendu…"
 
 #. Jess (Normal)
 #. Monologue, section START
 #: act1/ACT1_bedroomjess_pickup_bodypillow.txt:11
 msgctxt "ACT1_bedroomjess_pickup_bodypillow_JES_01"
 msgid "There he is, my beautiful Basil."
-msgstr ""
+msgstr "Le voilà, mon beau Basil."
 
 #. Jess (Normal)
 #. Monologue, section START
 #: act1/ACT1_bedroomjess_pickup_bodypillow.txt:13
 msgctxt "ACT1_bedroomjess_pickup_bodypillow_JES_02"
 msgid "I should take him back to my flat..."
-msgstr ""
+msgstr "Je devrais le ramener dans mon appart…"
 
 #. Jess (Happy)
 #. Monologue, section START
 #: act1/ACT1_bedroomjess_pickup_manga.txt:11
 msgctxt "ACT1_bedroomjess_pickup_manga_JES_01"
 msgid "No way!!"
-msgstr ""
+msgstr "Pas possible !!"
 
 #. Jess (Normal)
 #. Monologue, section START
 #: act1/ACT1_bedroomjess_pickup_manga.txt:13
 msgctxt "ACT1_bedroomjess_pickup_manga_JES_02"
 msgid "“Wyvern Sphere”…"
-msgstr ""
+msgstr "« Wyvern Sphere »…"
 
 #. Jess (Normal)
 #. Monologue, section START
 #: act1/ACT1_bedroomjess_pickup_manga.txt:15
 msgctxt "ACT1_bedroomjess_pickup_manga_JES_03"
 msgid "Me and Hannah would read this all the time and reenact the fight scenes."
-msgstr ""
+msgstr "Avec Hannah, on le lisait tout le temps et on rejouait les scènes de combat."
 
 #. Jess (Happy)
 #. Monologue, section START
 #: act1/ACT1_bedroomjess_pickup_manga.txt:17
 msgctxt "ACT1_bedroomjess_pickup_manga_JES_04"
 msgid "Fun times."
-msgstr ""
+msgstr "C’était le bon temps."
 
 #. Jess (Happy)
 #. Monologue, section START
 #: act1/ACT1_bedroomjess_pickup_manga97.txt:11
 msgctxt "ACT1_bedroomjess_pickup_manga97_JES_01"
 msgid "The \"Boiler\" arch was definitely the most fun one."
-msgstr ""
+msgstr "L’arc « Boiler » était clairement le plus marrant."
 
 #. Jess (Sad)
 #. Monologue, section START
 #: act1/ACT1_bedroomjess_pickup_manga98.txt:11
 msgctxt "ACT1_bedroomjess_pickup_manga98_JES_01"
 msgid "Ohhh the gravity lab..."
-msgstr ""
+msgstr "Ohhh, le labo de gravité…"
 
 #. Jess (Sad)
 #. Monologue, section START
 #: act1/ACT1_bedroomjess_pickup_manga98.txt:13
 msgctxt "ACT1_bedroomjess_pickup_manga98_JES_02"
 msgid "They spend like 5 chapters in there."
-msgstr ""
+msgstr "Ils y passent genre cinq chapitres."
 
 #. Jess (Happy)
 #. Monologue, section START
 #: act1/ACT1_bedroomjess_pickup_manga99.txt:11
 msgctxt "ACT1_bedroomjess_pickup_manga99_JES_01"
 msgid "\"Ascension level 3\"."
-msgstr ""
+msgstr "« Ascension niveau 3 »."
 
 #. Jess (Happy)
 #. Monologue, section START
 #: act1/ACT1_bedroomjess_pickup_manga99.txt:13
 msgctxt "ACT1_bedroomjess_pickup_manga99_JES_02"
 msgid "*She laughs."
-msgstr ""
+msgstr "*Elle rit."
 
 #. Jess (Happy)
 #. Monologue, section START
 #: act1/ACT1_bedroomjess_pickup_manga99.txt:15
 msgctxt "ACT1_bedroomjess_pickup_manga99_JES_03"
 msgid "But I DID find it exciting as a kid."
-msgstr ""
+msgstr "Mais je trouvais ça TROP bien quand j’étais petite."
 
 #. Jess (Happy)
 #. Monologue, section START
 #: act1/ACT1_bedroomjess_pickup_pol_dinopark.txt:11
 msgctxt "ACT1_bedroomjess_pickup_pol_dinopark_JES_01"
 msgid "Those kids next to us are not having a good time..."
-msgstr ""
+msgstr "Les enfants à côté de nous n’ont pas l’air de s’amuser…"
 
 #. Jess (Normal)
 #. Monologue, section START
 #: act1/ACT1_bedroomjess_pickup_pol_dinopark.txt:15
 msgctxt "ACT1_bedroomjess_pickup_pol_dinopark_JES_02"
 msgid "That was awesome, going to the Dino Park with Grandma."
-msgstr ""
+msgstr "C’était génial, la sortie au Dino Park avec Mamie."
 
 #. Jess (Happy)
 #. Monologue, section START
 #: act1/ACT1_bedroomjess_quests_done.txt:15
 msgctxt "ACT1_bedroomjess_quests_done_JES_01"
 msgid "Guess I'm done here."
-msgstr ""
+msgstr "J’imagine que j’ai fini ici."
 
 #. Jess (Happy)
 #. Monologue, section START
 #: act1/ACT1_bedroomjess_take_bonbons.txt:13
 msgctxt "ACT1_bedroomjess_take_bonbons_JES_01"
 msgid "Here they are!"
-msgstr ""
+msgstr "Les voilà !"
 
 #. Jess (Happy)
 #. Monologue, section START
 #: act1/ACT1_bedroomjess_take_bonbons.txt:15
 msgctxt "ACT1_bedroomjess_take_bonbons_JES_02"
 msgid "Picola bonbons with that nice salt and vinegar flavour."
-msgstr ""
+msgstr "Des bonbons Picola, avec ce bon goût sel et vinaigre."
 
 #. Jess (Normal)
 #. Monologue, section START
 #: act1/ACT1_bedroomjess_take_bonbons.txt:17
 msgctxt "ACT1_bedroomjess_take_bonbons_JES_03"
 msgid "Grandma’s favourite!"
-msgstr ""
+msgstr "Les préférés de Mamie !"
 
 #. Jess (Normal)
 #. Cutscene, section START
@@ -190,952 +190,952 @@ msgstr ""
 #: act1/ACT1_bedroomjess_take_bonbons_02.txt:15
 msgctxt "ACT1_bedroomjess_take_bonbons_JES_04"
 msgid "I should bring her these."
-msgstr ""
+msgstr "Je devrais les lui apporter."
 
 #. Jess (Normal)
 #. Monologue, section START
 #: act1/ACT1_bedroomjess_tea_thera.txt:13
 msgctxt "ACT1_bedroomjess_tea_thera_JES_01"
 msgid "Aren't you going to drink your tea?"
-msgstr ""
+msgstr "Vous ne buvez pas votre thé ?"
 
 #. Thera (Happy)
 #. Monologue, section START
 #: act1/ACT1_bedroomjess_tea_thera.txt:15
 msgctxt "ACT1_bedroomjess_tea_thera_THE_02"
 msgid "Mh-hm, I'm waiting for it to reach the perfect temperature."
-msgstr ""
+msgstr "Mh-hm, j’attends qu’il atteigne la température parfaite."
 
 #. Jess (Sad)
 #. Monologue, section START
 #: act1/ACT1_bedroomjess_tea_thera.txt:17
 msgctxt "ACT1_bedroomjess_tea_thera_JES_03"
 msgid "......"
-msgstr ""
+msgstr "......"
 
 #. Thera (Normal)
 #. Cutscene, section START
 #: act1/ACT1_bedroomjess_thera.txt:11
 msgctxt "ACT1_bedroomjess_thera_THE_01"
 msgid "Hm, what a lovely day it is, eh?"
-msgstr ""
+msgstr "Hm, quelle belle journée, n’est-ce pas ?"
 
 #. Jess (Normal)
 #. Cutscene, section START
 #: act1/ACT1_bedroomjess_thera.txt:13
 msgctxt "ACT1_bedroomjess_thera_JES_02"
 msgid "It's raining."
-msgstr ""
+msgstr "Il pleut."
 
 #. Thera (Happy)
 #. Cutscene, section AFTER
 #: act1/ACT1_bedroomjess_thera.txt:27
 msgctxt "ACT1_bedroomjess_thera_THE_03"
 msgid "Interesting design choices in here."
-msgstr ""
+msgstr "Intéressants, les choix de décoration ici."
 
 #. Jess (Sad)
 #. Cutscene, section AFTER
 #: act1/ACT1_bedroomjess_thera.txt:29
 msgctxt "ACT1_bedroomjess_thera_JES_04"
 msgid "I mean..."
-msgstr ""
+msgstr "Enfin…"
 
 #. Jess (Sad)
 #. Cutscene, section AFTER
 #: act1/ACT1_bedroomjess_thera.txt:31
 msgctxt "ACT1_bedroomjess_thera_JES_05"
 msgid "It's my childhood bedroom, I didn't have that much of a choice."
-msgstr ""
+msgstr "C’est ma chambre d’enfant, je n’avais pas vraiment le choix."
 
 #. Jess (Sad)
 #. Cutscene, section AFTER
 #: act1/ACT1_bedroomjess_thera.txt:33
 msgctxt "ACT1_bedroomjess_thera_JES_06"
 msgid "Not to mention that half of it is a gym now."
-msgstr ""
+msgstr "Sans compter que la moitié est devenue une salle de sport."
 
 #. Thera (Normal)
 #. Cutscene, section AFTER
 #: act1/ACT1_bedroomjess_thera.txt:35
 msgctxt "ACT1_bedroomjess_thera_THE_07"
 msgid "........"
-msgstr ""
+msgstr "........"
 
 #. Mom (Angry)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_airgun.txt:13
 msgctxt "ACT1_cutscene_airgun_MOM_01"
 msgid "<shake>MILLIE, WHAT are you doing with that GUN?!"
-msgstr ""
+msgstr "<shake>MILLIE, QU’EST-CE QUE tu fais avec ce FLINGUE ?!"
 
 #. Uncle (Happy)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_airgun.txt:17
 msgctxt "ACT1_cutscene_airgun_UNC_02"
 msgid "Relax Susan, it's a Sägerli AP20, one of the finest air pistols on the market."
-msgstr ""
+msgstr "Du calme, Susan, c’est un Sägerli AP20, l’un des meilleurs pistolets à air comprimé du marché."
 
 #. Millie (Happy)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_airgun.txt:21
 msgctxt "ACT1_cutscene_airgun_MIL_03"
 msgid "Do I look cool?!"
-msgstr ""
+msgstr "J’ai la classe ?!"
 
 #. Mom (Angry)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_airgun.txt:25
 msgctxt "ACT1_cutscene_airgun_MOM_04"
 msgid "It wasn't the MODEL I was worried about, Alan!!"
-msgstr ""
+msgstr "C’est pas le MODÈLE qui m’inquiétait, Alan !!"
 
 #. Millie (Sad)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_airgun.txt:29
 msgctxt "ACT1_cutscene_airgun_MIL_05"
 msgid "I just wanna take some photos with it!"
-msgstr ""
+msgstr "Je veux juste prendre des photos avec !"
 
 #. Mom (Sad)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_airgun.txt:33
 msgctxt "ACT1_cutscene_airgun_MOM_06"
 msgid "...Aaaalright."
-msgstr ""
+msgstr "… Bon, d’accoooord."
 
 #. Mom (Sad)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_airgun.txt:35
 msgctxt "ACT1_cutscene_airgun_MOM_07"
 msgid "But be careful."
-msgstr ""
+msgstr "Mais fais attention."
 
 #. Jess (Sad)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_airgun.txt:39
 msgctxt "ACT1_cutscene_airgun_JES_08"
 msgid "....."
-msgstr ""
+msgstr "....."
 
 #. Jess (Normal)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_discoball.txt:15
 msgctxt "ACT1_cutscene_discoball_JES_01"
 msgid "Picola, your favourite!"
-msgstr ""
+msgstr "Des Picola, tes préférés !"
 
 #. Grandma (Happy)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_discoball.txt:19
 msgctxt "ACT1_cutscene_discoball_GRA_02"
 msgid "Oh, how lovely!"
-msgstr ""
+msgstr "Oh, comme c’est gentil !"
 
 #. Millie (Surprised)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_discoball.txt:27
 msgctxt "ACT1_cutscene_discoball_MIL_03"
 msgid "*She shrieks."
-msgstr ""
+msgstr "*Elle pousse un cri strident."
 
 #. Jess (Surprised)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_discoball.txt:29
 msgctxt "ACT1_cutscene_discoball_JES_04"
 msgid "OHHH MY GOD!!"
-msgstr ""
+msgstr "OHHH MON DIEU !!"
 
 #. Mom (Surprised)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_discoball.txt:35
 msgctxt "ACT1_cutscene_discoball_MOM_05"
 msgid "What did you do?!"
-msgstr ""
+msgstr "Qu’est-ce que tu as fait ?!"
 
 #. Jess (Angry)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_discoball.txt:37
 msgctxt "ACT1_cutscene_discoball_JES_06"
 msgid "Me?! I didn’t do anything!"
-msgstr ""
+msgstr "Moi ?! J’ai rien fait !"
 
 #. Jess (Angry)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_discoball.txt:39
 msgctxt "ACT1_cutscene_discoball_JES_07"
 msgid "Millie started shooting around!"
-msgstr ""
+msgstr "C’est Millie qui s’est mise à tirer partout !"
 
 #. Mom (Sad)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_discoball.txt:41
 msgctxt "ACT1_cutscene_discoball_MOM_08"
 msgid "That was a unique handmade disco ball I picked up in Barcelona!!"
-msgstr ""
+msgstr "C’était une boule à facettes artisanale unique, que j’avais ramenée de Barcelone !!"
 
 #. Jess (Angry)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_discoball.txt:45
 msgctxt "ACT1_cutscene_discoball_JES_09"
 msgid "The… DISCO BALL?!"
-msgstr ""
+msgstr "La… BOULE À FACETTES ?!"
 
 #. Jess (Angry)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_discoball.txt:47
 msgctxt "ACT1_cutscene_discoball_JES_10"
 msgid "Grandma almost got hit and killed!!"
-msgstr ""
+msgstr "Mamie a failli se la prendre et y passer !!"
 
 #. Millie (Sad)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_discoball.txt:51
 msgctxt "ACT1_cutscene_discoball_MIL_11"
 msgid "Whoopsie."
-msgstr ""
+msgstr "Oupsi."
 
 #. Uncle (Sad)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_discoball.txt:55
 msgctxt "ACT1_cutscene_discoball_UNC_12"
 msgid "Doesn't that gun feel great to shoot with though?!"
-msgstr ""
+msgstr "Mais il est génial pour tirer, ce pistolet, non ?!"
 
 #. Uncle (Happy)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_discoball.txt:57
 msgctxt "ACT1_cutscene_discoball_UNC_13"
 msgid "Perfectly balanced, weighs less than a kilogram."
-msgstr ""
+msgstr "Parfaitement équilibré, il pèse moins d’un kilo."
 
 #. Jess (Angry)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_discoball.txt:63
 msgctxt "ACT1_cutscene_discoball_JES_14"
 msgid "Does nobody here actually care about Grandma?!"
-msgstr ""
+msgstr "Personne ici ne se soucie de Mamie, en fait ?!"
 
 #. Jess (Angry)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_discoball.txt:65
 msgctxt "ACT1_cutscene_discoball_JES_15"
 msgid "Just in case you weren’t aware, it is her <shake>birthday!!"
-msgstr ""
+msgstr "Au cas où vous l’auriez oublié, c’est son <shake>anniversaire !!"
 
 #. Millie (Happy)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_discoball.txt:69
 msgctxt "ACT1_cutscene_discoball_MIL_16"
 msgid "*She snorts."
-msgstr ""
+msgstr "*Elle pouffe."
 
 #. Hannah (Angry)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_discoball.txt:73
 msgctxt "ACT1_cutscene_discoball_HAN_17"
 msgid "Millie!!"
-msgstr ""
+msgstr "Millie !!"
 
 #. Millie (Normal)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_discoball.txt:77
 msgctxt "ACT1_cutscene_discoball_MIL_18"
 msgid "Sorry."
-msgstr ""
+msgstr "Pardon."
 
 #. Mom (Angry)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_discoball.txt:81
 msgctxt "ACT1_cutscene_discoball_MOM_19"
 msgid "Jessica, I think you should go to your room and calm down."
-msgstr ""
+msgstr "Jessica, je pense que tu devrais aller dans ta chambre et te calmer."
 
 #. Jess (Angry)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_discoball.txt:85
 msgctxt "ACT1_cutscene_discoball_JES_20"
 msgid "Are you serious?!"
-msgstr ""
+msgstr "Tu plaisantes ?!"
 
 #. Mom (Angry)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_discoball.txt:87
 msgctxt "ACT1_cutscene_discoball_MOM_21"
 msgid "Your room. Now."
-msgstr ""
+msgstr "Dans ta chambre. Tout de suite."
 
 #. Jess (Sad)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_discoball.txt:89
 msgctxt "ACT1_cutscene_discoball_JES_22"
 msgid "…….."
-msgstr ""
+msgstr "…….."
 
 #. Jess (Sad)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_discoball.txt:93
 msgctxt "ACT1_cutscene_discoball_JES_23"
 msgid "I'm 25 years old, I can't believe this...."
-msgstr ""
+msgstr "J’ai 25 ans, je n’arrive pas à y croire...."
 
 #. Mom (Angry)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_doorbell.txt:13
 msgctxt "ACT1_cutscene_doorbell_MOM_01"
 msgid "Oh my god."
-msgstr ""
+msgstr "Oh mon dieu."
 
 #. Mom (Angry)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_doorbell.txt:17
 msgctxt "ACT1_cutscene_doorbell_MOM_02"
 msgid "Don't open the door."
-msgstr ""
+msgstr "N’ouvre pas la porte."
 
 #. Mom (Angry)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_doorbell.txt:19
 msgctxt "ACT1_cutscene_doorbell_MOM_03"
 msgid "It's that prick Alan."
-msgstr ""
+msgstr "C’est cet abruti d’Alan."
 
 #. Mom (Angry)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_living_room.txt:13
 msgctxt "ACT1_cutscene_living_room_MOM_01"
 msgid "Will SOMEONE please help their poor mother...-"
-msgstr ""
+msgstr "Est-ce que QUELQU’UN pourrait aider sa pauvre mère…-"
 
 #. Millie (Sad)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_living_room.txt:17
 msgctxt "ACT1_cutscene_living_room_MIL_02"
 msgid "I don't like it..."
-msgstr ""
+msgstr "Je le sens pas…"
 
 #. Millie (Sad)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_living_room.txt:19
 msgctxt "ACT1_cutscene_living_room_MIL_03"
 msgid "I think that's a bad idea, Hannah."
-msgstr ""
+msgstr "Je crois que c’est une mauvaise idée, Hannah."
 
 #. Mom (Angry)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_living_room.txt:23
 msgctxt "ACT1_cutscene_living_room_MOM_04"
 msgid "-...and make some tea for everyone?!"
-msgstr ""
+msgstr "-… et faire du thé pour tout le monde ?!"
 
 #. Hannah (Angry)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_living_room.txt:27
 msgctxt "ACT1_cutscene_living_room_HAN_05"
 msgid "We have to do it!"
-msgstr ""
+msgstr "Il faut le faire !"
 
 #. Hannah (Angry)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_living_room.txt:29
 msgctxt "ACT1_cutscene_living_room_HAN_06"
 msgid "It's now or never!"
-msgstr ""
+msgstr "C’est maintenant ou jamais !"
 
 #. Mom (Angry)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_living_room.txt:33
 msgctxt "ACT1_cutscene_living_room_MOM_07"
 msgid "Millie?! Hannah?!"
-msgstr ""
+msgstr "Millie ?! Hannah ?!"
 
 #. Mom (Angry)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_living_room.txt:35
 msgctxt "ACT1_cutscene_living_room_MOM_08"
 msgid "<shake>...TEA?!"
-msgstr ""
+msgstr "<shake>… LE THÉ ?!"
 
 #. Millie (Sad)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_living_room.txt:39
 msgctxt "ACT1_cutscene_living_room_MIL_09"
 msgid "Uh… I’m busy!"
-msgstr ""
+msgstr "Euh… Je suis occupée !"
 
 #. Mom (Surprised)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_living_room.txt:43
 msgctxt "ACT1_cutscene_living_room_MOM_10"
 msgid "Jess!!"
-msgstr ""
+msgstr "Jess !!"
 
 #. Mom (Surprised)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_living_room.txt:45
 msgctxt "ACT1_cutscene_living_room_MOM_11"
 msgid "Please help your sister make the apple crumble."
-msgstr ""
+msgstr "Aide ta soeur à faire le crumble aux pommes, s’il te plaît."
 
 #. Millie (Surprised)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_living_room.txt:49
 msgctxt "ACT1_cutscene_living_room_MIL_12"
 msgid "Noooo~!"
-msgstr ""
+msgstr "Noooon~ !"
 
 #. Millie (Surprised)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_living_room.txt:51
 msgctxt "ACT1_cutscene_living_room_MIL_13"
 msgid "I'm the one on apple crumble duty!"
-msgstr ""
+msgstr "C’est moi qui suis de corvée de crumble !"
 
 #. Mom (Angry)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_living_room.txt:55
 msgctxt "ACT1_cutscene_living_room_MOM_14"
 msgid "Yeah, we all saw how that turned out."
-msgstr ""
+msgstr "Oui, on a tous vu ce que ça a donné."
 
 #. Jess (Sad)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_living_room.txt:59
 msgctxt "ACT1_cutscene_living_room_JES_15"
 msgid "*She sighs."
-msgstr ""
+msgstr "*Elle soupire."
 
 #. Jess (Sad)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_living_room.txt:61
 msgctxt "ACT1_cutscene_living_room_JES_16"
 msgid "Fine..."
-msgstr ""
+msgstr "D’accord…"
 
 #. Uncle (Happy)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_open_door_uncle.txt:13
 msgctxt "ACT1_cutscene_open_door_uncle_UNC_01"
 msgid "<shake>Heyy Jessotron!!"
-msgstr ""
+msgstr "<shake>Salut Jessotron !!"
 
 #. Uncle (Happy)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_open_door_uncle.txt:17
 msgctxt "ACT1_cutscene_open_door_uncle_UNC_02"
 msgid "How’s my favourite niece??"
-msgstr ""
+msgstr "Comment va ma nièce préférée ??"
 
 #. Jess (Sad)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_open_door_uncle.txt:21
 msgctxt "ACT1_cutscene_open_door_uncle_JES_03"
 msgid "Mum is not happy you're here, y'know."
-msgstr ""
+msgstr "Maman n’est pas ravie que tu sois là, tu sais."
 
 #. Uncle (Normal)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_open_door_uncle.txt:23
 msgctxt "ACT1_cutscene_open_door_uncle_UNC_04"
 msgid "Eh, when is she ever happy?!"
-msgstr ""
+msgstr "Bah, elle est ravie quand, de toute façon ?!"
 
 #. Mom (Angry)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_open_door_uncle.txt:29
 msgctxt "ACT1_cutscene_open_door_uncle_MOM_05"
 msgid "I told you Easter is cancelled!"
-msgstr ""
+msgstr "Je t’ai dit que Pâques était annulé !"
 
 #. Uncle (Normal)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_open_door_uncle.txt:33
 msgctxt "ACT1_cutscene_open_door_uncle_UNC_06"
 msgid "Doesn’t look cancelled to me."
-msgstr ""
+msgstr "Ça n’a pas l’air annulé."
 
 #. Mom (Angry)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_open_door_uncle.txt:37
 msgctxt "ACT1_cutscene_open_door_uncle_MOM_07"
 msgid "Well it is for YOU."
-msgstr ""
+msgstr "Eh bien, ça l’est pour TOI."
 
 #. Uncle (Happy)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_open_door_uncle.txt:41
 msgctxt "ACT1_cutscene_open_door_uncle_UNC_08"
 msgid "Eh...Don't worry, Jess!"
-msgstr ""
+msgstr "Bah… T’inquiète pas, Jess !"
 
 #. Uncle (Normal)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_open_door_uncle.txt:43
 msgctxt "ACT1_cutscene_open_door_uncle_UNC_09"
 msgid "I know Susan is still pretty mad at you..."
-msgstr ""
+msgstr "Je sais que Susan t’en veut encore pas mal…"
 
 #. Jess (Sad)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_open_door_uncle.txt:47
 msgctxt "ACT1_cutscene_open_door_uncle_JES_10"
 msgid "Huh...?"
-msgstr ""
+msgstr "Hein… ?"
 
 #. Uncle (Normal)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_open_door_uncle.txt:49
 msgctxt "ACT1_cutscene_open_door_uncle_UNC_11"
 msgid "But we'll have a nice Easter, all of us together."
-msgstr ""
+msgstr "Mais on va passer de bonnes Pâques, tous ensemble."
 
 #. Jess (Sad)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_open_door_uncle.txt:51
 msgctxt "ACT1_cutscene_open_door_uncle_JES_12"
 msgid "...It's Grandma's birthday."
-msgstr ""
+msgstr "… C’est l’anniversaire de Mamie."
 
 #. Uncle (Surprised)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_open_door_uncle.txt:55
 msgctxt "ACT1_cutscene_open_door_uncle_UNC_13"
 msgid "Oh! Uh... Yeah, I guess."
-msgstr ""
+msgstr "Oh ! Euh… Ouais, si tu veux."
 
 #. Uncle (Normal)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_open_door_uncle.txt:57
 msgctxt "ACT1_cutscene_open_door_uncle_UNC_14"
 msgid "Look, I brought some pretty neat things to show to you guys!"
-msgstr ""
+msgstr "Regardez, je vous ai apporté des trucs super sympas à vous montrer !"
 
 #. Thera (Happy)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_after_quiz.txt:19
 msgctxt "ACT1_cutscene_thera_after_quiz_THE_01"
 msgid "Alright, thank you very much."
-msgstr ""
+msgstr "Bien, merci beaucoup."
 
 #. Thera (Normal)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_after_quiz.txt:21
 msgctxt "ACT1_cutscene_thera_after_quiz_THE_02"
 msgid "This will give me an insight."
-msgstr ""
+msgstr "Cela va m’éclairer."
 
 #. Thera (Normal)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_after_quiz.txt:23
 msgctxt "ACT1_cutscene_thera_after_quiz_THE_03"
 msgid "Come back to me, whenever you want to discuss anything, okay?"
-msgstr ""
+msgstr "Revenez me voir quand vous voulez parler de quoi que ce soit, d’accord ?"
 
 #. Thera (Normal)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_after_quiz.txt:25
 msgctxt "ACT1_cutscene_thera_after_quiz_THE_04"
 msgid "Oh, and uh... Do keep an eye on your family."
-msgstr ""
+msgstr "Oh, et euh… Surveillez bien votre famille."
 
 #. Jess (Sad)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_after_quiz.txt:29
 msgctxt "ACT1_cutscene_thera_after_quiz_JES_05"
 msgid "Okay...?"
-msgstr ""
+msgstr "D’accord… ?"
 
 #. Jess (Sad)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_after_quiz.txt:31
 msgctxt "ACT1_cutscene_thera_after_quiz_JES_06"
 msgid "Hm... Why did I come here again?"
-msgstr ""
+msgstr "Hm… Je suis venue faire quoi, déjà ?"
 
 #. Jess (Happy)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_after_quiz.txt:33
 msgctxt "ACT1_cutscene_thera_after_quiz_JES_07"
 msgid "Oh right, the backpack."
-msgstr ""
+msgstr "Ah oui, le sac à dos."
 
 #. Jess (Normal)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_after_quiz.txt:35
 msgctxt "ACT1_cutscene_thera_after_quiz_JES_08"
 msgid "Also, don't I have some Picola bonbons lying around somewhere?"
-msgstr ""
+msgstr "Et puis, il ne me reste pas des bonbons Picola qui traînent quelque part ?"
 
 #. Jess (Normal)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_after_quiz.txt:37
 msgctxt "ACT1_cutscene_thera_after_quiz_JES_09"
 msgid "Grandma loves those!"
-msgstr ""
+msgstr "Mamie les adore !"
 
 #. Jess (Happy)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_after_quiz.txt:41
 msgctxt "ACT1_cutscene_thera_after_quiz_JES_10"
 msgid "I'm sure they'll cheer her up a bit."
-msgstr ""
+msgstr "Je suis sûre que ça lui remontera un peu le moral."
 
 #. Thera (Surprised)
 #. Cutscene, section MUM
 #: act1/ACT1_cutscene_thera_after_quiz.txt:59
 msgctxt "ACT1_cutscene_thera_after_quiz_THE_11"
 msgid "There seem to be some trust issues regarding your mother..."
-msgstr ""
+msgstr "Il semble y avoir un problème de confiance envers votre mère…"
 
 #. Thera (Happy)
 #. Cutscene, section MUM
 #: act1/ACT1_cutscene_thera_after_quiz.txt:61
 msgctxt "ACT1_cutscene_thera_after_quiz_THE_12"
 msgid "But we can get back to that another time."
-msgstr ""
+msgstr "Mais nous pourrons y revenir une autre fois."
 
 #. Thera (Normal)
 #. Cutscene, section PLANS
 #: act1/ACT1_cutscene_thera_after_quiz.txt:81
 msgctxt "ACT1_cutscene_thera_after_quiz_THE_13"
 msgid "Hm...."
-msgstr ""
+msgstr "Hm...."
 
 #. Thera (Happy)
 #. Cutscene, section PLANS
 #: act1/ACT1_cutscene_thera_after_quiz.txt:83
 msgctxt "ACT1_cutscene_thera_after_quiz_THE_14"
 msgid "Your family having secret plans seems to occupy your mind a lot."
-msgstr ""
+msgstr "L’idée que votre famille ait des plans secrets semble beaucoup vous préoccuper."
 
 #. Jess (Normal)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_appears.txt:13
 msgctxt "ACT1_cutscene_thera_appears_JES_01"
 msgid "Can't believe I haven't lived here in such a long time."
-msgstr ""
+msgstr "Dire que ça fait si longtemps que je n’habite plus ici."
 
 #. Jess (Sad)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_appears.txt:17
 msgctxt "ACT1_cutscene_thera_appears_JES_02"
 msgid "Uh..."
-msgstr ""
+msgstr "Euh…"
 
 #. Jess (Sad)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_appears.txt:19
 msgctxt "ACT1_cutscene_thera_appears_JES_03"
 msgid "Mum is turning this into her gym...?"
-msgstr ""
+msgstr "Maman transforme ma chambre en salle de sport… ?"
 
 #. Jess (Surprised)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_appears.txt:23
 msgctxt "ACT1_cutscene_thera_appears_JES_04"
 msgid "Wait, where did my PC go?!"
-msgstr ""
+msgstr "Attends, il est passé où, mon PC ?!"
 
 #. Thera (Happy)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_appears.txt:25
 msgctxt "ACT1_cutscene_thera_appears_THE_05"
 msgid "Ah, hello Jessica!"
-msgstr ""
+msgstr "Ah, bonjour Jessica !"
 
 #. Jess (Surprised)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_appears.txt:29
 msgctxt "ACT1_cutscene_thera_appears_JES_06"
 msgid "*She shrieks."
-msgstr ""
+msgstr "*Elle pousse un cri strident."
 
 #. Thera (Happy)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_appears.txt:33
 msgctxt "ACT1_cutscene_thera_appears_THE_07"
 msgid "It’s good to see you."
-msgstr ""
+msgstr "Ça fait plaisir de vous voir."
 
 #. Jess (Sad)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_appears.txt:35
 msgctxt "ACT1_cutscene_thera_appears_JES_08"
 msgid "Who are you?!"
-msgstr ""
+msgstr "Vous êtes qui ?!"
 
 #. Jess (Sad)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_appears.txt:37
 msgctxt "ACT1_cutscene_thera_appears_JES_09"
 msgid "What are you doing in my room?!"
-msgstr ""
+msgstr "Qu’est-ce que vous faites dans ma chambre ?!"
 
 #. Thera (Normal)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_appears.txt:41
 msgctxt "ACT1_cutscene_thera_appears_THE_10"
 msgid "So you don’t remember me…"
-msgstr ""
+msgstr "Alors vous ne vous souvenez pas de moi…"
 
 #. Thera (Happy)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_appears.txt:43
 msgctxt "ACT1_cutscene_thera_appears_THE_11"
 msgid "Ah, that’s okay!"
-msgstr ""
+msgstr "Ah, ce n’est pas grave !"
 
 #. Thera (Normal)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_appears.txt:45
 msgctxt "ACT1_cutscene_thera_appears_THE_12"
 msgid "I’m Dr. Matthew Goodwin."
-msgstr ""
+msgstr "Je suis le Dr Matthew Goodwin."
 
 #. Thera (Normal)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_appears.txt:47
 msgctxt "ACT1_cutscene_thera_appears_THE_13"
 msgid "Your mother hired me to take care of you."
-msgstr ""
+msgstr "Votre mère m’a engagé pour m’occuper de vous."
 
 #. Jess (Angry)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_appears.txt:51
 msgctxt "ACT1_cutscene_thera_appears_JES_14"
 msgid "She did <shake>what?!"
-msgstr ""
+msgstr "Elle a <shake>quoi ?!"
 
 #. Thera (Normal)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_appears.txt:55
 msgctxt "ACT1_cutscene_thera_appears_THE_15"
 msgid "She told me you’ve been a bit troubled lately, hm."
-msgstr ""
+msgstr "Elle m’a dit que vous étiez un peu perturbée ces derniers temps, hm."
 
 #. Thera (Normal)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_appears.txt:57
 msgctxt "ACT1_cutscene_thera_appears_THE_16"
 msgid "Is there anything you want to tell me?"
-msgstr ""
+msgstr "Y a-t-il quelque chose que vous voulez me dire ?"
 
 #. Jess (Sad)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_appears.txt:61
 msgctxt "ACT1_cutscene_thera_appears_JES_17"
 msgid "…….."
-msgstr ""
+msgstr "…….."
 
 #. Jess (Sad)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_appears.txt:63
 msgctxt "ACT1_cutscene_thera_appears_JES_18"
 msgid "Well... No... Not really..."
-msgstr ""
+msgstr "Eh bien… Non… Pas vraiment…"
 
 #. Thera (Normal)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_appears.txt:67
 msgctxt "ACT1_cutscene_thera_appears_THE_19"
 msgid "......"
-msgstr ""
+msgstr "......"
 
 #. Jess (Sad)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_appears.txt:71
 msgctxt "ACT1_cutscene_thera_appears_JES_20"
 msgid "Well, my family is just... being really passive aggressive with me."
-msgstr ""
+msgstr "Bon, ma famille est juste… super passive-agressive avec moi."
 
 #. Jess (Sad)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_appears.txt:73
 msgctxt "ACT1_cutscene_thera_appears_JES_21"
 msgid "I mean, more than usual."
-msgstr ""
+msgstr "Enfin, plus que d’habitude."
 
 #. Thera (Normal)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_appears.txt:77
 msgctxt "ACT1_cutscene_thera_appears_THE_22"
 msgid "Does that worry you?"
-msgstr ""
+msgstr "Cela vous inquiète ?"
 
 #. Jess (Angry)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_appears.txt:81
 msgctxt "ACT1_cutscene_thera_appears_JES_23"
 msgid "Of course it worries me! Wouldn't it worry you?"
-msgstr ""
+msgstr "Évidemment que ça m’inquiète ! Ça ne vous inquiéterait pas, vous ?"
 
 #. Jess (Angry)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_appears.txt:83
 msgctxt "ACT1_cutscene_thera_appears_JES_24"
 msgid "And Hannah and Millie are being all weird..."
-msgstr ""
+msgstr "Et Hannah et Millie sont toutes bizarres…"
 
 #. Jess (Angry)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_appears.txt:85
 msgctxt "ACT1_cutscene_thera_appears_JES_25"
 msgid "Like, I think they're plotting something - I don't know and..."
-msgstr ""
+msgstr "Genre, je crois qu’elles complotent quelque chose… je sais pas et…"
 
 #. Jess (Surprised)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_appears.txt:87
 msgctxt "ACT1_cutscene_thera_appears_JES_26"
 msgid "Oh! Also I found this... strange USB stick, and...-"
-msgstr ""
+msgstr "Oh ! Et aussi, j’ai trouvé cette… clé USB bizarre, et…-"
 
 #. Thera (Happy)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_appears.txt:91
 msgctxt "ACT1_cutscene_thera_appears_THE_27"
 msgid "Maybe we should start with an evaluation."
-msgstr ""
+msgstr "Nous devrions peut-être commencer par une évaluation."
 
 #. Thera (Happy)
 #. Cutscene, section START
 #: act1/ACT1_cutscene_thera_appears.txt:93
 msgctxt "ACT1_cutscene_thera_appears_THE_28"
 msgid "If you could please fill out this form."
-msgstr ""
+msgstr "Si vous pouviez remplir ce formulaire, je vous prie."
 
 #. Mom (Normal)
 #. Cutscene, section START
 #: act1/ACT1_finished_kitchen_quests.txt:11
 msgctxt "ACT1_finished_kitchen_quests_MOM_01"
 msgid "You're still lugging around that backpack?"
-msgstr ""
+msgstr "Tu traînes encore ce sac à dos ?"
 
 #. Mom (Normal)
 #. Cutscene, section START
 #: act1/ACT1_finished_kitchen_quests.txt:15
 msgctxt "ACT1_finished_kitchen_quests_MOM_02"
 msgid "You should bring it to your room."
-msgstr ""
+msgstr "Tu devrais le mettre dans ta chambre."
 
 #. Jess (Surprised)
 #. Cutscene, section START
 #: act1/ACT1_finished_kitchen_quests.txt:17
 msgctxt "ACT1_finished_kitchen_quests_JES_03"
 msgid "Mum!!"
-msgstr ""
+msgstr "Maman !!"
 
 #. Mom (Normal)
 #. Cutscene, section START
 #: act1/ACT1_finished_kitchen_quests.txt:19
 msgctxt "ACT1_finished_kitchen_quests_MOM_04"
 msgid "Yes?"
-msgstr ""
+msgstr "Oui ?"
 
 #. Jess (Angry)
 #. Cutscene, section START
 #: act1/ACT1_finished_kitchen_quests.txt:23
 msgctxt "ACT1_finished_kitchen_quests_JES_05"
 msgid "You still have your shoes on!"
-msgstr ""
+msgstr "Tu as encore tes chaussures aux pieds !"
 
 #. Mom (Happy)
 #. Cutscene, section START
 #: act1/ACT1_finished_kitchen_quests.txt:25
 msgctxt "ACT1_finished_kitchen_quests_MOM_06"
 msgid "They’re new, aren’t they cute?!"
-msgstr ""
+msgstr "Elles sont neuves, elles sont mignonnes, hein ?!"
 
 #. Jess (Angry)
 #. Cutscene, section START
 #: act1/ACT1_finished_kitchen_quests.txt:27
 msgctxt "ACT1_finished_kitchen_quests_JES_07"
 msgid "……."
-msgstr ""
+msgstr "……."
 
 #. Choice option
 #. Cutscene, section START
 #: act1/ACT1_grandma_options.txt:17
 msgctxt "ACT1_grandma_options_START_option_1"
 msgid "Birthday"
-msgstr ""
+msgstr "Anniversaire"
 
 #. Choice option
 #. Cutscene, section START
 #: act1/ACT1_grandma_options.txt:19
 msgctxt "ACT1_grandma_options_START_option_2"
 msgid "Angst"
-msgstr ""
+msgstr "Angoisse"
 
 #. Choice option
 #. Cutscene, section START
 #: act1/ACT1_grandma_options.txt:21
 msgctxt "ACT1_grandma_options_START_option_3"
 msgid "Porcelain Owls"
-msgstr ""
+msgstr "Chouettes en porcelaine"
 
 #. Choice option
 #. Cutscene, section START
 #: act1/ACT1_grandma_options.txt:25
 msgctxt "ACT1_grandma_options_START_option_4"
 msgid "Nevermind"
-msgstr ""
+msgstr "Laisse tomber"
 
 #. Jess (Sad)
 #. Cutscene, section BIRTHDAY
 #: act1/ACT1_grandma_options.txt:35
 msgctxt "ACT1_grandma_options_JES_02"
 msgid "I can’t believe they forgot your birthday!"
-msgstr ""
+msgstr "J’arrive pas à croire qu’ils aient oublié ton anniversaire !"
 
 #. Grandma (Happy)
 #. Cutscene, section BIRTHDAY
 #: act1/ACT1_grandma_options.txt:37
 msgctxt "ACT1_grandma_options_GRA_03"
 msgid "Ohh… That’s okay."
-msgstr ""
+msgstr "Ohh… Ce n’est pas grave."
 
 #. Jess (Angry)
 #. Cutscene, section BIRTHDAY
 #: act1/ACT1_grandma_options.txt:41
 msgctxt "ACT1_grandma_options_JES_04"
 msgid "No, it’s not!!"
-msgstr ""
+msgstr "Si, c’est grave !!"
 
 #. Jess (Angry)
 #. Cutscene, section BIRTHDAY
 #: act1/ACT1_grandma_options.txt:43
 msgctxt "ACT1_grandma_options_JES_05"
 msgid "Don’t worry, I’ll… come up with something."
-msgstr ""
+msgstr "T’inquiète, je vais… trouver quelque chose."
 
 #. Jess (Sad)
 #. Cutscene, section ANGST
 #: act1/ACT1_grandma_options.txt:57
 msgctxt "ACT1_grandma_options_JES_06"
 msgid "Grandma... are you okay?"
-msgstr ""
+msgstr "Mamie… tu vas bien ?"
 
 #. Grandma (Happy)
 #. Cutscene, section ANGST
 #: act1/ACT1_grandma_options.txt:59
 msgctxt "ACT1_grandma_options_GRA_07"
 msgid "Yes of course, pumpkin."
-msgstr ""
+msgstr "Mais oui, bien sûr, ma puce."
 
 #. Jess (Sad)
 #. Cutscene, section ANGST
 #: act1/ACT1_grandma_options.txt:61
 msgctxt "ACT1_grandma_options_JES_08"
 msgid "But... you know, you said you were scared-..."
-msgstr ""
+msgstr "Mais… tu sais, tu as dit que tu avais peur-…"
 
 #. Grandma (Surprised)
 #. Cutscene, section ANGST
 #: act1/ACT1_grandma_options.txt:63
 msgctxt "ACT1_grandma_options_GRA_09"
 msgid "<shake>Shhhh!!"
-msgstr ""
+msgstr "<shake>Chhhut !!"
 
 #. Grandma (Surprised)
 #. Cutscene, section ANGST
@@ -1143,147 +1143,147 @@ msgstr ""
 #: act1/ACT1_grandma_options.txt:65
 msgctxt "ACT1_grandma_options_GRA_10"
 msgid "_They can hear you...!"
-msgstr ""
+msgstr "_Ils peuvent t’entendre… !"
 
 #. Jess (Sad)
 #. Cutscene, section OWL
 #: act1/ACT1_grandma_options.txt:79
 msgctxt "ACT1_grandma_options_JES_11"
 msgid "Mum hid away all your owl figurines in the shed!!"
-msgstr ""
+msgstr "Maman a caché toutes tes figurines de chouettes dans la cabane du jardin !!"
 
 #. Grandma (Sad)
 #. Cutscene, section OWL
 #: act1/ACT1_grandma_options.txt:81
 msgctxt "ACT1_grandma_options_GRA_12"
 msgid "Oh..."
-msgstr ""
+msgstr "Oh…"
 
 #. Grandma (Sad)
 #. Cutscene, section OWL
 #: act1/ACT1_grandma_options.txt:83
 msgctxt "ACT1_grandma_options_GRA_13"
 msgid "She said she'd keep them safe."
-msgstr ""
+msgstr "Elle a dit qu’elle les mettrait en sécurité."
 
 #. Jess (Normal)
 #. Cutscene, section LEAVE
 #: act1/ACT1_grandma_options.txt:97
 msgctxt "ACT1_grandma_options_JES_14"
 msgid "I'll leave you be."
-msgstr ""
+msgstr "Je te laisse tranquille."
 
 #. Choice option
 #. Cutscene, section START
 #: act1/ACT1_hannah_options.txt:17
 msgctxt "ACT1_hannah_options_START_option_1"
 msgid "Birthday"
-msgstr ""
+msgstr "Anniversaire"
 
 #. Choice option
 #. Cutscene, section START
 #: act1/ACT1_hannah_options.txt:19
 msgctxt "ACT1_hannah_options_START_option_2"
 msgid "Gym"
-msgstr ""
+msgstr "Salle de sport"
 
 #. Choice option
 #. Cutscene, section START
 #: act1/ACT1_hannah_options.txt:21
 msgctxt "ACT1_hannah_options_START_option_3"
 msgid "Golden Syrup"
-msgstr ""
+msgstr "Golden syrup"
 
 #. Choice option
 #. Cutscene, section START
 #: act1/ACT1_hannah_options.txt:23
 msgctxt "ACT1_hannah_options_START_option_4"
 msgid "Mum's Birthday"
-msgstr ""
+msgstr "Anniversaire de Maman"
 
 #. Choice option
 #. Cutscene, section START
 #: act1/ACT1_hannah_options.txt:25
 msgctxt "ACT1_hannah_options_START_option_5"
 msgid "Cassette"
-msgstr ""
+msgstr "Cassette"
 
 #. Choice option
 #. Cutscene, section START
 #: act1/ACT1_hannah_options.txt:29
 msgctxt "ACT1_hannah_options_START_option_6"
 msgid "Nevermind"
-msgstr ""
+msgstr "Laisse tomber"
 
 #. Jess (Sad)
 #. Cutscene, section SYRUP
 #: act1/ACT1_hannah_options.txt:39
 msgctxt "ACT1_hannah_options_JES_02"
 msgid "Hannah..."
-msgstr ""
+msgstr "Hannah…"
 
 #. Jess (Sad)
 #. Cutscene, section SYRUP
 #: act1/ACT1_hannah_options.txt:41
 msgctxt "ACT1_hannah_options_JES_03"
 msgid "You're strong, right?"
-msgstr ""
+msgstr "T’es costaud, toi, hein ?"
 
 #. Jess (Sad)
 #. Cutscene, section SYRUP
 #: act1/ACT1_hannah_options.txt:43
 msgctxt "ACT1_hannah_options_JES_04"
 msgid "Can you open this for me?"
-msgstr ""
+msgstr "Tu peux m’ouvrir ça ?"
 
 #. Hannah (Normal)
 #. Cutscene, section SYRUP
 #: act1/ACT1_hannah_options.txt:45
 msgctxt "ACT1_hannah_options_HAN_05"
 msgid "...What?"
-msgstr ""
+msgstr "… Quoi ?"
 
 #. Hannah (Normal)
 #. Cutscene, section SYRUP
 #: act1/ACT1_hannah_options.txt:47
 msgctxt "ACT1_hannah_options_HAN_06"
 msgid "Not now Jess, I have so much admin to do."
-msgstr ""
+msgstr "Pas maintenant, Jess, j’ai trop de paperasse à faire."
 
 #. Jess (Surprised)
 #. Cutscene, section GYM
 #: act1/ACT1_hannah_options.txt:61
 msgctxt "ACT1_hannah_options_JES_07"
 msgid "Can you believe it?!"
-msgstr ""
+msgstr "Tu y crois, toi ?!"
 
 #. Jess (Surprised)
 #. Cutscene, section GYM
 #: act1/ACT1_hannah_options.txt:63
 msgctxt "ACT1_hannah_options_JES_08"
 msgid "Mum actually turned my room into her gym!!"
-msgstr ""
+msgstr "Maman a vraiment transformé ma chambre en salle de sport !!"
 
 #. Hannah (Normal)
 #. Cutscene, section GYM
 #: act1/ACT1_hannah_options.txt:65
 msgctxt "ACT1_hannah_options_HAN_09"
 msgid "Oh yeah, she's very excited about it."
-msgstr ""
+msgstr "Ah ouais, elle est super contente."
 
 #. Hannah (Happy)
 #. Cutscene, section GYM
 #: act1/ACT1_hannah_options.txt:67
 msgctxt "ACT1_hannah_options_HAN_10"
 msgid "Not the nicest work out atmosphere with all your rubbish lying around."
-msgstr ""
+msgstr "Pas l’ambiance idéale pour s’entraîner, avec tout ton bazar qui traîne."
 
 #. Jess (Angry)
 #. Cutscene, section GYM
 #: act1/ACT1_hannah_options.txt:69
 msgctxt "ACT1_hannah_options_JES_11"
 msgid "......."
-msgstr ""
+msgstr "......."
 
 #. Jess (Angry)
 #. Cutscene, section GYM
@@ -1291,217 +1291,217 @@ msgstr ""
 #: act1/ACT1_hannah_options.txt:71
 msgctxt "ACT1_hannah_options_JES_12"
 msgid "_Well, she could just tidy it up..."
-msgstr ""
+msgstr "_Bah, elle n’a qu’à ranger…"
 
 #. Jess (Angry)
 #. Cutscene, section BIRTHDAY
 #: act1/ACT1_hannah_options.txt:87
 msgctxt "ACT1_hannah_options_JES_13"
 msgid "Grandma's birthday is going terribly so far..."
-msgstr ""
+msgstr "L’anniversaire de Mamie se passe affreusement mal pour l’instant…"
 
 #. Hannah (Normal)
 #. Cutscene, section BIRTHDAY
 #: act1/ACT1_hannah_options.txt:89
 msgctxt "ACT1_hannah_options_HAN_14"
 msgid "You think?"
-msgstr ""
+msgstr "Tu trouves ?"
 
 #. Hannah (Happy)
 #. Cutscene, section BIRTHDAY
 #: act1/ACT1_hannah_options.txt:91
 msgctxt "ACT1_hannah_options_HAN_15"
 msgid "Mum hasn't lost her mind and tried to kill anyone yet."
-msgstr ""
+msgstr "Maman n’a pas encore pété les plombs ni essayé de tuer qui que ce soit."
 
 #. Hannah (Happy)
 #. Cutscene, section BIRTHDAY
 #: act1/ACT1_hannah_options.txt:93
 msgctxt "ACT1_hannah_options_HAN_16"
 msgid "I would call that a success."
-msgstr ""
+msgstr "Moi, j’appelle ça une réussite."
 
 #. Jess (Sad)
 #. Cutscene, section MUMS_BIRTHDAY
 #: act1/ACT1_hannah_options.txt:107
 msgctxt "ACT1_hannah_options_JES_17"
 msgid "Hannah..."
-msgstr ""
+msgstr "Hannah…"
 
 #. Jess (Sad)
 #. Cutscene, section MUMS_BIRTHDAY
 #: act1/ACT1_hannah_options.txt:109
 msgctxt "ACT1_hannah_options_JES_18"
 msgid "Do you remember when Mum's birthday is?"
-msgstr ""
+msgstr "Tu te souviens de la date d’anniversaire de Maman ?"
 
 #. Hannah (Surprised)
 #. Cutscene, section MUMS_BIRTHDAY
 #: act1/ACT1_hannah_options.txt:111
 msgctxt "ACT1_hannah_options_HAN_19"
 msgid "You don't remember?!"
-msgstr ""
+msgstr "Tu ne t’en souviens pas ?!"
 
 #. Hannah (Surprised)
 #. Cutscene, section MUMS_BIRTHDAY
 #: act1/ACT1_hannah_options.txt:113
 msgctxt "ACT1_hannah_options_HAN_20"
 msgid "It's the 17th!"
-msgstr ""
+msgstr "C’est le 17 !"
 
 #. Jess (Sad)
 #. Cutscene, section MUMS_BIRTHDAY
 #: act1/ACT1_hannah_options.txt:115
 msgctxt "ACT1_hannah_options_JES_21"
 msgid "Of what?"
-msgstr ""
+msgstr "De quel mois ?"
 
 #. Hannah (Sad)
 #. Cutscene, section MUMS_BIRTHDAY
 #: act1/ACT1_hannah_options.txt:117
 msgctxt "ACT1_hannah_options_HAN_22"
 msgid "Uh....."
-msgstr ""
+msgstr "Euh....."
 
 #. Hannah (Sad)
 #. Cutscene, section MUMS_BIRTHDAY
 #: act1/ACT1_hannah_options.txt:119
 msgctxt "ACT1_hannah_options_HAN_23"
 msgid "Good question, I'm not sure..."
-msgstr ""
+msgstr "Bonne question, je ne sais pas trop…"
 
 #. Jess (Normal)
 #. Cutscene, section CASSETTE
 #: act1/ACT1_hannah_options.txt:133
 msgctxt "ACT1_hannah_options_JES_24"
 msgid "Hannah."
-msgstr ""
+msgstr "Hannah."
 
 #. Jess (Normal)
 #. Cutscene, section CASSETTE
 #: act1/ACT1_hannah_options.txt:135
 msgctxt "ACT1_hannah_options_JES_25"
 msgid "I found the cassette."
-msgstr ""
+msgstr "J’ai trouvé la cassette."
 
 #. Hannah (Normal)
 #. Cutscene, section CASSETTE
 #: act1/ACT1_hannah_options.txt:137
 msgctxt "ACT1_hannah_options_HAN_26"
 msgid "...Huh?"
-msgstr ""
+msgstr "… Hein ?"
 
 #. Hannah (Normal)
 #. Cutscene, section CASSETTE
 #: act1/ACT1_hannah_options.txt:139
 msgctxt "ACT1_hannah_options_HAN_27"
 msgid "What cassette?"
-msgstr ""
+msgstr "Quelle cassette ?"
 
 #. Jess (Surprised)
 #. Cutscene, section CASSETTE
 #: act1/ACT1_hannah_options.txt:141
 msgctxt "ACT1_hannah_options_JES_28"
 msgid "<shake>THE</shake> cassette."
-msgstr ""
+msgstr "<shake>LA</shake> cassette."
 
 #. Hannah (Sad)
 #. Cutscene, section CASSETTE
 #: act1/ACT1_hannah_options.txt:143
 msgctxt "ACT1_hannah_options_HAN_29"
 msgid "*She sighs."
-msgstr ""
+msgstr "*Elle soupire."
 
 #. Hannah (Sad)
 #. Cutscene, section CASSETTE
 #: act1/ACT1_hannah_options.txt:145
 msgctxt "ACT1_hannah_options_HAN_30"
 msgid "I really don't have time for this, Jess."
-msgstr ""
+msgstr "Je n’ai vraiment pas le temps pour ça, Jess."
 
 #. Jess (Surprised)
 #. Cutscene, section CASSETTE
 #: act1/ACT1_hannah_options.txt:149
 msgctxt "ACT1_hannah_options_JES_31"
 msgid "<shake>I listened to it!!!"
-msgstr ""
+msgstr "<shake>Je l’ai écoutée !!!"
 
 #. Jess (Surprised)
 #. Cutscene, section CASSETTE
 #: act1/ACT1_hannah_options.txt:151
 msgctxt "ACT1_hannah_options_JES_32"
 msgid "Who was that boy?!"
-msgstr ""
+msgstr "C’était qui, ce garçon ?!"
 
 #. Jess (Surprised)
 #. Cutscene, section CASSETTE
 #: act1/ACT1_hannah_options.txt:153
 msgctxt "ACT1_hannah_options_JES_33"
 msgid "Did you end up going out with him??"
-msgstr ""
+msgstr "T’as fini par sortir avec lui ??"
 
 #. Hannah (Surprised)
 #. Cutscene, section CASSETTE
 #: act1/ACT1_hannah_options.txt:155
 msgctxt "ACT1_hannah_options_HAN_34"
 msgid "*She gasps."
-msgstr ""
+msgstr "*Elle a le souffle coupé."
 
 #. Hannah (Surprised)
 #. Cutscene, section CASSETTE
 #: act1/ACT1_hannah_options.txt:159
 msgctxt "ACT1_hannah_options_HAN_35"
 msgid "<shake>THAT</shake> cassette?!"
-msgstr ""
+msgstr "<shake>CETTE</shake> cassette ?!"
 
 #. Hannah (Surprised)
 #. Cutscene, section CASSETTE
 #: act1/ACT1_hannah_options.txt:161
 msgctxt "ACT1_hannah_options_HAN_36"
 msgid "How dare you listen to that?!"
-msgstr ""
+msgstr "Comment tu as osé écouter ça ?!"
 
 #. Hannah (Surprised)
 #. Cutscene, section CASSETTE
 #: act1/ACT1_hannah_options.txt:163
 msgctxt "ACT1_hannah_options_HAN_37"
 msgid "That's private, you know!!"
-msgstr ""
+msgstr "C’est privé, je te signale !!"
 
 #. Jess (Happy)
 #. Cutscene, section CASSETTE
 #: act1/ACT1_hannah_options.txt:165
 msgctxt "ACT1_hannah_options_JES_38"
 msgid "I can't believe you're still holding on to it."
-msgstr ""
+msgstr "J’arrive pas à croire que tu l’aies gardée."
 
 #. Hannah (Angry)
 #. Cutscene, section CASSETTE
 #: act1/ACT1_hannah_options.txt:167
 msgctxt "ACT1_hannah_options_HAN_39"
 msgid "Stop going through my belongings."
-msgstr ""
+msgstr "Arrête de fouiller dans mes affaires."
 
 #. Jess (Normal)
 #. Cutscene, section LEAVE
 #: act1/ACT1_hannah_options.txt:185
 msgctxt "ACT1_hannah_options_JES_40"
 msgid "I'll leave you to it."
-msgstr ""
+msgstr "Je te laisse à tes occupations."
 
 #. Jess (Sad)
 #. Monologue, section START
 #: act1/ACT1_kitchen_look_aloe_vera.txt:11
 msgctxt "ACT1_kitchen_look_aloe_vera_JES_01"
 msgid "Aloe vera...?"
-msgstr ""
+msgstr "De l’aloe vera… ?"
 
 #. Jess (Sad)
 #. Monologue, section START
 #: act1/ACT1_kitchen_look_aloe_vera.txt:13
 msgctxt "ACT1_kitchen_look_aloe_vera_JES_02"
 msgid "I feel sick just looking at these..."
-msgstr ""
+msgstr "Rien qu’à les regarder, j’ai la nausée…"
 
 #. Jess (Sad)
 #. Monologue, section AFTER
@@ -1509,35 +1509,35 @@ msgstr ""
 #: act1/ACT1_kitchen_look_aloe_vera.txt:27
 msgctxt "ACT1_kitchen_look_aloe_vera_JES_03_OCT"
 msgid "Gross."
-msgstr ""
+msgstr "Beurk."
 
 #. Jess (Normal)
 #. Monologue, section START
 #: act1/ACT1_kitchen_look_chicken.txt:11
 msgctxt "ACT1_kitchen_look_chicken_JES_01"
 msgid "Mum really loves chickens..."
-msgstr ""
+msgstr "Maman adore vraiment les poules…"
 
 #. Mom (Angry)
 #. Monologue, section START
 #: act1/ACT1_kitchen_look_chicken.txt:17
 msgctxt "ACT1_kitchen_look_chicken_MOM_02"
 msgid "No, I don't!"
-msgstr ""
+msgstr "Non, pas du tout !"
 
 #. Jess (Sad)
 #. Monologue, section START
 #: act1/ACT1_kitchen_look_chicken.txt:19
 msgctxt "ACT1_kitchen_look_chicken_JES_03"
 msgid "But... You have chickens all over the place."
-msgstr ""
+msgstr "Mais… Il y a des poules partout chez toi."
 
 #. Mom (Angry)
 #. Monologue, section START
 #: act1/ACT1_kitchen_look_chicken.txt:21
 msgctxt "ACT1_kitchen_look_chicken_MOM_04"
 msgid "That's because people keep gifting me chickens!"
-msgstr ""
+msgstr "C’est parce que les gens n’arrêtent pas de m’offrir des poules !"
 
 #. Jess (Sad)
 #. Monologue, section AFTER
@@ -1545,56 +1545,56 @@ msgstr ""
 #: act1/ACT1_kitchen_look_chicken.txt:37
 msgctxt "ACT1_kitchen_look_chicken_JES_05"
 msgid "_Alright, don't address the chickens..."
-msgstr ""
+msgstr "_D’accord, on ne parle pas des poules…"
 
 #. Mom (Angry)
 #. Cutscene, section START
 #: act1/ACT1_kitchen_look_teapot.txt:13
 msgctxt "ACT1_kitchen_look_teapot_MOM_01"
 msgid "Don't touch that!"
-msgstr ""
+msgstr "Ne touche pas à ça !"
 
 #. Jess (Sad)
 #. Cutscene, section START
 #: act1/ACT1_kitchen_look_teapot.txt:15
 msgctxt "ACT1_kitchen_look_teapot_JES_02"
 msgid "But you said you wanted help with making tea?"
-msgstr ""
+msgstr "Mais tu as dit que tu voulais de l’aide pour faire le thé ?"
 
 #. Mom (Angry)
 #. Cutscene, section START
 #: act1/ACT1_kitchen_look_teapot.txt:17
 msgctxt "ACT1_kitchen_look_teapot_MOM_03"
 msgid "....."
-msgstr ""
+msgstr "....."
 
 #. Mom (Angry)
 #. Cutscene, section START
 #: act1/ACT1_kitchen_look_teapot.txt:19
 msgctxt "ACT1_kitchen_look_teapot_MOM_04"
 msgid "It's okay, I'll do it."
-msgstr ""
+msgstr "C’est bon, je m’en occupe."
 
 #. Mom (Normal)
 #. Cutscene, section START
 #: act1/ACT1_kitchen_look_teapot.txt:21
 msgctxt "ACT1_kitchen_look_teapot_MOM_05"
 msgid "You don't know where anything is..."
-msgstr ""
+msgstr "Tu ne sais pas où sont les choses…"
 
 #. Mom (Normal)
 #. Cutscene, section START
 #: act1/ACT1_kitchen_look_teapot.txt:23
 msgctxt "ACT1_kitchen_look_teapot_MOM_06"
 msgid "...And last time you left the tea bag in for way too long."
-msgstr ""
+msgstr "… Et la dernière fois, tu as laissé infuser le sachet beaucoup trop longtemps."
 
 #. Jess (Sad)
 #. Cutscene, section START
 #: act1/ACT1_kitchen_look_teapot.txt:25
 msgctxt "ACT1_kitchen_look_teapot_JES_07"
 msgid "......"
-msgstr ""
+msgstr "......"
 
 #. Jess (Sad)
 #. Cutscene, section NEXT
@@ -1602,1015 +1602,1015 @@ msgstr ""
 #: act1/ACT1_kitchen_look_teapot.txt:41 act1/ACT1_kitchen_look_teapot_after.txt:11
 msgctxt "ACT1_kitchen_look_teapot_JES_08"
 msgid "_Mum doesn't trust me with anything..."
-msgstr ""
+msgstr "_Maman ne me fait confiance pour rien…"
 
 #. Mom (Sad)
 #. Cutscene, section START
 #: act1/ACT1_kitchen_mom.txt:11
 msgctxt "ACT1_kitchen_mom_MOM_01"
 msgid "What is it with that shabby hoodie...?"
-msgstr ""
+msgstr "C’est quoi, ce sweat miteux… ?"
 
 #. Mom (Sad)
 #. Cutscene, section START
 #: act1/ACT1_kitchen_mom.txt:13
 msgctxt "ACT1_kitchen_mom_MOM_02"
 msgid "Why don't you wear something nicer?"
-msgstr ""
+msgstr "Pourquoi tu ne mets pas quelque chose de plus joli ?"
 
 #. Jess (Angry)
 #. Cutscene, section START
 #: act1/ACT1_kitchen_mom.txt:15
 msgctxt "ACT1_kitchen_mom_JES_03"
 msgid "What??"
-msgstr ""
+msgstr "Quoi ??"
 
 #. Jess (Angry)
 #. Cutscene, section START
 #: act1/ACT1_kitchen_mom.txt:17
 msgctxt "ACT1_kitchen_mom_JES_04"
 msgid "What's wrong with my hoodie?!"
-msgstr ""
+msgstr "Qu’est-ce qu’il a, mon sweat ?!"
 
 #. Mom (Sad)
 #. Cutscene, section AFTER
 #: act1/ACT1_kitchen_mom.txt:31
 msgctxt "ACT1_kitchen_mom_MOM_05"
 msgid "Y'know, it's a lot of work hosting all these family events..."
-msgstr ""
+msgstr "Tu sais, c’est beaucoup de travail d’organiser toutes ces réunions de famille…"
 
 #. Mom (Sad)
 #. Cutscene, section AFTER
 #: act1/ACT1_kitchen_mom_after_uncle.txt:11
 msgctxt "ACT1_kitchen_mom_after_uncle_MOM_01"
 msgid "Why does he have to come here and mess everything up?!"
-msgstr ""
+msgstr "Pourquoi faut-il qu’il vienne ici tout gâcher ?!"
 
 #. Mom (Angry)
 #. Cutscene, section AFTER
 #: act1/ACT1_kitchen_mom_doorbell.txt:13
 msgctxt "ACT1_kitchen_mom_doorbell_MOM_01"
 msgid "I told that twat I don't wanna see him anymore."
-msgstr ""
+msgstr "J’ai dit à ce connard que je ne voulais plus le voir."
 
 #. Mom (Angry)
 #. Cutscene, section AFTER
 #: act1/ACT1_kitchen_mom_doorbell.txt:15
 msgctxt "ACT1_kitchen_mom_doorbell_MOM_02"
 msgid "He's just here to torment me."
-msgstr ""
+msgstr "Il vient juste pour me tourmenter."
 
 #. Jess (Sad)
 #. Cutscene, section AFTER
 #: act1/ACT1_kitchen_mom_doorbell.txt:17
 msgctxt "ACT1_kitchen_mom_doorbell_JES_03"
 msgid "Uhm... Did something happen between you two?"
-msgstr ""
+msgstr "Euh… Il s’est passé quelque chose entre vous deux ?"
 
 #. Mom (Angry)
 #. Cutscene, section AFTER
 #: act1/ACT1_kitchen_mom_doorbell.txt:19
 msgctxt "ACT1_kitchen_mom_doorbell_MOM_04"
 msgid "....."
-msgstr ""
+msgstr "....."
 
 #. Mom (Sad)
 #. Cutscene, section AFTER
 #: act1/ACT1_kitchen_mom_doorbell.txt:21
 msgctxt "ACT1_kitchen_mom_doorbell_MOM_05"
 msgid "I don't want to talk about it."
-msgstr ""
+msgstr "Je ne veux pas en parler."
 
 #. Jess (Sad)
 #. Monologue, section START
 #: act1/ACT1_kitchen_pickup_pol_eduardo.txt:11
 msgctxt "ACT1_kitchen_pickup_pol_eduardo_JES_01"
 msgid "Ugh, Hannah's boyfriend Eduardo."
-msgstr ""
+msgstr "Beurk, Eduardo, le copain d’Hannah."
 
 #. Jess (Sad)
 #. Monologue, section START
 #: act1/ACT1_kitchen_pickup_pol_eduardo.txt:13
 msgctxt "ACT1_kitchen_pickup_pol_eduardo_JES_02"
 msgid "Haven't had to see him in a while."
-msgstr ""
+msgstr "Ça faisait un moment que je n’avais pas eu à le voir."
 
 #. Grandma (Sad)
 #. Cutscene, section START
 #: act1/ACT1_living_grandma.txt:11
 msgctxt "ACT1_living_grandma_GRA_01"
 msgid "Hm, I don't like how Susan remodelled the living room."
-msgstr ""
+msgstr "Hm, je n’aime pas la façon dont Susan a refait le salon."
 
 #. Grandma (Sad)
 #. Cutscene, section AFTER
 #: act1/ACT1_living_grandma.txt:25
 msgctxt "ACT1_living_grandma_GRA_02"
 msgid "What a shame Susan cut down the apple tree..."
-msgstr ""
+msgstr "Quel dommage que Susan ait coupé le pommier…"
 
 #. Grandma (Sad)
 #. Cutscene, section AFTER
 #: act1/ACT1_living_grandma.txt:27
 msgctxt "ACT1_living_grandma_GRA_03"
 msgid "-...and replaced it with that ghastly shed!"
-msgstr ""
+msgstr "-… pour le remplacer par cette affreuse cabane !"
 
 #. Jess (Happy)
 #. Cutscene, section AFTER
 #: act1/ACT1_living_grandma_doorbell.txt:11
 msgctxt "ACT1_living_grandma_doorbell_JES_01"
 msgid "Grandma!"
-msgstr ""
+msgstr "Mamie !"
 
 #. Grandma (Sad)
 #. Cutscene, section AFTER
 #: act1/ACT1_living_grandma_doorbell.txt:13
 msgctxt "ACT1_living_grandma_doorbell_GRA_02"
 msgid "W-What is that sound...?"
-msgstr ""
+msgstr "Q-Qu’est-ce que c’est que ce bruit… ?"
 
 #. Jess (Happy)
 #. Cutscene, section AFTER
 #: act1/ACT1_living_grandma_doorbell.txt:15
 msgctxt "ACT1_living_grandma_doorbell_JES_03"
 msgid "I have your favourite...-"
-msgstr ""
+msgstr "J’ai tes préférés…-"
 
 #. Grandma (Sad)
 #. Cutscene, section AFTER
 #: act1/ACT1_living_grandma_doorbell.txt:19
 msgctxt "ACT1_living_grandma_doorbell_GRA_04"
 msgid "Please make it stop, I find it very distracting."
-msgstr ""
+msgstr "Fais que ça s’arrête, s’il te plaît, ça me déconcentre beaucoup."
 
 #. Jess (Sad)
 #. Cutscene, section AFTER
 #: act1/ACT1_living_grandma_doorbell.txt:21
 msgctxt "ACT1_living_grandma_doorbell_JES_05"
 msgid "Oh... Okay..."
-msgstr ""
+msgstr "Oh… D’accord…"
 
 #. Jess (Sad)
 #. Cutscene, section AFTER
 #: act1/ACT1_living_grandma_doorbell.txt:23
 msgctxt "ACT1_living_grandma_doorbell_JES_06"
 msgid "I'll take care of it."
-msgstr ""
+msgstr "Je m’en occupe."
 
 #. Grandma (Normal)
 #. Cutscene, section AFTER
 #: act1/ACT1_living_grandma_picola.txt:11
 msgctxt "ACT1_living_grandma_picola_GRA_01"
 msgid "Isn't it so nice to have everyone together."
-msgstr ""
+msgstr "C’est si agréable d’avoir tout le monde réuni."
 
 #. Choice option
 #. Cutscene, section AFTER
 #: act1/ACT1_living_grandma_picola.txt:15
 msgctxt "ACT1_living_grandma_picola_AFTER_option_1"
 msgid "Give Picola bonbons"
-msgstr ""
+msgstr "Donner les bonbons Picola"
 
 #. Choice option
 #. Cutscene, section AFTER
 #: act1/ACT1_living_grandma_picola.txt:17
 msgctxt "ACT1_living_grandma_picola_AFTER_option_2"
 msgid "Nevermind"
-msgstr ""
+msgstr "Laisse tomber"
 
 #. Jess (Normal)
 #. Cutscene, section PICOLA
 #: act1/ACT1_living_grandma_picola.txt:29
 msgctxt "ACT1_living_grandma_picola_JES_02"
 msgid "Look what I found, Grandma!"
-msgstr ""
+msgstr "Regarde ce que j’ai trouvé, Mamie !"
 
 #. Hannah (Normal)
 #. Cutscene, section START
 #: act1/ACT1_living_hannah.txt:11
 msgctxt "ACT1_living_hannah_HAN_01"
 msgid "You still looking for a job?"
-msgstr ""
+msgstr "Tu cherches toujours du boulot ?"
 
 #. Hannah (Happy)
 #. Cutscene, section START
 #: act1/ACT1_living_hannah.txt:13
 msgctxt "ACT1_living_hannah_HAN_02"
 msgid "I'm organising some rich brat's birthday, and I need someone to look after the pony."
-msgstr ""
+msgstr "J’organise l’anniversaire d’un gosse de riche, et j’ai besoin de quelqu’un pour s’occuper du poney."
 
 #. Choice option
 #. Cutscene, section START
 #: act1/ACT1_living_hannah.txt:17
 msgctxt "ACT1_living_hannah_START_option_1"
 msgid "What are you two plotting?"
-msgstr ""
+msgstr "Vous complotez quoi, toutes les deux ?"
 
 #. Choice option
 #. Cutscene, section START
 #: act1/ACT1_living_hannah.txt:19
 msgctxt "ACT1_living_hannah_START_option_2"
 msgid "I'm no professional"
-msgstr ""
+msgstr "Je ne suis pas une pro"
 
 #. Jess (Sad)
 #. Cutscene, section NO
 #: act1/ACT1_living_hannah.txt:29
 msgctxt "ACT1_living_hannah_JES_03"
 msgid "Don't you need a professional for that...?"
-msgstr ""
+msgstr "Il ne te faut pas un professionnel pour ça… ?"
 
 #. Jess (Sad)
 #. Cutscene, section NO
 #: act1/ACT1_living_hannah.txt:31
 msgctxt "ACT1_living_hannah_JES_04"
 msgid "And anyway, I don't really want a job right now."
-msgstr ""
+msgstr "Et de toute façon, je n’ai pas vraiment envie de bosser en ce moment."
 
 #. Jess (Sad)
 #. Cutscene, section NO
 #: act1/ACT1_living_hannah.txt:33
 msgctxt "ACT1_living_hannah_JES_05"
 msgid "I need a break..."
-msgstr ""
+msgstr "J’ai besoin d’une pause…"
 
 #. Hannah (Angry)
 #. Cutscene, section NO
 #: act1/ACT1_living_hannah.txt:35
 msgctxt "ACT1_living_hannah_HAN_06"
 msgid "....."
-msgstr ""
+msgstr "....."
 
 #. Hannah (Angry)
 #. Cutscene, section NO
 #: act1/ACT1_living_hannah.txt:37
 msgctxt "ACT1_living_hannah_HAN_07"
 msgid "You shouldn't waste your time doing nothing, Jess."
-msgstr ""
+msgstr "Tu ne devrais pas perdre ton temps à ne rien faire, Jess."
 
 #. Hannah (Angry)
 #. Cutscene, section NO
 #: act1/ACT1_living_hannah.txt:39
 msgctxt "ACT1_living_hannah_HAN_08"
 msgid "Time is precious and the best time to act is now."
-msgstr ""
+msgstr "Le temps est précieux, et le meilleur moment pour agir, c’est maintenant."
 
 #. Hannah (Angry)
 #. Cutscene, section NO
 #: act1/ACT1_living_hannah.txt:41
 msgctxt "ACT1_living_hannah_HAN_09"
 msgid "Well..."
-msgstr ""
+msgstr "Enfin…"
 
 #. Hannah (Angry)
 #. Cutscene, section NO
 #: act1/ACT1_living_hannah.txt:43
 msgctxt "ACT1_living_hannah_HAN_10"
 msgid "Whatever you think makes you happy."
-msgstr ""
+msgstr "Fais ce qui te rend heureuse, hein."
 
 #. Jess (Angry)
 #. Cutscene, section NO
 #: act1/ACT1_living_hannah.txt:45
 msgctxt "ACT1_living_hannah_JES_11"
 msgid "....."
-msgstr ""
+msgstr "....."
 
 #. Jess (Normal)
 #. Cutscene, section PLOTTING
 #: act1/ACT1_living_hannah.txt:59
 msgctxt "ACT1_living_hannah_JES_12"
 msgid "I heard you two scheming."
-msgstr ""
+msgstr "Je vous ai entendues manigancer, toutes les deux."
 
 #. Jess (Normal)
 #. Cutscene, section PLOTTING
 #: act1/ACT1_living_hannah.txt:61
 msgctxt "ACT1_living_hannah_JES_13"
 msgid "What’s this about?c"
-msgstr ""
+msgstr "C’est à quel sujet ?"
 
 #. Hannah (Surprised)
 #. Cutscene, section PLOTTING
 #: act1/ACT1_living_hannah.txt:63
 msgctxt "ACT1_living_hannah_HAN_14"
 msgid "Huh?! Oh..."
-msgstr ""
+msgstr "Hein ?! Oh…"
 
 #. Hannah (Normal)
 #. Cutscene, section PLOTTING
 #: act1/ACT1_living_hannah.txt:65
 msgctxt "ACT1_living_hannah_HAN_15"
 msgid "Yeah, don't worry about it, it doesn't concern you."
-msgstr ""
+msgstr "Ouais, t’inquiète, ça ne te concerne pas."
 
 #. Hannah (Normal)
 #. Cutscene, section CALL
 #: act1/ACT1_living_hannah.txt:79
 msgctxt "ACT1_living_hannah_HAN_16"
 msgid "Hold on, I’m getting a call."
-msgstr ""
+msgstr "Attends, on m’appelle."
 
 #. Hannah (Normal)
 #. Cutscene, section CALL
 #: act1/ACT1_living_hannah.txt:83
 msgctxt "ACT1_living_hannah_HAN_17"
 msgid "Hannah Huntsley Events."
-msgstr ""
+msgstr "Hannah Huntsley Événementiel."
 
 #. Hannah (Sad)
 #. Cutscene, section CALL
 #: act1/ACT1_living_hannah.txt:85
 msgctxt "ACT1_living_hannah_HAN_18"
 msgid "....."
-msgstr ""
+msgstr "....."
 
 #. Hannah (Normal)
 #. Cutscene, section CALL
 #: act1/ACT1_living_hannah.txt:89
 msgctxt "ACT1_living_hannah_HAN_19"
 msgid "Listen Rob, I don’t care how itchy the carrot costume is."
-msgstr ""
+msgstr "Écoute, Rob, je me fiche de savoir si le costume de carotte gratte."
 
 #. Hannah (Angry)
 #. Cutscene, section CALL
 #: act1/ACT1_living_hannah.txt:93
 msgctxt "ACT1_living_hannah_HAN_20"
 msgid "Their <shake>LOGO</shake> is a carrot!!"
-msgstr ""
+msgstr "Leur <shake>LOGO</shake>, c’est une carotte !!"
 
 #. Hannah (Angry)
 #. Cutscene, section CALL
 #: act1/ACT1_living_hannah.txt:95
 msgctxt "ACT1_living_hannah_HAN_21"
 msgid "If the client’s asking for a carrot costume, <shake>you get in the carrot costume!!</shake>"
-msgstr ""
+msgstr "Si le client demande un costume de carotte, <shake>tu enfiles le costume de carotte !!</shake>"
 
 #. Hannah (Sad)
 #. Cutscene, section AFTER
 #: act1/ACT1_living_hannah.txt:109
 msgctxt "ACT1_living_hannah_HAN_22"
 msgid "April and May are such annoying months."
-msgstr ""
+msgstr "Avril et mai, c’est vraiment des mois pénibles."
 
 #. Hannah (Sad)
 #. Cutscene, section AFTER
 #: act1/ACT1_living_hannah.txt:111
 msgctxt "ACT1_living_hannah_HAN_23"
 msgid "Way too many bank holidays."
-msgstr ""
+msgstr "Beaucoup trop de jours fériés."
 
 #. Hannah (Normal)
 #. Cutscene, section START
 #: act1/ACT1_living_hannah_after_uncle.txt:11
 msgctxt "ACT1_living_hannah_after_uncle_HAN_01"
 msgid "Man, don't you hate when it's the weekend...-"
-msgstr ""
+msgstr "Pff, tu détestes pas, toi, quand c’est le week-end…-"
 
 #. Hannah (Sad)
 #. Cutscene, section START
 #: act1/ACT1_living_hannah_after_uncle.txt:13
 msgctxt "ACT1_living_hannah_after_uncle_HAN_02"
 msgid "-...and no one answers your emails?!"
-msgstr ""
+msgstr "-… et que personne ne répond à tes mails ?!"
 
 #. Jess (Sad)
 #. Cutscene, section START
 #: act1/ACT1_living_hannah_after_uncle.txt:15
 msgctxt "ACT1_living_hannah_after_uncle_JES_03"
 msgid "Uh... Not really...?"
-msgstr ""
+msgstr "Euh… Pas vraiment… ?"
 
 #. Mom (Angry)
 #. Cutscene, section START
 #: act1/ACT1_living_hannah_after_uncle.txt:17
 msgctxt "ACT1_living_hannah_after_uncle_MOM_04"
 msgid "<shake>Hannah!!"
-msgstr ""
+msgstr "<shake>Hannah !!"
 
 #. Mom (Angry)
 #. Cutscene, section START
 #: act1/ACT1_living_hannah_after_uncle.txt:21
 msgctxt "ACT1_living_hannah_after_uncle_MOM_05"
 msgid "Are you working?!"
-msgstr ""
+msgstr "Tu travailles ?!"
 
 #. Mom (Angry)
 #. Cutscene, section START
 #: act1/ACT1_living_hannah_after_uncle.txt:23
 msgctxt "ACT1_living_hannah_after_uncle_MOM_06"
 msgid "I told you to stop that!"
-msgstr ""
+msgstr "Je t’ai dit d’arrêter ça !"
 
 #. Mom (Normal)
 #. Cutscene, section START
 #: act1/ACT1_living_hannah_after_uncle.txt:25
 msgctxt "ACT1_living_hannah_after_uncle_MOM_07"
 msgid "If Eduardo were here, you wouldn't be glued to that thing."
-msgstr ""
+msgstr "Si Eduardo était là, tu ne serais pas collée à ce truc."
 
 #. Hannah (Sad)
 #. Cutscene, section START
 #: act1/ACT1_living_hannah_after_uncle.txt:29
 msgctxt "ACT1_living_hannah_after_uncle_HAN_08"
 msgid "Ugh..."
-msgstr ""
+msgstr "Pff…"
 
 #. Hannah (Normal)
 #. Cutscene, section AFTER
 #: act1/ACT1_living_hannah_after_uncle.txt:43
 msgctxt "ACT1_living_hannah_after_uncle_HAN_09"
 msgid "I don't know how Millie survives living here."
-msgstr ""
+msgstr "Je ne sais pas comment Millie survit en habitant ici."
 
 #. Hannah (Angry)
 #. Cutscene, section AFTER
 #: act1/ACT1_living_hannah_doorbell.txt:11
 msgctxt "ACT1_living_hannah_doorbell_HAN_01"
 msgid "Hmph, every year they'll find a new thing to make everyone uncomfortable about."
-msgstr ""
+msgstr "Pfff, chaque année, ils trouvent un nouveau moyen de mettre tout le monde mal à l’aise."
 
 #. Hannah (Angry)
 #. Cutscene, section AFTER
 #: act1/ACT1_living_hannah_doorbell.txt:13
 msgctxt "ACT1_living_hannah_doorbell_HAN_02"
 msgid "Very selfish of both of them, if you ask me."
-msgstr ""
+msgstr "Très égoïste de leur part à tous les deux, si tu veux mon avis."
 
 #. Jess (Normal)
 #. Cutscene, section START
 #: act1/ACT1_living_millie.txt:11
 msgctxt "ACT1_living_millie_JES_01"
 msgid "Millie, that apple crumble..."
-msgstr ""
+msgstr "Millie, ce crumble aux pommes…"
 
 #. Millie (Happy)
 #. Cutscene, section START
 #: act1/ACT1_living_millie.txt:15
 msgctxt "ACT1_living_millie_MIL_02"
 msgid "<shake>Jeeess!!"
-msgstr ""
+msgstr "<shake>Jeeess !!"
 
 #. Millie (Normal)
 #. Cutscene, section START
 #: act1/ACT1_living_millie.txt:17
 msgctxt "ACT1_living_millie_MIL_03"
 msgid "You're so late!"
-msgstr ""
+msgstr "T’es trop en retard !"
 
 #. Millie (Happy)
 #. Cutscene, section START
 #: act1/ACT1_living_millie.txt:19
 msgctxt "ACT1_living_millie_MIL_04"
 msgid "But that's expected for someone with a pigeon as their soul animal."
-msgstr ""
+msgstr "Mais c’est normal pour quelqu’un qui a un pigeon comme animal totem."
 
 #. Jess (Sad)
 #. Cutscene, section START
 #: act1/ACT1_living_millie.txt:21
 msgctxt "ACT1_living_millie_JES_05"
 msgid "You can't just make up your own personality types."
-msgstr ""
+msgstr "Tu ne peux pas inventer tes propres types de personnalité."
 
 #. Millie (Happy)
 #. Cutscene, section START
 #: act1/ACT1_living_millie.txt:23
 msgctxt "ACT1_living_millie_MIL_06"
 msgid "Hehe!"
-msgstr ""
+msgstr "Héhé !"
 
 #. Millie (Happy)
 #. Cutscene, section START
 #: act1/ACT1_living_millie.txt:25
 msgctxt "ACT1_living_millie_MIL_07"
 msgid "That's where you're wrong."
-msgstr ""
+msgstr "C’est là que tu te trompes."
 
 #. Jess (Sad)
 #. Cutscene, section START
 #: act1/ACT1_living_millie.txt:29
 msgctxt "ACT1_living_millie_JES_08"
 msgid "Should I help you clean up this burnt mess?"
-msgstr ""
+msgstr "Je t’aide à nettoyer ce désastre carbonisé ?"
 
 #. Millie (Happy)
 #. Cutscene, section START
 #: act1/ACT1_living_millie.txt:31
 msgctxt "ACT1_living_millie_MIL_09"
 msgid "Oh, yeah! Thanks."
-msgstr ""
+msgstr "Oh, ouais ! Merci."
 
 #. Millie (Happy)
 #. Cutscene, section NEXT
 #: act1/ACT1_living_millie.txt:45
 msgctxt "ACT1_living_millie_MIL_10"
 msgid "My soul animal is a goose!"
-msgstr ""
+msgstr "Mon animal totem, c’est l’oie !"
 
 #. Jess (Sad)
 #. Cutscene, section NEXT
 #: act1/ACT1_living_millie.txt:47
 msgctxt "ACT1_living_millie_JES_11"
 msgid "I know, Millie."
-msgstr ""
+msgstr "Je sais, Millie."
 
 #. Millie (Happy)
 #. Cutscene, section NEXT
 #: act1/ACT1_living_millie.txt:49
 msgctxt "ACT1_living_millie_MIL_12"
 msgid "Geese are really tough, y'know."
-msgstr ""
+msgstr "Les oies, c’est super coriace, tu sais."
 
 #. Jess (Sad)
 #. Cutscene, section NEXT
 #: act1/ACT1_living_millie.txt:51
 msgctxt "ACT1_living_millie_JES_13"
 msgid "Are you tough...?"
-msgstr ""
+msgstr "Et toi, t’es coriace… ?"
 
 #. Millie (Surprised)
 #. Cutscene, section NEXT
 #: act1/ACT1_living_millie.txt:53
 msgctxt "ACT1_living_millie_MIL_14"
 msgid "Yes!!"
-msgstr ""
+msgstr "Oui !!"
 
 #. Millie (Normal)
 #. Cutscene, section AFTER
 #: act1/ACT1_living_millie.txt:67
 msgctxt "ACT1_living_millie_MIL_15"
 msgid "You're in a bad mood, aren't you?"
-msgstr ""
+msgstr "T’es de mauvaise humeur, hein ?"
 
 #. Millie (Happy)
 #. Cutscene, section AFTER
 #: act1/ACT1_living_millie.txt:69
 msgctxt "ACT1_living_millie_MIL_16"
 msgid "But don't worry!"
-msgstr ""
+msgstr "Mais t’inquiète !"
 
 #. Millie (Happy)
 #. Cutscene, section AFTER
 #: act1/ACT1_living_millie.txt:71
 msgctxt "ACT1_living_millie_MIL_17"
 msgid "I found Shrabble, we can play it all together later!"
-msgstr ""
+msgstr "J’ai trouvé le Shrabble, on pourra y jouer tous ensemble tout à l’heure !"
 
 #. Jess (Sad)
 #. Cutscene, section AFTER
 #: act1/ACT1_living_millie.txt:73
 msgctxt "ACT1_living_millie_JES_18"
 msgid "...But Hannah always wins."
-msgstr ""
+msgstr "… Mais c’est toujours Hannah qui gagne."
 
 #. Millie (Surprised)
 #. Cutscene, section AFTER
 #: act1/ACT1_living_millie.txt:75
 msgctxt "ACT1_living_millie_MIL_19"
 msgid "Where's your fighting spirit?!"
-msgstr ""
+msgstr "Où est passé ton esprit de combattante ?!"
 
 #. Jess (Sad)
 #. Cutscene, section AFTER
 #: act1/ACT1_living_millie.txt:77
 msgctxt "ACT1_living_millie_JES_20"
 msgid "......"
-msgstr ""
+msgstr "......"
 
 #. Millie (Happy)
 #. Cutscene, section AFTER
 #: act1/ACT1_living_millie_after_uncle.txt:13
 msgctxt "ACT1_living_millie_after_uncle_MIL_01"
 msgid "Pew pew!"
-msgstr ""
+msgstr "Piou piou !"
 
 #. Millie (Happy)
 #. Cutscene, section AFTER
 #: act1/ACT1_living_millie_after_uncle.txt:15
 msgctxt "ACT1_living_millie_after_uncle_MIL_02"
 msgid "I'm a mean machine!"
-msgstr ""
+msgstr "Je suis une machine à tuer !"
 
 #. Jess (Sad)
 #. Cutscene, section AFTER
 #: act1/ACT1_living_millie_after_uncle.txt:17
 msgctxt "ACT1_living_millie_after_uncle_JES_03"
 msgid "*She sighs."
-msgstr ""
+msgstr "*Elle soupire."
 
 #. Millie (Happy)
 #. Cutscene, section AFTER
 #: act1/ACT1_living_millie_doorbell.txt:11
 msgctxt "ACT1_living_millie_doorbell_MIL_01"
 msgid "We have some juicy drama incoming, I can feel it!!"
-msgstr ""
+msgstr "Ça va partir en drame bien juteux, je le sens !!"
 
 #. Jess (Happy)
 #. Monologue, section START
 #: act1/ACT1_living_pickup_pol_barcelona.txt:11
 msgctxt "ACT1_living_pickup_pol_barcelona_JES_01"
 msgid "*She laughs."
-msgstr ""
+msgstr "*Elle rit."
 
 #. Jess (Happy)
 #. Monologue, section START
 #: act1/ACT1_living_pickup_pol_barcelona.txt:13
 msgctxt "ACT1_living_pickup_pol_barcelona_JES_02"
 msgid "Millie!!"
-msgstr ""
+msgstr "Millie !!"
 
 #. Jess (Happy)
 #. Monologue, section START
 #: act1/ACT1_living_pickup_pol_barcelona.txt:15
 msgctxt "ACT1_living_pickup_pol_barcelona_JES_03"
 msgid "What is that pose?!"
-msgstr ""
+msgstr "C’est quoi, cette pose ?!"
 
 #. Jess (Normal)
 #. Monologue, section START
 #: act1/ACT1_living_pickup_pol_jess_bday.txt:11
 msgctxt "ACT1_living_pickup_pol_jess_bday_JES_01"
 msgid "Way back when Hannah had hobbies."
-msgstr ""
+msgstr "À l’époque où Hannah avait encore des loisirs."
 
 #. Jess (Happy)
 #. Monologue, section START
 #: act1/ACT1_living_pickup_pol_jess_bday.txt:13
 msgctxt "ACT1_living_pickup_pol_jess_bday_JES_02"
 msgid "Ohhhh that's when I got the GameDawg for my birthday!"
-msgstr ""
+msgstr "Ohhhh, c’est quand j’ai eu la GameDawg pour mon anniversaire !"
 
 #. Jess (Normal)
 #. Monologue, section START
 #: act1/ACT1_living_pickup_portfolio.txt:11
 msgctxt "ACT1_living_pickup_portfolio_JES_01"
 msgid "What do we have here?"
-msgstr ""
+msgstr "Qu’est-ce qu’on a là ?"
 
 #. Jess (Sad)
 #. Monologue, section START
 #: act1/ACT1_living_pickup_portfolio.txt:13
 msgctxt "ACT1_living_pickup_portfolio_JES_02"
 msgid "........"
-msgstr ""
+msgstr "........"
 
 #. Jess (Sad)
 #. Monologue, section START
 #: act1/ACT1_living_pickup_portfolio.txt:15
 msgctxt "ACT1_living_pickup_portfolio_JES_03"
 msgid "Hmmm..."
-msgstr ""
+msgstr "Hmmm…"
 
 #. Jess (Sad)
 #. Monologue, section START
 #: act1/ACT1_living_pickup_shrabble.txt:11
 msgctxt "ACT1_living_pickup_shrabble_JES_01"
 msgid "Shrabble..."
-msgstr ""
+msgstr "Le Shrabble…"
 
 #. Jess (Sad)
 #. Monologue, section START
 #: act1/ACT1_living_pickup_shrabble.txt:13
 msgctxt "ACT1_living_pickup_shrabble_JES_02"
 msgid "*She sighs."
-msgstr ""
+msgstr "*Elle soupire."
 
 #. Jess (Sad)
 #. Monologue, section START
 #: act1/ACT1_living_pickup_shrabble.txt:15
 msgctxt "ACT1_living_pickup_shrabble_JES_03"
 msgid "Do we HAVE to play this...?"
-msgstr ""
+msgstr "On est VRAIMENT obligés d’y jouer… ?"
 
 #. Uncle (Happy)
 #. Cutscene, section START
 #: act1/ACT1_living_uncle.txt:11
 msgctxt "ACT1_living_uncle_UNC_01"
 msgid "Hey, cool cat!"
-msgstr ""
+msgstr "Salut, championne !"
 
 #. Uncle (Normal)
 #. Cutscene, section START
 #: act1/ACT1_living_uncle.txt:13
 msgctxt "ACT1_living_uncle_UNC_02"
 msgid "I have a new film script in the making, you wanna read it?"
-msgstr ""
+msgstr "J’ai un nouveau scénario de film en préparation, tu veux le lire ?"
 
 #. Jess (Sad)
 #. Cutscene, section START
 #: act1/ACT1_living_uncle.txt:15
 msgctxt "ACT1_living_uncle_JES_03"
 msgid "What are you and Mum fighting about?"
-msgstr ""
+msgstr "Vous vous disputez à quel sujet, Maman et toi ?"
 
 #. Uncle (Sad)
 #. Cutscene, section START
 #: act1/ACT1_living_uncle.txt:17
 msgctxt "ACT1_living_uncle_UNC_04"
 msgid "It's a really good one!"
-msgstr ""
+msgstr "Il est vraiment bien !"
 
 #. Uncle (Sad)
 #. Cutscene, section START
 #: act1/ACT1_living_uncle.txt:21
 msgctxt "ACT1_living_uncle_UNC_05"
 msgid "About a spy and vampires, bleh!"
-msgstr ""
+msgstr "Ça parle d’un espion et de vampires, bleuh !"
 
 #. Jess (Normal)
 #. Cutscene, section START
 #: act1/ACT1_living_uncle.txt:25
 msgctxt "ACT1_living_uncle_JES_06"
 msgid "Is she running out of money again?"
-msgstr ""
+msgstr "Elle est encore à court d’argent ?"
 
 #. Uncle (Happy)
 #. Cutscene, section START
 #: act1/ACT1_living_uncle.txt:27
 msgctxt "ACT1_living_uncle_UNC_07"
 msgid "Jeeess... Come on, Jessler!"
-msgstr ""
+msgstr "Jeeess… Allez, Jessinette !"
 
 #. Uncle (Happy)
 #. Cutscene, section START
 #: act1/ACT1_living_uncle.txt:29
 msgctxt "ACT1_living_uncle_UNC_08"
 msgid "Let's not bring the mood down on Easter, eh?"
-msgstr ""
+msgstr "On ne va pas plomber l’ambiance le jour de Pâques, hein ?"
 
 #. Uncle (Normal)
 #. Cutscene, section START
 #: act1/ACT1_living_uncle.txt:31
 msgctxt "ACT1_living_uncle_UNC_09"
 msgid "How are you doing anyway, after..."
-msgstr ""
+msgstr "Et sinon, comment tu vas, après…"
 
 #. Uncle (Normal)
 #. Cutscene, section START
 #: act1/ACT1_living_uncle.txt:33
 msgctxt "ACT1_living_uncle_UNC_10"
 msgid "Y'know... Last year."
-msgstr ""
+msgstr "Tu sais… L’année dernière."
 
 #. Jess (Sad)
 #. Cutscene, section START
 #: act1/ACT1_living_uncle.txt:35
 msgctxt "ACT1_living_uncle_JES_11"
 msgid "What do you mean...?"
-msgstr ""
+msgstr "Comment ça… ?"
 
 #. Mom (Angry)
 #. Cutscene, section START
 #: act1/ACT1_living_uncle.txt:39
 msgctxt "ACT1_living_uncle_MOM_12"
 msgid "ALAN!!"
-msgstr ""
+msgstr "ALAN !!"
 
 #. Mom (Angry)
 #. Cutscene, section START
 #: act1/ACT1_living_uncle.txt:41
 msgctxt "ACT1_living_uncle_MOM_13"
 msgid "I said don't bother her about that stuff!!"
-msgstr ""
+msgstr "Je t’ai dit de ne pas l’embêter avec ces histoires !!"
 
 #. Jess (Sad)
 #. Cutscene, section START
 #: act1/ACT1_living_uncle.txt:45
 msgctxt "ACT1_living_uncle_JES_14"
 msgid "........."
-msgstr ""
+msgstr "........."
 
 #. Uncle (Normal)
 #. Cutscene, section AFTER
 #: act1/ACT1_living_uncle.txt:59
 msgctxt "ACT1_living_uncle_UNC_15"
 msgid "I can't wait to pitch \"High Stakes\" to TV executives!"
-msgstr ""
+msgstr "Vivement que je présente « High Stakes » aux pontes de la télé !"
 
 #. Uncle (Happy)
 #. Cutscene, section AFTER
 #: act1/ACT1_living_uncle.txt:61
 msgctxt "ACT1_living_uncle_UNC_16"
 msgid "It's gonna be huge, Jess!!"
-msgstr ""
+msgstr "Ça va être énorme, Jess !!"
 
 #. Uncle (Happy)
 #. Cutscene, section AFTER
 #: act1/ACT1_living_uncle.txt:63
 msgctxt "ACT1_living_uncle_UNC_17"
 msgid "<shake>HUGE!!"
-msgstr ""
+msgstr "<shake>ÉNORME !!"
 
 #. Jess (Sad)
 #. Cutscene, section AFTER
 #: act1/ACT1_living_uncle.txt:65
 msgctxt "ACT1_living_uncle_JES_18"
 msgid "Uh-huh."
-msgstr ""
+msgstr "Mouais."
 
 #. Jess (Normal)
 #. Monologue, section START
 #: act1/ACT1_locked_door_hall_millie.txt:11
 msgctxt "ACT1_locked_door_hall_millie_JES_01"
 msgid "I should help out first."
-msgstr ""
+msgstr "Je devrais d’abord donner un coup de main."
 
 #. Jess (Normal)
 #. Cutscene, section START
 #: act1/ACT1_locked_door_hannah_open.txt:11
 msgctxt "ACT1_locked_door_hannah_open_JES_01"
 msgid "I'm not doing anything illegal..."
-msgstr ""
+msgstr "Je ne fais rien d’illégal…"
 
 #. Jess (Sad)
 #. Monologue, section START
 #: act1/ACT1_locked_door_mom_hannah.txt:11
 msgctxt "ACT1_locked_door_mom_hannah_JES_01"
 msgid "Since when is everyone locking their rooms?"
-msgstr ""
+msgstr "Depuis quand tout le monde ferme sa chambre à clé ?"
 
 #. Jess (Sad)
 #. Monologue, section NEXT
 #: act1/ACT1_locked_door_mom_hannah.txt:25
 msgctxt "ACT1_locked_door_mom_hannah_JES_02"
 msgid "Nope, locked."
-msgstr ""
+msgstr "Non, fermée à clé."
 
 #. Jess (Normal)
 #. Cutscene, section START
 #: act1/ACT1_locked_door_mom_open.txt:11 act1/ACT1_locked_door_mom_open_02.txt:11
 msgctxt "ACT1_locked_door_mom_open_JES_01"
 msgid "I'm sure Mum won't mind..."
-msgstr ""
+msgstr "Je suis sûre que Maman ne m’en voudra pas…"
 
 #. Mom (Surprised)
 #. Monologue, section START
 #: act1/ACT1_locked_door_outside_shed.txt:15
 msgctxt "ACT1_locked_door_outside_shed_MOM_01"
 msgid "NOOO!!!"
-msgstr ""
+msgstr "NOOON !!!"
 
 #. Mom (Surprised)
 #. Monologue, section START
 #: act1/ACT1_locked_door_outside_shed.txt:17
 msgctxt "ACT1_locked_door_outside_shed_MOM_02"
 msgid "Don't go out there, Jess!"
-msgstr ""
+msgstr "Ne sors pas, Jess !"
 
 #. Mom (Surprised)
 #. Monologue, section START
 #: act1/ACT1_locked_door_outside_shed.txt:19
 msgctxt "ACT1_locked_door_outside_shed_MOM_03"
 msgid "It's not time for the Easter egg hunt yet."
-msgstr ""
+msgstr "Ce n’est pas encore l’heure de la chasse aux oeufs."
 
 #. Jess (Normal)
 #. Monologue, section START
 #: act1/ACT1_locked_door_outside_shed.txt:21
 msgctxt "ACT1_locked_door_outside_shed_JES_04"
 msgid "Fine..."
-msgstr ""
+msgstr "D’accord…"
 
 #. Jess (Normal)
 #. Monologue, section AFTER
 #: act1/ACT1_locked_door_outside_shed.txt:35
 msgctxt "ACT1_locked_door_outside_shed_JES_05"
 msgid "Mum will lose her mind if I touch that door again."
-msgstr ""
+msgstr "Maman va devenir folle si je touche encore à cette porte."
 
 #. Jess (Sad)
 #. Cutscene, section START
 #: act1/ACT1_look_kitchen_chores.txt:11
 msgctxt "ACT1_look_kitchen_chores_JES_01"
 msgid "Ugh, Millie has way fewer chores than I ever did."
-msgstr ""
+msgstr "Pff, Millie a bien moins de corvées que moi à l’époque."
 
 #. Jess (Normal)
 #. Monologue, section START
 #: act1/ACT1_look_living_painting.txt:11
 msgctxt "ACT1_look_living_painting_JES_01"
 msgid "Another rusty sink...?"
-msgstr ""
+msgstr "Encore un évier rouillé… ?"
 
 #. Jess (Sad)
 #. Monologue, section START
 #: act1/ACT1_look_living_painting.txt:13
 msgctxt "ACT1_look_living_painting_JES_02"
 msgid "Is that all she paints now?"
-msgstr ""
+msgstr "Elle ne peint plus que ça, maintenant ?"
 
 #. Mom (Surprised)
 #. Monologue, section START
 #: act1/ACT1_look_living_painting.txt:19
 msgctxt "ACT1_look_living_painting_MOM_03"
 msgid "It's what the people want!"
-msgstr ""
+msgstr "C’est ce que les gens veulent !"
 
 #. Mom (Surprised)
 #. Monologue, section START
 #: act1/ACT1_look_living_painting.txt:21
 msgctxt "ACT1_look_living_painting_MOM_04"
 msgid "I'll sell that one for at least 2,000 quid!"
-msgstr ""
+msgstr "Celui-là, je vais le vendre au moins 2 000 livres !"
 
 #. Jess (Normal)
 #. Monologue, section START
 #: act1/ACT1_look_living_painting.txt:23
 msgctxt "ACT1_look_living_painting_JES_05"
 msgid "Sure..."
-msgstr ""
+msgstr "Mais oui…"
 
 #. Jess (Normal)
 #. Monologue, section AFTER
 #: act1/ACT1_look_living_painting.txt:37
 msgctxt "ACT1_look_living_painting_JES_06"
 msgid "That painting of a sink is more expensive than the sink itself...?"
-msgstr ""
+msgstr "Le tableau d’un évier coûte plus cher que l’évier lui-même… ?"
 
 #. Choice option
 #. Cutscene, section START
 #: act1/ACT1_millie_options.txt:17
 msgctxt "ACT1_millie_options_START_option_1"
 msgid "Birthday"
-msgstr ""
+msgstr "Anniversaire"
 
 #. Choice option
 #. Cutscene, section START
 #: act1/ACT1_millie_options.txt:19
 msgctxt "ACT1_millie_options_START_option_2"
 msgid "Gym"
-msgstr ""
+msgstr "Salle de sport"
 
 #. Choice option
 #. Cutscene, section START
 #: act1/ACT1_millie_options.txt:21
 msgctxt "ACT1_millie_options_START_option_3"
 msgid "Golden Syrup"
-msgstr ""
+msgstr "Golden syrup"
 
 #. Choice option
 #. Cutscene, section START
 #: act1/ACT1_millie_options.txt:23
 msgctxt "ACT1_millie_options_START_option_4"
 msgid "Mum's Birthday"
-msgstr ""
+msgstr "Anniversaire de Maman"
 
 #. Choice option
 #. Cutscene, section START
 #: act1/ACT1_millie_options.txt:25
 msgctxt "ACT1_millie_options_START_option_5"
 msgid "Portfolio"
-msgstr ""
+msgstr "Portfolio"
 
 #. Choice option
 #. Cutscene, section START
 #: act1/ACT1_millie_options.txt:29
 msgctxt "ACT1_millie_options_START_option_6"
 msgid "Nevermind"
-msgstr ""
+msgstr "Laisse tomber"
 
 #. Jess (Happy)
 #. Cutscene, section SYRUP
 #: act1/ACT1_millie_options.txt:39
 msgctxt "ACT1_millie_options_JES_02"
 msgid "Hey Millie, can you open this for me?"
-msgstr ""
+msgstr "Hé, Millie, tu peux m’ouvrir ça ?"
 
 #. Millie (Surprised)
 #. Cutscene, section SYRUP
 #: act1/ACT1_millie_options.txt:41
 msgctxt "ACT1_millie_options_MIL_03"
 msgid "......."
-msgstr ""
+msgstr "......."
 
 #. Millie (Surprised)
 #. Cutscene, section SYRUP
 #: act1/ACT1_millie_options.txt:43
 msgctxt "ACT1_millie_options_MIL_04"
 msgid "I can't open jars."
-msgstr ""
+msgstr "Je ne sais pas ouvrir les bocaux."
 
 #. Jess (Angry)
 #. Cutscene, section SYRUP
 #: act1/ACT1_millie_options.txt:45
 msgctxt "ACT1_millie_options_JES_05"
 msgid "What do you mean you \"can't open jars\"?!"
-msgstr ""
+msgstr "Comment ça, tu « ne sais pas ouvrir les bocaux » ?!"
 
 #. Millie (Surprised)
 #. Cutscene, section SYRUP
 #: act1/ACT1_millie_options.txt:47
 msgctxt "ACT1_millie_options_MIL_06"
 msgid "Well, you can't open them either..."
-msgstr ""
+msgstr "Bah, toi non plus, tu ne sais pas les ouvrir…"
 
 #. Jess (Sad)
 #. Cutscene, section SYRUP
 #: act1/ACT1_millie_options.txt:49
 msgctxt "ACT1_millie_options_JES_07"
 msgid "........"
-msgstr ""
+msgstr "........"
 
 #. Jess (Sad)
 #. Cutscene, section SYRUP
@@ -2618,476 +2618,476 @@ msgstr ""
 #: act1/ACT1_millie_options.txt:51
 msgctxt "ACT1_millie_options_JES_08"
 msgid "_This is useless."
-msgstr ""
+msgstr "_Ça ne sert à rien."
 
 #. Jess (Angry)
 #. Cutscene, section GYM
 #: act1/ACT1_millie_options.txt:65
 msgctxt "ACT1_millie_options_JES_09"
 msgid "Why didn't Mum turn YOUR room into her gym?!"
-msgstr ""
+msgstr "Pourquoi Maman n’a pas transformé TA chambre en salle de sport ?!"
 
 #. Millie (Surprised)
 #. Cutscene, section GYM
 #: act1/ACT1_millie_options.txt:67
 msgctxt "ACT1_millie_options_MIL_10"
 msgid "But Jess, I still live here!!"
-msgstr ""
+msgstr "Mais Jess, moi, j’habite encore ici !!"
 
 #. Jess (Angry)
 #. Cutscene, section GYM
 #: act1/ACT1_millie_options.txt:69
 msgctxt "ACT1_millie_options_JES_11"
 msgid "Hmm..."
-msgstr ""
+msgstr "Hmm…"
 
 #. Jess (Angry)
 #. Cutscene, section GYM
 #: act1/ACT1_millie_options.txt:71
 msgctxt "ACT1_millie_options_JES_12"
 msgid "Yeah, I guess..."
-msgstr ""
+msgstr "Ouais, c’est vrai…"
 
 #. Jess (Normal)
 #. Cutscene, section PORTFOLIO
 #: act1/ACT1_millie_options.txt:85
 msgctxt "ACT1_millie_options_JES_13"
 msgid "I had a look at your portfolio..."
-msgstr ""
+msgstr "J’ai jeté un oeil à ton portfolio…"
 
 #. Millie (Happy)
 #. Cutscene, section PORTFOLIO
 #: act1/ACT1_millie_options.txt:87
 msgctxt "ACT1_millie_options_MIL_14"
 msgid "So what do you think??"
-msgstr ""
+msgstr "Alors, t’en penses quoi ??"
 
 #. Choice option
 #. Cutscene, section PORTFOLIO
 #: act1/ACT1_millie_options.txt:91
 msgctxt "ACT1_millie_options_PORTFOLIO_option_1"
 msgid "Be kind"
-msgstr ""
+msgstr "Être gentille"
 
 #. Choice option
 #. Cutscene, section PORTFOLIO
 #: act1/ACT1_millie_options.txt:93
 msgctxt "ACT1_millie_options_PORTFOLIO_option_2"
 msgid "Be honest"
-msgstr ""
+msgstr "Être honnête"
 
 #. Jess (Sad)
 #. Cutscene, section KIND
 #: act1/ACT1_millie_options.txt:103
 msgctxt "ACT1_millie_options_JES_15"
 msgid "Eh... It’s uhm…"
-msgstr ""
+msgstr "Euh… C’est, hum…"
 
 #. Millie (Happy)
 #. Cutscene, section KIND
 #: act1/ACT1_millie_options.txt:105
 msgctxt "ACT1_millie_options_MIL_16"
 msgid "Yes?!"
-msgstr ""
+msgstr "Oui ?!"
 
 #. Jess (Normal)
 #. Cutscene, section KIND
 #: act1/ACT1_millie_options.txt:107
 msgctxt "ACT1_millie_options_JES_17"
 msgid "Something different!"
-msgstr ""
+msgstr "Original !"
 
 #. Millie (Happy)
 #. Cutscene, section KIND
 #: act1/ACT1_millie_options.txt:109
 msgctxt "ACT1_millie_options_MIL_18"
 msgid "Artsy, right?!"
-msgstr ""
+msgstr "Artistique, hein ?!"
 
 #. Millie (Happy)
 #. Cutscene, section KIND
 #: act1/ACT1_millie_options.txt:111
 msgctxt "ACT1_millie_options_MIL_19"
 msgid "Makes ya think!"
-msgstr ""
+msgstr "Ça fait réfléchir !"
 
 #. Jess (Normal)
 #. Cutscene, section KIND
 #: act1/ACT1_millie_options.txt:113
 msgctxt "ACT1_millie_options_JES_20"
 msgid "It sure does."
-msgstr ""
+msgstr "Ça, c’est sûr."
 
 #. Millie (Happy)
 #. Cutscene, section KIND
 #: act1/ACT1_millie_options.txt:115
 msgctxt "ACT1_millie_options_MIL_21"
 msgid "Thanks so much, Jess!"
-msgstr ""
+msgstr "Merci beaucoup, Jess !"
 
 #. Millie (Happy)
 #. Cutscene, section KIND
 #: act1/ACT1_millie_options.txt:119
 msgctxt "ACT1_millie_options_MIL_22"
 msgid "I’m really nervous, so this means a lot."
-msgstr ""
+msgstr "Je suis super stressée, alors ça compte beaucoup pour moi."
 
 #. Jess (Sad)
 #. Cutscene, section HONEST
 #: act1/ACT1_millie_options.txt:133
 msgctxt "ACT1_millie_options_JES_23"
 msgid "....."
-msgstr ""
+msgstr "....."
 
 #. Jess (Sad)
 #. Cutscene, section HONEST
 #: act1/ACT1_millie_options.txt:135
 msgctxt "ACT1_millie_options_JES_24"
 msgid "I don't know, Millie..."
-msgstr ""
+msgstr "Je sais pas, Millie…"
 
 #. Jess (Sad)
 #. Cutscene, section HONEST
 #: act1/ACT1_millie_options.txt:137
 msgctxt "ACT1_millie_options_JES_25"
 msgid "Looks a bit random to me, to be honest."
-msgstr ""
+msgstr "Ça me paraît un peu n’importe quoi, pour être honnête."
 
 #. Millie (Sad)
 #. Cutscene, section HONEST
 #: act1/ACT1_millie_options.txt:139
 msgctxt "ACT1_millie_options_MIL_26"
 msgid "Ohhh....."
-msgstr ""
+msgstr "Ohhh....."
 
 #. Jess (Normal)
 #. Cutscene, section HONEST
 #: act1/ACT1_millie_options.txt:141
 msgctxt "ACT1_millie_options_JES_27"
 msgid "Which ones are you going to filter out for the portfolio?"
-msgstr ""
+msgstr "Lesquelles tu vas retirer du portfolio ?"
 
 #. Millie (Sad)
 #. Cutscene, section HONEST
 #: act1/ACT1_millie_options.txt:143
 msgctxt "ACT1_millie_options_MIL_28"
 msgid "I... This is already the final selection."
-msgstr ""
+msgstr "Je… C’est déjà la sélection finale."
 
 #. Jess (Sad)
 #. Cutscene, section HONEST
 #: act1/ACT1_millie_options.txt:145
 msgctxt "ACT1_millie_options_JES_29"
 msgid "Hm..."
-msgstr ""
+msgstr "Hm…"
 
 #. Jess (Sad)
 #. Cutscene, section HONEST
 #: act1/ACT1_millie_options.txt:147
 msgctxt "ACT1_millie_options_JES_30"
 msgid "Well, good luck I guess."
-msgstr ""
+msgstr "Bon, bonne chance, j’imagine."
 
 #. Millie (Sad)
 #. Cutscene, section HONEST
 #: act1/ACT1_millie_options.txt:151
 msgctxt "ACT1_millie_options_MIL_31"
 msgid "........."
-msgstr ""
+msgstr "........."
 
 #. Jess (Normal)
 #. Cutscene, section BIRTHDAY
 #: act1/ACT1_millie_options.txt:165
 msgctxt "ACT1_millie_options_JES_32"
 msgid "How am I the only one preparing Grandma's birthday?!"
-msgstr ""
+msgstr "Comment ça se fait que je sois la seule à préparer l’anniversaire de Mamie ?!"
 
 #. Millie (Sad)
 #. Cutscene, section BIRTHDAY
 #: act1/ACT1_millie_options.txt:167
 msgctxt "ACT1_millie_options_MIL_33"
 msgid "Uh... I mean, you know how much Mum loves Easter, yeah..."
-msgstr ""
+msgstr "Euh… Enfin, tu sais à quel point Maman adore Pâques, quoi…"
 
 #. Jess (Normal)
 #. Cutscene, section BIRTHDAY
 #: act1/ACT1_millie_options.txt:169
 msgctxt "ACT1_millie_options_JES_34"
 msgid "I guess Grandma and her never had the best relationship..."
-msgstr ""
+msgstr "J’imagine que Mamie et elle n’ont jamais eu la meilleure des relations…"
 
 #. Jess (Sad)
 #. Cutscene, section MUMS_BIRTHDAY
 #: act1/ACT1_millie_options.txt:183
 msgctxt "ACT1_millie_options_JES_35"
 msgid "Millie, do you have any idea when Mum's birthday is?"
-msgstr ""
+msgstr "Millie, tu sais quand c’est, l’anniversaire de Maman ?"
 
 #. Millie (Surprised)
 #. Cutscene, section MUMS_BIRTHDAY
 #: act1/ACT1_millie_options.txt:185
 msgctxt "ACT1_millie_options_MIL_36"
 msgid "How would I know??"
-msgstr ""
+msgstr "Comment tu veux que je le sache ??"
 
 #. Jess (Surprised)
 #. Cutscene, section MUMS_BIRTHDAY
 #: act1/ACT1_millie_options.txt:187
 msgctxt "ACT1_millie_options_JES_37"
 msgid "You're her child!"
-msgstr ""
+msgstr "T’es sa fille !"
 
 #. Millie (Surprised)
 #. Cutscene, section MUMS_BIRTHDAY
 #: act1/ACT1_millie_options.txt:189
 msgctxt "ACT1_millie_options_MIL_38"
 msgid "So are you!"
-msgstr ""
+msgstr "Toi aussi !"
 
 #. Jess (Sad)
 #. Cutscene, section MUMS_BIRTHDAY
 #: act1/ACT1_millie_options.txt:191
 msgctxt "ACT1_millie_options_JES_39"
 msgid "..........."
-msgstr ""
+msgstr "..........."
 
 #. Jess (Normal)
 #. Cutscene, section LEAVE
 #: act1/ACT1_millie_options.txt:205
 msgctxt "ACT1_millie_options_JES_40"
 msgid "See you, Millie."
-msgstr ""
+msgstr "À plus, Millie."
 
 #. Choice option
 #. Cutscene, section START
 #: act1/ACT1_mom_options.txt:17
 msgctxt "ACT1_mom_options_START_option_1"
 msgid "PC"
-msgstr ""
+msgstr "PC"
 
 #. Choice option
 #. Cutscene, section START
 #: act1/ACT1_mom_options.txt:19
 msgctxt "ACT1_mom_options_START_option_2"
 msgid "Weird Man"
-msgstr ""
+msgstr "Homme bizarre"
 
 #. Choice option
 #. Cutscene, section START
 #: act1/ACT1_mom_options.txt:21
 msgctxt "ACT1_mom_options_START_option_3"
 msgid "Mum's Birthday"
-msgstr ""
+msgstr "Anniversaire de Maman"
 
 #. Choice option
 #. Cutscene, section START
 #: act1/ACT1_mom_options.txt:23
 msgctxt "ACT1_mom_options_START_option_4"
 msgid "Golden Syrup"
-msgstr ""
+msgstr "Golden syrup"
 
 #. Choice option
 #. Cutscene, section START
 #: act1/ACT1_mom_options.txt:25
 msgctxt "ACT1_mom_options_START_option_5"
 msgid "Gym"
-msgstr ""
+msgstr "Salle de sport"
 
 #. Choice option
 #. Cutscene, section START
 #: act1/ACT1_mom_options.txt:27
 msgctxt "ACT1_mom_options_START_option_6"
 msgid "Wedding Dress"
-msgstr ""
+msgstr "Robe de mariée"
 
 #. Choice option
 #. Cutscene, section START
 #: act1/ACT1_mom_options.txt:31
 msgctxt "ACT1_mom_options_START_option_7"
 msgid "Nevermind"
-msgstr ""
+msgstr "Laisse tomber"
 
 #. Jess (Sad)
 #. Cutscene, section SYRUP
 #: act1/ACT1_mom_options.txt:41
 msgctxt "ACT1_mom_options_JES_02"
 msgid "Hey, Mum!"
-msgstr ""
+msgstr "Hé, Maman !"
 
 #. Jess (Sad)
 #. Cutscene, section SYRUP
 #: act1/ACT1_mom_options.txt:43
 msgctxt "ACT1_mom_options_JES_03"
 msgid "Could you open this for me?"
-msgstr ""
+msgstr "Tu pourrais m’ouvrir ça ?"
 
 #. Mom (Sad)
 #. Cutscene, section SYRUP
 #: act1/ACT1_mom_options.txt:45
 msgctxt "ACT1_mom_options_MOM_04"
 msgid "Mother do this, mother do that...!"
-msgstr ""
+msgstr "Maman par-ci, maman par-là… !"
 
 #. Mom (Sad)
 #. Cutscene, section SYRUP
 #: act1/ACT1_mom_options.txt:47
 msgctxt "ACT1_mom_options_MOM_05"
 msgid "That's all I hear all day!"
-msgstr ""
+msgstr "C’est tout ce que j’entends de la journée !"
 
 #. Jess (Sad)
 #. Cutscene, section SYRUP
 #: act1/ACT1_mom_options.txt:49
 msgctxt "ACT1_mom_options_JES_06"
 msgid "Okay, okay...!"
-msgstr ""
+msgstr "D’accord, d’accord… !"
 
 #. Jess (Sad)
 #. Cutscene, section SYRUP
 #: act1/ACT1_mom_options.txt:51
 msgctxt "ACT1_mom_options_JES_07"
 msgid "I'll ask someone else."
-msgstr ""
+msgstr "Je vais demander à quelqu’un d’autre."
 
 #. Jess (Normal)
 #. Cutscene, section PC
 #: act1/ACT1_mom_options.txt:65
 msgctxt "ACT1_mom_options_JES_08"
 msgid "Mum..."
-msgstr ""
+msgstr "Maman…"
 
 #. Jess (Normal)
 #. Cutscene, section PC
 #: act1/ACT1_mom_options.txt:67
 msgctxt "ACT1_mom_options_JES_09"
 msgid "Where did my PC go...?"
-msgstr ""
+msgstr "Il est passé où, mon PC… ?"
 
 #. Mom (Happy)
 #. Cutscene, section PC
 #: act1/ACT1_mom_options.txt:69
 msgctxt "ACT1_mom_options_MOM_10"
 msgid "Oh, I gave it to Millie."
-msgstr ""
+msgstr "Oh, je l’ai donné à Millie."
 
 #. Jess (Angry)
 #. Cutscene, section PC
 #: act1/ACT1_mom_options.txt:73
 msgctxt "ACT1_mom_options_JES_11"
 msgid "<shake>What?!"
-msgstr ""
+msgstr "<shake>Quoi ?!"
 
 #. Mom (Normal)
 #. Cutscene, section PC
 #: act1/ACT1_mom_options.txt:75
 msgctxt "ACT1_mom_options_MOM_12"
 msgid "You weren't using it, were you?"
-msgstr ""
+msgstr "Tu ne t’en servais pas, si ?"
 
 #. Mom (Normal)
 #. Cutscene, section PC
 #: act1/ACT1_mom_options.txt:77
 msgctxt "ACT1_mom_options_MOM_13"
 msgid "I asked you for months to take it with you."
-msgstr ""
+msgstr "Ça fait des mois que je te demande de l’emporter."
 
 #. Mom (Normal)
 #. Cutscene, section PC
 #: act1/ACT1_mom_options.txt:79
 msgctxt "ACT1_mom_options_MOM_14"
 msgid "And now you have a new one at your place anyway, right?"
-msgstr ""
+msgstr "Et puis, tu en as un nouveau chez toi maintenant, non ?"
 
 #. Jess (Angry)
 #. Cutscene, section PC
 #: act1/ACT1_mom_options.txt:83
 msgctxt "ACT1_mom_options_JES_15"
 msgid "*She grumbles."
-msgstr ""
+msgstr "*Elle grommelle."
 
 #. Jess (Angry)
 #. Cutscene, section GYM
 #: act1/ACT1_mom_options.txt:99
 msgctxt "ACT1_mom_options_JES_16"
 msgid "<shake>I can't believe you turned my room into your gym!!"
-msgstr ""
+msgstr "<shake>J’arrive pas à croire que t’aies transformé ma chambre en salle de sport !!"
 
 #. Mom (Normal)
 #. Cutscene, section GYM
 #: act1/ACT1_mom_options.txt:101
 msgctxt "ACT1_mom_options_MOM_17"
 msgid "I should really use it more often..."
-msgstr ""
+msgstr "Je devrais vraiment m’en servir plus souvent…"
 
 #. Mom (Sad)
 #. Cutscene, section GYM
 #: act1/ACT1_mom_options.txt:103
 msgctxt "ACT1_mom_options_MOM_18"
 msgid "I've been gaining a muffin top again."
-msgstr ""
+msgstr "Mes poignées d’amour sont revenues."
 
 #. Jess (Sad)
 #. Cutscene, section MAN
 #: act1/ACT1_mom_options.txt:119
 msgctxt "ACT1_mom_options_JES_19"
 msgid "Mum, why is there a strange man in my room?"
-msgstr ""
+msgstr "Maman, pourquoi il y a un homme bizarre dans ma chambre ?"
 
 #. Mom (Normal)
 #. Cutscene, section MAN
 #: act1/ACT1_mom_options.txt:121
 msgctxt "ACT1_mom_options_MOM_20"
 msgid "I don’t know what you’re talking about."
-msgstr ""
+msgstr "Je ne vois pas de quoi tu parles."
 
 #. Jess (Sad)
 #. Cutscene, section MAN
 #: act1/ACT1_mom_options.txt:123
 msgctxt "ACT1_mom_options_JES_21"
 msgid "He calls himself a doctor, wears a bowtie."
-msgstr ""
+msgstr "Il se dit docteur, il porte un noeud papillon."
 
 #. Mom (Happy)
 #. Cutscene, section MAN
 #: act1/ACT1_mom_options.txt:125
 msgctxt "ACT1_mom_options_MOM_22"
 msgid "Oh, Matthew!"
-msgstr ""
+msgstr "Oh, Matthew !"
 
 #. Mom (Happy)
 #. Cutscene, section MAN
 #: act1/ACT1_mom_options.txt:127
 msgctxt "ACT1_mom_options_MOM_23"
 msgid "He’s just here to make sure you’re okay."
-msgstr ""
+msgstr "Il est juste là pour s’assurer que tu vas bien."
 
 #. Jess (Angry)
 #. Cutscene, section MAN
 #: act1/ACT1_mom_options.txt:131
 msgctxt "ACT1_mom_options_JES_24"
 msgid "<shake>But I AM okay!"
-msgstr ""
+msgstr "<shake>Mais je VAIS bien !"
 
 #. Jess (Surprised)
 #. Cutscene, section DRESS
 #: act1/ACT1_mom_options.txt:143
 msgctxt "ACT1_mom_options_JES_25"
 msgid "Mum..."
-msgstr ""
+msgstr "Maman…"
 
 #. Jess (Surprised)
 #. Cutscene, section DRESS
 #: act1/ACT1_mom_options.txt:145
 msgctxt "ACT1_mom_options_JES_26"
 msgid "What the hell is going on with that wedding dress in your closet?!"
-msgstr ""
+msgstr "C’est quoi, cette histoire de robe de mariée dans ton placard ?!"
 
 #. Mom (Surprised)
 #. Cutscene, section DRESS
 #: act1/ACT1_mom_options.txt:147
 msgctxt "ACT1_mom_options_MOM_27"
 msgid "Shhhh!!!"
-msgstr ""
+msgstr "Chhhut !!!"
 
 #. Mom (Surprised)
 #. Cutscene, section DRESS
@@ -3095,7 +3095,7 @@ msgstr ""
 #: act1/ACT1_mom_options.txt:149
 msgctxt "ACT1_mom_options_MOM_28"
 msgid "_It's a secret!"
-msgstr ""
+msgstr "_C’est un secret !"
 
 #. Mom (Happy)
 #. Cutscene, section DRESS
@@ -3103,1096 +3103,1096 @@ msgstr ""
 #: act1/ACT1_mom_options.txt:151
 msgctxt "ACT1_mom_options_MOM_29"
 msgid "_Don't tell anyone, okay?"
-msgstr ""
+msgstr "_Ne le dis à personne, d’accord ?"
 
 #. Jess (Sad)
 #. Cutscene, section DRESS
 #: act1/ACT1_mom_options.txt:153
 msgctxt "ACT1_mom_options_JES_30"
 msgid "..........."
-msgstr ""
+msgstr "..........."
 
 #. Jess (Sad)
 #. Cutscene, section MUMS_BIRTHDAY
 #: act1/ACT1_mom_options.txt:167
 msgctxt "ACT1_mom_options_JES_31"
 msgid "Mum... When's your birthday again?"
-msgstr ""
+msgstr "Maman… C’est quand, ton anniversaire, déjà ?"
 
 #. Mom (Angry)
 #. Cutscene, section MUMS_BIRTHDAY
 #: act1/ACT1_mom_options.txt:169
 msgctxt "ACT1_mom_options_MOM_32"
 msgid "*She grumbles."
-msgstr ""
+msgstr "*Elle grommelle."
 
 #. Mom (Angry)
 #. Cutscene, section MUMS_BIRTHDAY
 #: act1/ACT1_mom_options.txt:171
 msgctxt "ACT1_mom_options_MOM_33"
 msgid "I can't believe it."
-msgstr ""
+msgstr "Je n’y crois pas."
 
 #. Mom (Sad)
 #. Cutscene, section MUMS_BIRTHDAY
 #: act1/ACT1_mom_options.txt:173
 msgctxt "ACT1_mom_options_MOM_34"
 msgid "You don't know when my birthday is?!"
-msgstr ""
+msgstr "Tu ne sais pas quand c’est, mon anniversaire ?!"
 
 #. Jess (Sad)
 #. Cutscene, section MUMS_BIRTHDAY
 #: act1/ACT1_mom_options.txt:175
 msgctxt "ACT1_mom_options_JES_35"
 msgid "....Do you wanna tell me?"
-msgstr ""
+msgstr ".... Tu veux bien me le dire ?"
 
 #. Mom (Angry)
 #. Cutscene, section MUMS_BIRTHDAY
 #: act1/ACT1_mom_options.txt:177
 msgctxt "ACT1_mom_options_MOM_36"
 msgid "<shake>No!!"
-msgstr ""
+msgstr "<shake>Non !!"
 
 #. Mom (Angry)
 #. Cutscene, section MUMS_BIRTHDAY
 #: act1/ACT1_mom_options.txt:179
 msgctxt "ACT1_mom_options_MOM_37"
 msgid "You should know this!"
-msgstr ""
+msgstr "Tu devrais le savoir !"
 
 #. Jess (Normal)
 #. Cutscene, section LEAVE
 #: act1/ACT1_mom_options.txt:193
 msgctxt "ACT1_mom_options_JES_38"
 msgid "Nevermind."
-msgstr ""
+msgstr "Laisse tomber."
 
 #. Jess (Sad)
 #. Monologue, section START
 #: act1/ACT1_pickup_bathroom_bangbangclean_product.txt:11
 msgctxt "ACT1_pickup_bathroom_bangbangclean_product_JES_01"
 msgid "“Piranha solution”?!"
-msgstr ""
+msgstr "« Solution piranha » ?!"
 
 #. Jess (Sad)
 #. Monologue, section START
 #: act1/ACT1_pickup_bathroom_bangbangclean_product.txt:13
 msgctxt "ACT1_pickup_bathroom_bangbangclean_product_JES_02"
 msgid "This could easily kill someone..."
-msgstr ""
+msgstr "Ce truc pourrait facilement tuer quelqu’un…"
 
 #. Jess (Sad)
 #. Monologue, section START
 #: act1/ACT1_pickup_bathroom_hair_dye.txt:11
 msgctxt "ACT1_pickup_bathroom_hair_dye_JES_01"
 msgid "Ugh..."
-msgstr ""
+msgstr "Pff…"
 
 #. Jess (Sad)
 #. Monologue, section START
 #: act1/ACT1_pickup_bathroom_hair_dye.txt:13
 msgctxt "ACT1_pickup_bathroom_hair_dye_JES_02"
 msgid "Millie is getting this all over the place..."
-msgstr ""
+msgstr "Millie en met partout…"
 
 #. Jess (Sad)
 #. Monologue, section START
 #: act1/ACT1_pickup_bedhannah_eduardo_book.txt:11
 msgctxt "ACT1_pickup_bedhannah_eduardo_book_JES_01"
 msgid "I guess anyone can publish a book these days."
-msgstr ""
+msgstr "J’imagine que n’importe qui peut publier un livre, de nos jours."
 
 #. Jess (Happy)
 #. Monologue, section START
 #: act1/ACT1_pickup_kitchen_bday_decoration.txt:11
 msgctxt "ACT1_pickup_kitchen_bday_decoration_JES_01"
 msgid "Birthday decorations, perfect!"
-msgstr ""
+msgstr "Des décorations d’anniversaire, parfait !"
 
 #. Jess (Normal)
 #. Monologue, section START
 #: act1/ACT1_pickup_kitchen_bday_decoration.txt:13
 msgctxt "ACT1_pickup_kitchen_bday_decoration_JES_02"
 msgid "Let’s replace all this Easter stuff around the house."
-msgstr ""
+msgstr "Remplaçons tous ces trucs de Pâques dans la maison."
 
 #. Jess (Normal)
 #. Monologue, section START
 #: act1/ACT1_pickup_living_burnt_apple_crumble.txt:11
 msgctxt "ACT1_pickup_living_burnt_apple_crumble_JES_01"
 msgid "Alright, into the bin with you."
-msgstr ""
+msgstr "Allez, à la poubelle."
 
 #. Jess (Surprised)
 #. Monologue, section START
 #: act1/ACT1_pickup_living_cassette.txt:11
 msgctxt "ACT1_pickup_living_cassette_JES_01"
 msgid "Ohhh no way!!"
-msgstr ""
+msgstr "Ohhh, pas possible !!"
 
 #. Jess (Surprised)
 #. Monologue, section START
 #: act1/ACT1_pickup_living_cassette.txt:13
 msgctxt "ACT1_pickup_living_cassette_JES_02"
 msgid "I HAVE to listen to this."
-msgstr ""
+msgstr "Il FAUT que j’écoute ça."
 
 #. Jess (Normal)
 #. Monologue, section START
 #: act1/ACT1_pickup_living_cassette.txt:15
 msgctxt "ACT1_pickup_living_cassette_JES_03"
 msgid "Don't we have an old cassette player lying around somewhere?"
-msgstr ""
+msgstr "On n’a pas un vieux lecteur de cassettes qui traîne quelque part ?"
 
 #. Jess (Surprised)
 #. Monologue, section START
 #: act1/ACT1_pickup_living_owls.txt:13
 msgctxt "ACT1_pickup_living_owls_JES_01"
 msgid "These are Grandma's!"
-msgstr ""
+msgstr "C’est celles de Mamie !"
 
 #. Jess (Normal)
 #. Monologue, section START
 #: act1/ACT1_pickup_living_owls.txt:15
 msgctxt "ACT1_pickup_living_owls_JES_02"
 msgid "This house was full of owls when it used to be hers."
-msgstr ""
+msgstr "Cette maison était pleine de chouettes quand elle était encore à elle."
 
 #. Jess (Sad)
 #. Monologue, section START
 #: act1/ACT1_pickup_living_owls.txt:17
 msgctxt "ACT1_pickup_living_owls_JES_03"
 msgid "Can't believe Mum stashed them away."
-msgstr ""
+msgstr "J’arrive pas à croire que Maman les ait planquées."
 
 #. Jess (Happy)
 #. Monologue, section START
 #: act1/ACT1_pickup_pol_apple_tree.txt:11
 msgctxt "ACT1_pickup_pol_apple_tree_JES_01"
 msgid "Awwww, aren't I cute?"
-msgstr ""
+msgstr "Ohhhh, je suis trop mignonne, non ?"
 
 #. Jess (Happy)
 #. Monologue, section START
 #: act1/ACT1_pickup_pol_apple_tree.txt:15
 msgctxt "ACT1_pickup_pol_apple_tree_JES_02"
 msgid "Grandma is too, though."
-msgstr ""
+msgstr "Mamie aussi, remarque."
 
 #. Jess (Normal)
 #. Monologue, section START
 #: act1/ACT1_pickup_pol_baby_millie.txt:11
 msgctxt "ACT1_pickup_pol_baby_millie_JES_01"
 msgid "I mean, admittedly she WAS cute when she was little."
-msgstr ""
+msgstr "Bon, j’avoue qu’elle ÉTAIT mignonne quand elle était petite."
 
 #. Jess (Sad)
 #. Monologue, section START
 #: act1/ACT1_pickup_pol_cathy_alan.txt:11
 msgctxt "ACT1_pickup_pol_cathy_alan_JES_01"
 msgid "Ohhh Cathy...!"
-msgstr ""
+msgstr "Ohhh, Cathy… !"
 
 #. Jess (Sad)
 #. Monologue, section START
 #: act1/ACT1_pickup_pol_cathy_alan.txt:13
 msgctxt "ACT1_pickup_pol_cathy_alan_JES_02"
 msgid "They got matching tattoos?!"
-msgstr ""
+msgstr "Ils se sont fait des tatouages assortis ?!"
 
 #. Jess (Sad)
 #. Monologue, section START
 #: act1/ACT1_pickup_pol_cathy_alan.txt:15
 msgctxt "ACT1_pickup_pol_cathy_alan_JES_03"
 msgid "That's actually quite sad..."
-msgstr ""
+msgstr "C’est plutôt triste, en fait…"
 
 #. Jess (Happy)
 #. Monologue, section START
 #: act1/ACT1_pickup_pol_halloween.txt:11
 msgctxt "ACT1_pickup_pol_halloween_JES_01"
 msgid "Mum made those costumes herself!"
-msgstr ""
+msgstr "Maman a fait ces costumes elle-même !"
 
 #. Jess (Happy)
 #. Monologue, section START
 #: act1/ACT1_pickup_pol_halloween.txt:13
 msgctxt "ACT1_pickup_pol_halloween_JES_02"
 msgid "Not bad at all."
-msgstr ""
+msgstr "Pas mal du tout."
 
 #. Jess (Sad)
 #. Monologue, section START
 #: act1/ACT1_pickup_pol_hike.txt:11
 msgctxt "ACT1_pickup_pol_hike_JES_01"
 msgid "I couldn't imagine them going on a hike together now."
-msgstr ""
+msgstr "Je ne les imagine pas partir en randonnée ensemble, aujourd’hui."
 
 #. Jess (Happy)
 #. Monologue, section START
 #: act1/ACT1_pickup_pol_party.txt:11
 msgctxt "ACT1_pickup_pol_party_JES_01"
 msgid "*She laughs."
-msgstr ""
+msgstr "*Elle rit."
 
 #. Jess (Happy)
 #. Monologue, section START
 #: act1/ACT1_pickup_pol_party.txt:13
 msgctxt "ACT1_pickup_pol_party_JES_02"
 msgid "Oh Hannah, that hair!"
-msgstr ""
+msgstr "Oh, Hannah, ces cheveux !"
 
 #. Jess (Happy)
 #. Monologue, section START
 #: act1/ACT1_pickup_pol_party.txt:15
 msgctxt "ACT1_pickup_pol_party_JES_03"
 msgid "She'd be so embarrassed to see this now."
-msgstr ""
+msgstr "Elle aurait tellement honte de voir ça aujourd’hui."
 
 #. Jess (Normal)
 #. Monologue, section START
 #: act1/ACT1_pickup_pol_pillowfort.txt:11
 msgctxt "ACT1_pickup_pol_pillowfort_JES_01"
 msgid "This was way past Millie's bed time."
-msgstr ""
+msgstr "Millie aurait dû être couchée depuis longtemps."
 
 #. Jess (Normal)
 #. Monologue, section START
 #: act1/ACT1_pickup_pol_pillowfort.txt:13
 msgctxt "ACT1_pickup_pol_pillowfort_JES_02"
 msgid "But Mum wasn't mad when she found us."
-msgstr ""
+msgstr "Mais Maman ne s’est pas fâchée quand elle nous a trouvées."
 
 #. Jess (Happy)
 #. Monologue, section START
 #: act1/ACT1_pickup_pol_shrabble.txt:11
 msgctxt "ACT1_pickup_pol_shrabble_JES_01"
 msgid "Millie was throwing such a fit!"
-msgstr ""
+msgstr "Millie avait fait une de ces crises !"
 
 #. Jess (Surprised)
 #. Monologue, section START
 #: act1/ACT1_pickup_pol_susan_alan_hair.txt:11
 msgctxt "ACT1_pickup_pol_susan_alan_hair_JES_01"
 msgid "Uncle Alan has a mole under that mustache?!"
-msgstr ""
+msgstr "Oncle Alan a un grain de beauté sous cette moustache ?!"
 
 #. Jess (Happy)
 #. Monologue, section START
 #: act1/ACT1_pickup_pol_wedding.txt:11
 msgctxt "ACT1_pickup_pol_wedding_JES_01"
 msgid "Wow, Grandma looked just like Mum when she was young."
-msgstr ""
+msgstr "Waouh, Mamie ressemblait trait pour trait à Maman quand elle était jeune."
 
 #. Jess (Sad)
 #. Monologue, section START
 #: act1/ACT1_pickup_shed_cleaning.txt:11
 msgctxt "ACT1_pickup_shed_cleaning_JES_01"
 msgid "Who needs this many cleaning products...?"
-msgstr ""
+msgstr "Qui a besoin d’autant de produits ménagers… ?"
 
 #. Jess (Normal)
 #. Cutscene, section START
 #: act1/ACT1_putdown_bedjess_backpack.txt:11
 msgctxt "ACT1_putdown_bedjess_backpack_JES_01"
 msgid "That's done then."
-msgstr ""
+msgstr "Bon, ça, c’est fait."
 
 #. Jess (Normal)
 #. Cutscene, section START
 #: act1/ACT1_putdown_kitchen_burnt_apple_crumble.txt:13
 msgctxt "ACT1_putdown_kitchen_burnt_apple_crumble_JES_01"
 msgid "Why are they making apple crumble anyway...?"
-msgstr ""
+msgstr "Et d’abord, pourquoi ils font un crumble aux pommes… ?"
 
 #. Jess (Angry)
 #. Cutscene, section START
 #: act1/ACT1_putdown_kitchen_burnt_apple_crumble.txt:15
 msgctxt "ACT1_putdown_kitchen_burnt_apple_crumble_JES_02"
 msgid "That's not a birthday cake!"
-msgstr ""
+msgstr "C’est pas un gâteau d’anniversaire !"
 
 #. Jess (Happy)
 #. Cutscene, section START
 #: act1/ACT1_putdown_living_bday_decoration.txt:11
 msgctxt "ACT1_putdown_living_bday_decoration_JES_01"
 msgid "Here we go!"
-msgstr ""
+msgstr "Et voilà !"
 
 #. Jess (Happy)
 #. Cutscene, section TWO
 #: act1/ACT1_putdown_living_bday_decoration.txt:25
 msgctxt "ACT1_putdown_living_bday_decoration_JES_02"
 msgid "Much better!"
-msgstr ""
+msgstr "Beaucoup mieux !"
 
 #. Jess (Happy)
 #. Cutscene, section THREE
 #: act1/ACT1_putdown_living_bday_decoration.txt:39
 msgctxt "ACT1_putdown_living_bday_decoration_JES_03"
 msgid "Looking great!"
-msgstr ""
+msgstr "Ça a fière allure !"
 
 #. Jess (Happy)
 #. Cutscene, section FOUR
 #: act1/ACT1_putdown_living_bday_decoration.txt:53
 msgctxt "ACT1_putdown_living_bday_decoration_JES_04"
 msgid "Done!"
-msgstr ""
+msgstr "Terminé !"
 
 #. Jess (Happy)
 #. Cutscene, section FOUR
 #: act1/ACT1_putdown_living_bday_decoration.txt:55
 msgctxt "ACT1_putdown_living_bday_decoration_JES_05"
 msgid "Grandma will love this."
-msgstr ""
+msgstr "Mamie va adorer."
 
 #. Thera (Normal)
 #. Cutscene, section START
 #: act1/ACT1_quiz_thera_comments.txt:11
 msgctxt "ACT1_quiz_thera_comments_THE_01"
 msgid "Huh, really?"
-msgstr ""
+msgstr "Ah bon, vraiment ?"
 
 #. Thera (Normal)
 #. Cutscene, section TWO
 #: act1/ACT1_quiz_thera_comments.txt:25
 msgctxt "ACT1_quiz_thera_comments_THE_02"
 msgid "Oh, interesting..."
-msgstr ""
+msgstr "Oh, intéressant…"
 
 #. Thera (Normal)
 #. Cutscene, section THREE
 #: act1/ACT1_quiz_thera_comments.txt:39
 msgctxt "ACT1_quiz_thera_comments_THE_03"
 msgid "Ah, yes, of course."
-msgstr ""
+msgstr "Ah, oui, bien sûr."
 
 #. Thera (Normal)
 #. Cutscene, section FOUR
 #: act1/ACT1_quiz_thera_comments.txt:53
 msgctxt "ACT1_quiz_thera_comments_THE_04"
 msgid "Ah, oh?"
-msgstr ""
+msgstr "Ah, tiens ?"
 
 #. Thera (Normal)
 #. Cutscene, section FIVE
 #: act1/ACT1_quiz_thera_comments.txt:67
 msgctxt "ACT1_quiz_thera_comments_THE_05"
 msgid "Mh-hm."
-msgstr ""
+msgstr "Mh-hm."
 
 #. Thera (Normal)
 #. Cutscene, section SIX
 #: act1/ACT1_quiz_thera_comments.txt:83
 msgctxt "ACT1_quiz_thera_comments_THE_06"
 msgid "Ah, huh."
-msgstr ""
+msgstr "Ah, hein."
 
 #. Thera (Normal)
 #. Cutscene, section SEVEN
 #: act1/ACT1_quiz_thera_comments.txt:97
 msgctxt "ACT1_quiz_thera_comments_THE_07"
 msgid "Ah, huh, as expected, hm."
-msgstr ""
+msgstr "Ah, hein, comme prévu, hm."
 
 #. Choice option
 #. Cutscene, section START
 #: act1/ACT1_thera_options.txt:17
 msgctxt "ACT1_thera_options_START_option_1"
 msgid "Mum"
-msgstr ""
+msgstr "Maman"
 
 #. Choice option
 #. Cutscene, section START
 #: act1/ACT1_thera_options.txt:19
 msgctxt "ACT1_thera_options_START_option_2"
 msgid "Millie"
-msgstr ""
+msgstr "Millie"
 
 #. Choice option
 #. Cutscene, section START
 #: act1/ACT1_thera_options.txt:21
 msgctxt "ACT1_thera_options_START_option_3"
 msgid "Mum's Birthday"
-msgstr ""
+msgstr "Anniversaire de Maman"
 
 #. Choice option
 #. Cutscene, section START
 #: act1/ACT1_thera_options.txt:23
 msgctxt "ACT1_thera_options_START_option_4"
 msgid "Hannah"
-msgstr ""
+msgstr "Hannah"
 
 #. Choice option
 #. Cutscene, section START
 #: act1/ACT1_thera_options.txt:25
 msgctxt "ACT1_thera_options_START_option_5"
 msgid "Alan"
-msgstr ""
+msgstr "Alan"
 
 #. Choice option
 #. Cutscene, section START
 #: act1/ACT1_thera_options.txt:29
 msgctxt "ACT1_thera_options_START_option_6"
 msgid "Nevermind"
-msgstr ""
+msgstr "Laisse tomber"
 
 #. Jess (Normal)
 #. Cutscene, section MUMS_BIRTHDAY
 #: act1/ACT1_thera_options.txt:39
 msgctxt "ACT1_thera_options_JES_02"
 msgid "Dr. Goodwin, do you maybe have my mum's birthday in your files?"
-msgstr ""
+msgstr "Docteur Goodwin, vous n’auriez pas l’anniversaire de ma mère dans vos dossiers, par hasard ?"
 
 #. Thera (Normal)
 #. Cutscene, section MUMS_BIRTHDAY
 #: act1/ACT1_thera_options.txt:41
 msgctxt "ACT1_thera_options_THE_03"
 msgid "Ah... That information is confidential, I'm afraid."
-msgstr ""
+msgstr "Ah… Ces informations sont confidentielles, j’en ai peur."
 
 #. Jess (Sad)
 #. Cutscene, section MUMS_BIRTHDAY
 #: act1/ACT1_thera_options.txt:43
 msgctxt "ACT1_thera_options_JES_04"
 msgid "*She grumbles."
-msgstr ""
+msgstr "*Elle grommelle."
 
 #. Jess (Sad)
 #. Cutscene, section MUM
 #: act1/ACT1_thera_options.txt:57
 msgctxt "ACT1_thera_options_JES_05"
 msgid "I'm really worried about my mother..."
-msgstr ""
+msgstr "Je m’inquiète vraiment pour ma mère…"
 
 #. Thera (Normal)
 #. Cutscene, section MUM
 #: act1/ACT1_thera_options.txt:59
 msgctxt "ACT1_thera_options_THE_06"
 msgid "And why is that?"
-msgstr ""
+msgstr "Et pourquoi donc ?"
 
 #. Jess (Sad)
 #. Cutscene, section MUM
 #: act1/ACT1_thera_options.txt:61
 msgctxt "ACT1_thera_options_JES_07"
 msgid "Well, she's so bad with money."
-msgstr ""
+msgstr "Eh bien, elle est tellement nulle avec l’argent."
 
 #. Jess (Sad)
 #. Cutscene, section MUM
 #: act1/ACT1_thera_options.txt:63
 msgctxt "ACT1_thera_options_JES_08"
 msgid "She got dragged into this MLM cult."
-msgstr ""
+msgstr "Elle s’est fait embarquer dans cette secte de vente pyramidale."
 
 #. Thera (Surprised)
 #. Cutscene, section MUM
 #: act1/ACT1_thera_options.txt:65
 msgctxt "ACT1_thera_options_THE_09"
 msgid "She didn't join on her own volition?"
-msgstr ""
+msgstr "Elle n’y est pas entrée de son plein gré ?"
 
 #. Jess (Sad)
 #. Cutscene, section MUM
 #: act1/ACT1_thera_options.txt:67
 msgctxt "ACT1_thera_options_JES_10"
 msgid "...I mean... She did."
-msgstr ""
+msgstr "… Enfin… Si."
 
 #. Jess (Surprised)
 #. Cutscene, section MUM
 #: act1/ACT1_thera_options.txt:71
 msgctxt "ACT1_thera_options_JES_11"
 msgid "<shake>B-But it's not good for her!!"
-msgstr ""
+msgstr "<shake>M-Mais c’est mauvais pour elle !!"
 
 #. Jess (Surprised)
 #. Cutscene, section MUM
 #: act1/ACT1_thera_options.txt:73
 msgctxt "ACT1_thera_options_JES_12"
 msgid "Like... She's completely delusional about this BangBangClean stuff, a-and...-"
-msgstr ""
+msgstr "Genre… Elle se fait complètement des films avec ces trucs BangBangClean, e-et…-"
 
 #. Jess (Surprised)
 #. Cutscene, section MUM
 #: act1/ACT1_thera_options.txt:75
 msgctxt "ACT1_thera_options_JES_13"
 msgid "Do y'know what, she's spending so much money, y'know?"
-msgstr ""
+msgstr "Vous savez quoi, elle dépense tellement d’argent, vous voyez ?"
 
 #. Jess (Surprised)
 #. Cutscene, section MUM
 #: act1/ACT1_thera_options.txt:77
 msgctxt "ACT1_thera_options_JES_14"
 msgid "She could go bankrupt! And then just imagine what would happen then!"
-msgstr ""
+msgstr "Elle pourrait faire faillite ! Et imaginez un peu ce qui se passerait !"
 
 #. Thera (Happy)
 #. Cutscene, section MUM
 #: act1/ACT1_thera_options.txt:79
 msgctxt "ACT1_thera_options_THE_15"
 msgid "Is that something you could speak to her about?"
-msgstr ""
+msgstr "Est-ce que c’est un sujet que vous pourriez aborder avec elle ?"
 
 #. Jess (Sad)
 #. Cutscene, section MUM
 #: act1/ACT1_thera_options.txt:81
 msgctxt "ACT1_thera_options_JES_16"
 msgid "........."
-msgstr ""
+msgstr "........."
 
 #. Jess (Sad)
 #. Cutscene, section MUM
 #: act1/ACT1_thera_options.txt:83
 msgctxt "ACT1_thera_options_JES_17"
 msgid "No."
-msgstr ""
+msgstr "Non."
 
 #. Jess (Sad)
 #. Cutscene, section MUM
 #: act1/ACT1_thera_options.txt:85
 msgctxt "ACT1_thera_options_JES_18"
 msgid "She's way too stubborn."
-msgstr ""
+msgstr "Elle est bien trop têtue."
 
 #. Jess (Sad)
 #. Cutscene, section MUM
 #: act1/ACT1_thera_options.txt:87
 msgctxt "ACT1_thera_options_JES_19"
 msgid "Sh-She wouldn't understand."
-msgstr ""
+msgstr "E-Elle ne comprendrait pas."
 
 #. Jess (Angry)
 #. Cutscene, section HANNAH
 #: act1/ACT1_thera_options.txt:101
 msgctxt "ACT1_thera_options_JES_20"
 msgid "I get the feeling Hannah thinks she's better than everyone."
-msgstr ""
+msgstr "J’ai l’impression qu’Hannah se croit supérieure à tout le monde."
 
 #. Thera (Surprised)
 #. Cutscene, section HANNAH
 #: act1/ACT1_thera_options.txt:103
 msgctxt "ACT1_thera_options_THE_21"
 msgid "Uh-huh, can you elaborate?"
-msgstr ""
+msgstr "Mh-hm, pouvez-vous développer ?"
 
 #. Jess (Angry)
 #. Cutscene, section HANNAH
 #: act1/ACT1_thera_options.txt:105
 msgctxt "ACT1_thera_options_JES_22"
 msgid "She's just so judgemental about... everything!"
-msgstr ""
+msgstr "Elle juge tellement… tout !"
 
 #. Jess (Angry)
 #. Cutscene, section HANNAH
 #: act1/ACT1_thera_options.txt:107
 msgctxt "ACT1_thera_options_JES_23"
 msgid "So what if I don't have a job...-"
-msgstr ""
+msgstr "Et alors, si je n’ai pas de boulot…-"
 
 #. Jess (Angry)
 #. Cutscene, section HANNAH
 #: act1/ACT1_thera_options.txt:109
 msgctxt "ACT1_thera_options_JES_24"
 msgid "-...and she's so successful with her stupid... business."
-msgstr ""
+msgstr "-… et qu’elle réussit si bien avec sa stupide… boîte."
 
 #. Thera (Normal)
 #. Cutscene, section HANNAH
 #: act1/ACT1_thera_options.txt:111
 msgctxt "ACT1_thera_options_THE_25"
 msgid "Is she that successful?"
-msgstr ""
+msgstr "Réussit-elle si bien que ça ?"
 
 #. Jess (Sad)
 #. Cutscene, section HANNAH
 #: act1/ACT1_thera_options.txt:113
 msgctxt "ACT1_thera_options_JES_26"
 msgid "....."
-msgstr ""
+msgstr "....."
 
 #. Jess (Sad)
 #. Cutscene, section HANNAH
 #: act1/ACT1_thera_options.txt:115
 msgctxt "ACT1_thera_options_JES_27"
 msgid "...Yeah? I dont know..."
-msgstr ""
+msgstr "… Ben oui ? J’en sais rien…"
 
 #. Jess (Sad)
 #. Cutscene, section HANNAH
 #: act1/ACT1_thera_options.txt:117
 msgctxt "ACT1_thera_options_JES_28"
 msgid "I-I think so."
-msgstr ""
+msgstr "J-Je crois."
 
 #. Jess (Angry)
 #. Cutscene, section MILLIE
 #: act1/ACT1_thera_options.txt:131
 msgctxt "ACT1_thera_options_JES_29"
 msgid "My sister Millie just doesn't know what she wants!"
-msgstr ""
+msgstr "Ma soeur Millie ne sait pas du tout ce qu’elle veut !"
 
 #. Thera (Normal)
 #. Cutscene, section MILLIE
 #: act1/ACT1_thera_options.txt:133
 msgctxt "ACT1_thera_options_THE_30"
 msgid "Hm, in what way?"
-msgstr ""
+msgstr "Hm, c’est-à-dire ?"
 
 #. Jess (Surprised)
 #. Cutscene, section MILLIE
 #: act1/ACT1_thera_options.txt:135
 msgctxt "ACT1_thera_options_JES_31"
 msgid "She changes the subject she wants to study all the time!"
-msgstr ""
+msgstr "Elle n’arrête pas de changer d’études !"
 
 #. Thera (Normal)
 #. Cutscene, section MILLIE
 #: act1/ACT1_thera_options.txt:137
 msgctxt "ACT1_thera_options_THE_32"
 msgid "Why do you think she does that?"
-msgstr ""
+msgstr "Pourquoi pensez-vous qu’elle fait ça ?"
 
 #. Jess (Sad)
 #. Cutscene, section MILLIE
 #: act1/ACT1_thera_options.txt:139
 msgctxt "ACT1_thera_options_JES_33"
 msgid "Hah. It's because Mum is spoiling her!"
-msgstr ""
+msgstr "Ha. Parce que Maman la pourrit !"
 
 #. Jess (Sad)
 #. Cutscene, section MILLIE
 #: act1/ACT1_thera_options.txt:141
 msgctxt "ACT1_thera_options_JES_34"
 msgid "She always has Mum as her safety net...-"
-msgstr ""
+msgstr "Elle a toujours Maman comme filet de sécurité…-"
 
 #. Jess (Sad)
 #. Cutscene, section MILLIE
 #: act1/ACT1_thera_options.txt:143
 msgctxt "ACT1_thera_options_JES_35"
 msgid "-...so she thinks it doesn't matter if she gets a proper job or not, because, y'know it won't matter."
-msgstr ""
+msgstr "-… alors elle se dit que ça ne change rien qu’elle trouve un vrai boulot ou pas, parce que, vous voyez, ça ne changera rien."
 
 #. Thera (Sad)
 #. Cutscene, section MILLIE
 #: act1/ACT1_thera_options.txt:145
 msgctxt "ACT1_thera_options_THE_36"
 msgid "Hm."
-msgstr ""
+msgstr "Hm."
 
 #. Thera (Sad)
 #. Cutscene, section MILLIE
 #: act1/ACT1_thera_options.txt:147
 msgctxt "ACT1_thera_options_THE_37"
 msgid "Correct me if I'm wrong, but aren't you searching for a job at the moment?"
-msgstr ""
+msgstr "Corrigez-moi si je me trompe, mais vous n’êtes pas vous-même à la recherche d’un emploi en ce moment ?"
 
 #. Jess (Surprised)
 #. Cutscene, section MILLIE
 #: act1/ACT1_thera_options.txt:149
 msgctxt "ACT1_thera_options_JES_38"
 msgid "Well-... T-That...!!"
-msgstr ""
+msgstr "Eh bien-… C-Ça… !!"
 
 #. Jess (Sad)
 #. Cutscene, section MILLIE
 #: act1/ACT1_thera_options.txt:151
 msgctxt "ACT1_thera_options_JES_39"
 msgid "...Yes, but..."
-msgstr ""
+msgstr "… Oui, mais…"
 
 #. Jess (Sad)
 #. Cutscene, section MILLIE
 #: act1/ACT1_thera_options.txt:153
 msgctxt "ACT1_thera_options_JES_40"
 msgid "But it's different, because - well, because at least I try!"
-msgstr ""
+msgstr "Mais c’est différent, parce que… enfin, parce que moi, au moins, j’essaie !"
 
 #. Jess (Sad)
 #. Cutscene, section MILLIE
 #: act1/ACT1_thera_options.txt:155
 msgctxt "ACT1_thera_options_JES_41"
 msgid "And, and I am very independent!"
-msgstr ""
+msgstr "Et, et je suis très indépendante !"
 
 #. Thera (Normal)
 #. Cutscene, section MILLIE
 #: act1/ACT1_thera_options.txt:157
 msgctxt "ACT1_thera_options_THE_42"
 msgid "Hm, I see."
-msgstr ""
+msgstr "Hm, je vois."
 
 #. Jess (Sad)
 #. Cutscene, section UNCLE
 #: act1/ACT1_thera_options.txt:171
 msgctxt "ACT1_thera_options_JES_43"
 msgid "Poor Alan is always getting shouted at by my mum..."
-msgstr ""
+msgstr "Ce pauvre Alan se fait toujours crier dessus par ma mère…"
 
 #. Thera (Normal)
 #. Cutscene, section UNCLE
 #: act1/ACT1_thera_options.txt:173
 msgctxt "ACT1_thera_options_THE_44"
 msgid "Why do you think she feels resentment towards him?"
-msgstr ""
+msgstr "Pourquoi pensez-vous qu’elle lui en veut ?"
 
 #. Jess (Happy)
 #. Cutscene, section UNCLE
 #: act1/ACT1_thera_options.txt:175
 msgctxt "ACT1_thera_options_JES_45"
 msgid "Probably because her own life is so boring...-"
-msgstr ""
+msgstr "Sans doute parce que sa vie à elle est tellement ennuyeuse…-"
 
 #. Jess (Happy)
 #. Cutscene, section UNCLE
 #: act1/ACT1_thera_options.txt:177
 msgctxt "ACT1_thera_options_JES_46"
 msgid "-...she can't stand anyone else having fun."
-msgstr ""
+msgstr "-… qu’elle ne supporte pas que les autres s’amusent."
 
 #. Thera (Happy)
 #. Cutscene, section UNCLE
 #: act1/ACT1_thera_options.txt:179
 msgctxt "ACT1_thera_options_THE_47"
 msgid "You think it's as simple as that?"
-msgstr ""
+msgstr "Vous pensez que c’est aussi simple que ça ?"
 
 #. Jess (Sad)
 #. Cutscene, section UNCLE
 #: act1/ACT1_thera_options.txt:181
 msgctxt "ACT1_thera_options_JES_48"
 msgid "......."
-msgstr ""
+msgstr "......."
 
 #. Jess (Sad)
 #. Cutscene, section UNCLE
 #: act1/ACT1_thera_options.txt:183
 msgctxt "ACT1_thera_options_JES_49"
 msgid "I mean..."
-msgstr ""
+msgstr "Enfin…"
 
 #. Jess (Sad)
 #. Cutscene, section UNCLE
 #: act1/ACT1_thera_options.txt:185
 msgctxt "ACT1_thera_options_JES_50"
 msgid "Maybe Alan did do something to upset her at one point. I don't know..."
-msgstr ""
+msgstr "Peut-être qu’Alan a fait quelque chose qui l’a blessée, à un moment. J’en sais rien…"
 
 #. Jess (Sad)
 #. Cutscene, section UNCLE
 #: act1/ACT1_thera_options.txt:187
 msgctxt "ACT1_thera_options_JES_51"
 msgid "But she shouldn't be holding grudges like that."
-msgstr ""
+msgstr "Mais elle ne devrait pas garder rancune comme ça."
 
 #. Jess (Normal)
 #. Cutscene, section LEAVE
 #: act1/ACT1_thera_options.txt:203
 msgctxt "ACT1_thera_options_JES_52"
 msgid "I'll come back later."
-msgstr ""
+msgstr "Je reviendrai plus tard."
 
 #. Choice option
 #. Cutscene, section START
 #: act1/ACT1_uncle_options.txt:17
 msgctxt "ACT1_uncle_options_START_option_1"
 msgid "Motorbike Helmet"
-msgstr ""
+msgstr "Casque de moto"
 
 #. Choice option
 #. Cutscene, section START
 #: act1/ACT1_uncle_options.txt:19
 msgctxt "ACT1_uncle_options_START_option_2"
 msgid "Gun"
-msgstr ""
+msgstr "Pistolet"
 
 #. Choice option
 #. Cutscene, section START
 #: act1/ACT1_uncle_options.txt:21
 msgctxt "ACT1_uncle_options_START_option_3"
 msgid "Golden Syrup"
-msgstr ""
+msgstr "Golden syrup"
 
 #. Choice option
 #. Cutscene, section START
 #: act1/ACT1_uncle_options.txt:23
 msgctxt "ACT1_uncle_options_START_option_4"
 msgid "Mum's Birthday"
-msgstr ""
+msgstr "Anniversaire de Maman"
 
 #. Choice option
 #. Cutscene, section START
 #: act1/ACT1_uncle_options.txt:27
 msgctxt "ACT1_uncle_options_START_option_5"
 msgid "Nevermind"
-msgstr ""
+msgstr "Laisse tomber"
 
 #. Jess (Sad)
 #. Cutscene, section SYRUP
 #: act1/ACT1_uncle_options.txt:37
 msgctxt "ACT1_uncle_options_JES_02"
 msgid "Alan, I can't get this to open..."
-msgstr ""
+msgstr "Alan, je n’arrive pas à ouvrir ça…"
 
 #. Uncle (Happy)
 #. Cutscene, section SYRUP
 #: act1/ACT1_uncle_options.txt:39
 msgctxt "ACT1_uncle_options_UNC_03"
 msgid "No worries, Chestica!"
-msgstr ""
+msgstr "Pas de souci, Jessicool !"
 
 #. Uncle (Happy)
 #. Cutscene, section SYRUP
 #: act1/ACT1_uncle_options.txt:41
 msgctxt "ACT1_uncle_options_UNC_04"
 msgid "You're lucky you have a strong uncle."
-msgstr ""
+msgstr "T’as de la chance d’avoir un oncle costaud."
 
 #. Uncle (Normal)
 #. Cutscene, section SYRUP
 #: act1/ACT1_uncle_options.txt:47
 msgctxt "ACT1_uncle_options_UNC_05"
 msgid "There you go."
-msgstr ""
+msgstr "Et voilà."
 
 #. Jess (Happy)
 #. Cutscene, section SYRUP
 #: act1/ACT1_uncle_options.txt:49
 msgctxt "ACT1_uncle_options_JES_06"
 msgid "Thanks!"
-msgstr ""
+msgstr "Merci !"
 
 #. Jess (Normal)
 #. Cutscene, section HELMET
 #: act1/ACT1_uncle_options.txt:63
 msgctxt "ACT1_uncle_options_JES_07"
 msgid "Is that your helmet?"
-msgstr ""
+msgstr "C’est ton casque ?"
 
 #. Uncle (Happy)
 #. Cutscene, section HELMET
 #: act1/ACT1_uncle_options.txt:65
 msgctxt "ACT1_uncle_options_UNC_08"
 msgid "Hah, that's right!"
-msgstr ""
+msgstr "Ha, exactement !"
 
 #. Uncle (Happy)
 #. Cutscene, section HELMET
 #: act1/ACT1_uncle_options.txt:67
 msgctxt "ACT1_uncle_options_UNC_09"
 msgid "Just got myself a Takahashi Samurai 720."
-msgstr ""
+msgstr "Je viens de m’offrir un Takahashi Samurai 720."
 
 #. Mom (Angry)
 #. Cutscene, section HELMET
 #: act1/ACT1_uncle_options.txt:71
 msgctxt "ACT1_uncle_options_MOM_10"
 msgid "Is that to impress the 20 year old girls?"
-msgstr ""
+msgstr "C’est pour impressionner les filles de 20 ans ?"
 
 #. Uncle (Angry)
 #. Cutscene, section HELMET
 #: act1/ACT1_uncle_options.txt:75
 msgctxt "ACT1_uncle_options_UNC_11"
 msgid "I'm a grown man who can buy whatever he wants!"
-msgstr ""
+msgstr "Je suis un adulte, j’achète ce que je veux !"
 
 #. Mom (Angry)
 #. Cutscene, section HELMET
 #: act1/ACT1_uncle_options.txt:79
 msgctxt "ACT1_uncle_options_MOM_12"
 msgid "It's embarrassing, that's what it is!"
-msgstr ""
+msgstr "C’est la honte, voilà ce que c’est !"
 
 #. Uncle (Angry)
 #. Cutscene, section HELMET
 #: act1/ACT1_uncle_options.txt:83
 msgctxt "ACT1_uncle_options_UNC_13"
 msgid "You worry about your own problems, you have enough of those!"
-msgstr ""
+msgstr "Occupe-toi de tes propres problèmes, t’en as assez comme ça !"
 
 #. Jess (Sad)
 #. Cutscene, section HELMET
 #: act1/ACT1_uncle_options.txt:87
 msgctxt "ACT1_uncle_options_JES_14"
 msgid "..........."
-msgstr ""
+msgstr "..........."
 
 #. Jess (Sad)
 #. Cutscene, section GUN
 #: act1/ACT1_uncle_options.txt:101
 msgctxt "ACT1_uncle_options_JES_15"
 msgid "Did you really have to bring that gun...?"
-msgstr ""
+msgstr "T’étais vraiment obligé d’apporter ce flingue… ?"
 
 #. Uncle (Happy)
 #. Cutscene, section GUN
 #: act1/ACT1_uncle_options.txt:103
 msgctxt "ACT1_uncle_options_UNC_16"
 msgid "Air pistol!"
-msgstr ""
+msgstr "Pistolet à air comprimé !"
 
 #. Uncle (Happy)
 #. Cutscene, section GUN
 #: act1/ACT1_uncle_options.txt:105
 msgctxt "ACT1_uncle_options_UNC_17"
 msgid "Y'know, I'm on the lookout for new recruits for the 6 yard regionals."
-msgstr ""
+msgstr "Tu sais, je cherche de nouvelles recrues pour les régionales de tir à 6 mètres."
 
 #. Uncle (Happy)
 #. Cutscene, section GUN
 #: act1/ACT1_uncle_options.txt:107
 msgctxt "ACT1_uncle_options_UNC_18"
 msgid "Do you think Millie has what it takes?"
-msgstr ""
+msgstr "Tu crois que Millie a l’étoffe ?"
 
 #. Choice option
 #. Cutscene, section GUN
 #: act1/ACT1_uncle_options.txt:111
 msgctxt "ACT1_uncle_options_GUN_option_1"
 msgid "Yes?"
-msgstr ""
+msgstr "Oui ?"
 
 #. Choice option
 #. Cutscene, section GUN
 #: act1/ACT1_uncle_options.txt:113
 msgctxt "ACT1_uncle_options_GUN_option_2"
 msgid "No"
-msgstr ""
+msgstr "Non"
 
 #. Jess (Sad)
 #. Cutscene, section YES
 #: act1/ACT1_uncle_options.txt:123
 msgctxt "ACT1_uncle_options_JES_19"
 msgid "Uh... Sure."
-msgstr ""
+msgstr "Euh… Bien sûr."
 
 #. Jess (Sad)
 #. Cutscene, section YES
 #: act1/ACT1_uncle_options.txt:125
 msgctxt "ACT1_uncle_options_JES_20"
 msgid "Might be a good distraction for her."
-msgstr ""
+msgstr "Ça pourrait lui changer les idées."
 
 #. Jess (Sad)
 #. Cutscene, section YES
 #: act1/ACT1_uncle_options.txt:127
 msgctxt "ACT1_uncle_options_JES_21"
 msgid "Stops her from getting into any other nonsense."
-msgstr ""
+msgstr "Ça l’empêcherait de faire d’autres bêtises."
 
 #. Uncle (Happy)
 #. Cutscene, section YES
 #: act1/ACT1_uncle_options.txt:129
 msgctxt "ACT1_uncle_options_UNC_22"
 msgid "As if you're not getting into nonsense, Jessy!"
-msgstr ""
+msgstr "Comme si toi, tu ne faisais pas de bêtises, Jessy !"
 
 #. Uncle (Happy)
 #. Cutscene, section YES
 #: act1/ACT1_uncle_options.txt:131
 msgctxt "ACT1_uncle_options_UNC_23"
 msgid "*He laughs."
-msgstr ""
+msgstr "*Il rit."
 
 #. Jess (Sad)
 #. Cutscene, section NO
 #: act1/ACT1_uncle_options.txt:145
 msgctxt "ACT1_uncle_options_JES_24"
 msgid "She wouldn't be my first pick."
-msgstr ""
+msgstr "Ce ne serait pas mon premier choix."
 
 #. Uncle (Happy)
 #. Cutscene, section NO
 #: act1/ACT1_uncle_options.txt:147
 msgctxt "ACT1_uncle_options_UNC_25"
 msgid "*He laughs."
-msgstr ""
+msgstr "*Il rit."
 
 #. Jess (Sad)
 #. Cutscene, section NO
 #: act1/ACT1_uncle_options.txt:149
 msgctxt "ACT1_uncle_options_JES_26"
 msgid "I mean... she struggled to tie her shoes until she was 13."
-msgstr ""
+msgstr "Enfin… elle a eu du mal à faire ses lacets jusqu’à 13 ans."
 
 #. Uncle (Sad)
 #. Cutscene, section NO
 #: act1/ACT1_uncle_options.txt:151
 msgctxt "ACT1_uncle_options_UNC_27"
 msgid "Aw, now that's mean, Jessy."
-msgstr ""
+msgstr "Oh, c’est méchant, ça, Jessy."
 
 #. Jess (Happy)
 #. Cutscene, section NO
 #: act1/ACT1_uncle_options.txt:153
 msgctxt "ACT1_uncle_options_JES_28"
 msgid "*She snorts."
-msgstr ""
+msgstr "*Elle pouffe."
 
 #. Jess (Happy)
 #. Cutscene, section NO
 #: act1/ACT1_uncle_options.txt:155
 msgctxt "ACT1_uncle_options_JES_29"
 msgid "Sorry!"
-msgstr ""
+msgstr "Pardon !"
 
 #. Jess (Sad)
 #. Cutscene, section MUMS_BIRTHDAY
 #: act1/ACT1_uncle_options.txt:169
 msgctxt "ACT1_uncle_options_JES_30"
 msgid "Alan, you must know when Mum's birthday is, right?"
-msgstr ""
+msgstr "Alan, toi, tu dois savoir quand c’est, l’anniversaire de Maman, non ?"
 
 #. Uncle (Surprised)
 #. Cutscene, section MUMS_BIRTHDAY
 #: act1/ACT1_uncle_options.txt:171
 msgctxt "ACT1_uncle_options_UNC_31"
 msgid "Hmm.... Ah, it's uh..."
-msgstr ""
+msgstr "Hmm.... Ah, c’est, euh…"
 
 #. Uncle (Surprised)
 #. Cutscene, section MUMS_BIRTHDAY
 #: act1/ACT1_uncle_options.txt:173
 msgctxt "ACT1_uncle_options_UNC_32"
 msgid "Oh!"
-msgstr ""
+msgstr "Oh !"
 
 #. Uncle (Happy)
 #. Cutscene, section MUMS_BIRTHDAY
 #: act1/ACT1_uncle_options.txt:175
 msgctxt "ACT1_uncle_options_UNC_33"
 msgid "It's before Christmas!"
-msgstr ""
+msgstr "C’est avant Noël !"
 
 #. Uncle (Happy)
 #. Cutscene, section MUMS_BIRTHDAY
 #: act1/ACT1_uncle_options.txt:177
 msgctxt "ACT1_uncle_options_UNC_34"
 msgid "Yeah I remember her being really upset that no one would pay attention to her birthday...-"
-msgstr ""
+msgstr "Ouais, je me souviens qu’elle était super vexée que personne ne fasse attention à son anniversaire…-"
 
 #. Uncle (Happy)
 #. Cutscene, section MUMS_BIRTHDAY
 #: act1/ACT1_uncle_options.txt:179
 msgctxt "ACT1_uncle_options_UNC_35"
 msgid "...-cause all that people would care about is Christmas."
-msgstr ""
+msgstr "…- parce que tout ce qui intéressait les gens, c’était Noël."
 
 #. Jess (Sad)
 #. Cutscene, section MUMS_BIRTHDAY
 #: act1/ACT1_uncle_options.txt:181
 msgctxt "ACT1_uncle_options_JES_36"
 msgid "Hmm..."
-msgstr ""
+msgstr "Hmm…"
 
 #. Jess (Normal)
 #. Cutscene, section LEAVE
 #: act1/ACT1_uncle_options.txt:195
 msgctxt "ACT1_uncle_options_JES_37"
 msgid "I'll see you around."
-msgstr ""
+msgstr "À plus tard."
