@@ -245,11 +245,15 @@ All in `tools/`, run with `uv run` (see README).
         when switching back; forgets it once code writes another text.
         Config `LogStaticText` logs key + object path (never the text) for
         swapped / untranslated / overwritten-by-code.
-  - [ ] Test in game with a few translated entries (needs a French
-        `static.po` entry; none yet).
+  - [x] Test in game with a few translated entries (2026-12-28, 15
+        entries: credits titles + rebind "Settings"): credits show in
+        French, 55 swaps, all features patched. Switching back to
+        English restores all 55.
   - [ ] Check in game which ones code overwrites anyway (rebind menu,
         cutscene box look like placeholders): `LogStaticText` reports
-        them as "overwritten".
+        them as "overwritten". So far: `static.c7f73bb54d` is a
+        placeholder on the 11 rebind buttons and the sensitivity row (code
+        sets the action name). Cutscene box not checked yet.
 - [x] **Survive game updates** (2026-12-28): each patch group is a
       `Feature` (`src/Feature.cs`) applied on its own; a failing patch or
       hook exception disables that feature only, never throws into game

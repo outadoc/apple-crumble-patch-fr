@@ -237,7 +237,7 @@ msgstr ""
 #. Font: GochiHand-Regular SDF
 msgctxt "static.fe6456e816"
 msgid "Extended Team"
-msgstr ""
+msgstr "Équipe élargie"
 
 #. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
 #. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Airborn Studios/CreditsRoleLabel (4)
@@ -309,7 +309,7 @@ msgstr ""
 #. Font: IndieFlower-Regular SDF
 msgctxt "static.92e918a783"
 msgid "Project Manager"
-msgstr ""
+msgstr "Gestion de projet"
 
 #. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
 #. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Airborn Studios/CreditsRoleLabel (8)
@@ -327,7 +327,7 @@ msgstr ""
 #. Font: IndieFlower-Regular SDF
 msgctxt "static.e048d7d11f"
 msgid "Managing Director"
-msgstr ""
+msgstr "Direction générale"
 
 #. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
 #. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Airborn Studios/TitleBanner (1)/Text (TMP)
@@ -498,7 +498,7 @@ msgstr ""
 #. Font: IndieFlower-Regular SDF
 msgctxt "static.d4732c2258"
 msgid "Sound Design\n"
-msgstr ""
+msgstr "Design sonore\n"
 
 #. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
 #. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/HBG/CreditsRoleLabel (5)
@@ -516,7 +516,7 @@ msgstr ""
 #. Font: IndieFlower-Regular SDF
 msgctxt "static.6d96b4f862"
 msgid "Music\n"
-msgstr ""
+msgstr "Musique\n"
 
 #. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
 #. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/HBG/CreditsRoleLabel/CreditsName
@@ -554,7 +554,7 @@ msgstr ""
 #. Font: IndieFlower-Regular SDF
 msgctxt "static.fca68cd4b1"
 msgid "Violin\n"
-msgstr ""
+msgstr "Violon\n"
 
 #. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
 #. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Musicians/CreditsRoleLabel (6)
@@ -599,7 +599,7 @@ msgstr ""
 #. Font: IndieFlower-Regular SDF
 msgctxt "static.705c9442a0"
 msgid "Cello"
-msgstr ""
+msgstr "Violoncelle"
 
 #. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
 #. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Musicians/CreditsRoleLabel (9)
@@ -617,7 +617,7 @@ msgstr ""
 #. Font: IndieFlower-Regular SDF
 msgctxt "static.13cfc6c3a9"
 msgid "Flute\n"
-msgstr ""
+msgstr "Flûte\n"
 
 #. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
 #. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Musicians/TitleBanner (1)/Text (TMP)
@@ -626,7 +626,7 @@ msgstr ""
 #. Font: GochiHand-Regular SDF
 msgctxt "static.2723c821de"
 msgid "Musicians"
-msgstr ""
+msgstr "Musiciens"
 
 #. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
 #. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Plugins/Image/CreditsName
@@ -691,7 +691,7 @@ msgstr ""
 #. Same English as: Demo.Thanks
 msgctxt "static.066358e943"
 msgid "Thanks for playing!"
-msgstr ""
+msgstr "Merci d’avoir joué !"
 
 #. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
 #. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/CreditsRoleLabel (8)/CreditsName
@@ -865,7 +865,7 @@ msgstr ""
 #. Same English as: Credits.Thanks
 msgctxt "static.1e13913c68"
 msgid "Special Thanks"
-msgstr ""
+msgstr "Remerciements"
 
 #. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
 #. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (10)
@@ -938,7 +938,7 @@ msgstr ""
 #. Font: IndieFlower-Regular SDF
 msgctxt "static.08d1eea7f8"
 msgid "Voice Casting\n"
-msgstr ""
+msgstr "Casting voix\n"
 
 #. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
 #. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (5)
@@ -956,7 +956,7 @@ msgstr ""
 #. Font: IndieFlower-Regular SDF
 msgctxt "static.b8fc880b5d"
 msgid "Voice Direction\n"
-msgstr ""
+msgstr "Direction des voix\n"
 
 #. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
 #. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (6)
@@ -1039,7 +1039,7 @@ msgstr ""
 #. Font: GochiHand-Regular SDF
 msgctxt "static.97b238b90f"
 msgid "Voice Acting"
-msgstr ""
+msgstr "Doublage"
 
 #. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
 #. Where: Scene_MainMenu: StartMenuCanvas/BuildLabel
@@ -1138,7 +1138,7 @@ msgstr ""
 #. Same English as: Settings.Settings, Start.Menu.Options
 msgctxt "static.c7f73bb54d"
 msgid "Settings"
-msgstr ""
+msgstr "Paramètres"
 
 #. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
 #. Where: sharedassets2.assets: NotificationBox/Text (TMP)
