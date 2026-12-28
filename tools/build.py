@@ -34,6 +34,8 @@ FORBIDDEN = {
 # Markup that must survive translation unchanged (same count as in English).
 TAG_RE = re.compile(r"%interact|</?[A-Za-z][^<>]*>")
 NBSP_BEFORE = re.compile(r" ([:;!?»])|(«) ")
+# Set by tools/extract.py on keys drawn in an ASCII-only font (PixelifySans).
+ASCII_ONLY_MARK = "ASCII only:"
 
 
 def lint(entry: polib.POEntry, where: str) -> tuple[list[str], list[str]]:
@@ -42,6 +44,9 @@ def lint(entry: polib.POEntry, where: str) -> tuple[list[str], list[str]]:
     for ch, fix in FORBIDDEN.items():
         if ch in dst:
             errors.append(f"contains {ch!r} ({fix})")
+    ascii_only = ASCII_ONLY_MARK in (entry.comment or "")
+    if ascii_only and not dst.isascii():
+        errors.append("non-ASCII character in an ASCII-only (PixelifySans) string: drop accents, use ' not ’")
     if "\n" in dst or "\r" in dst:
         errors.append("contains a line break (use <newLine>)")
     if len(dst) < 2:
@@ -52,7 +57,7 @@ def lint(entry: polib.POEntry, where: str) -> tuple[list[str], list[str]]:
         errors.append("leading '_' (inner monologue marker) must match the English")
     if NBSP_BEFORE.search(dst):
         warnings.append("regular space before : ; ! ? » or after « (use U+00A0)")
-    if "'" in dst:
+    if "'" in dst and not ascii_only:
         warnings.append("straight apostrophe ' (use ’)")
     return [f"{where}: {e}" for e in errors], [f"{where}: {w}" for w in warnings]
 

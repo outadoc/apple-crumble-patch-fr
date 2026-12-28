@@ -21,6 +21,7 @@ never committed):
 from __future__ import annotations
 
 import argparse
+import struct
 import sys
 from collections import defaultdict
 from datetime import datetime, timezone
@@ -31,11 +32,15 @@ import UnityPy
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import acdialogue  # noqa: E402
+import acunity  # noqa: E402
 
 UI_ASSET = "sharedassets2.assets"
 UI_NAME = "EnglishUI"
 # Speech values the game treats as directives, never displayed (BaseDialogue).
 NOT_DISPLAYED = {"$SHOW_OPTIONS"}
+# Extracted comment that tools/build.py turns into a lint error on non-ASCII text.
+ASCII_ONLY_COMMENT = "ASCII only: PixelifySans font has no accents (write e, not é)"
+PUZZLE_COMMENT = "Puzzle word (PasswordButton): keep consistent with any in-game clue"
 
 
 def load_conversations(data_dir: Path) -> list[tuple[str, str, str]]:
@@ -76,6 +81,45 @@ def load_english_ui(data_dir: Path) -> str:
     raise SystemExit(f"{UI_NAME} not found in {UI_ASSET}")
 
 
+def load_puzzle_words(data_dir: Path) -> dict[str, bool]:
+    """UI keys shown by PasswordButton word pickers -> True if drawn in an ASCII-only font.
+
+    PasswordButton cycles its LocalizableTMPText through `wordKeys` (UI keys).
+    The puzzle answer is checked by index, so the words can be translated,
+    but the PixelifySans font has no accented glyphs.
+
+    Raw parse: in PasswordButton, `wordKeys` (List<string>) directly follows
+    the `text` PPtr (BaseButton's fields can't be skipped reliably).
+    """
+    words: dict[str, bool] = {}
+    for level in acunity.levels(data_dir):
+        env = acunity.load(level, *acunity.managers(data_dir))
+        buttons, font_types = [], {}
+        for obj in env.objects:
+            if obj.assets_file.name != level.name or obj.type.name != "MonoBehaviour":
+                continue
+            cls = acunity.class_name(obj)
+            if cls == "PasswordButton":
+                buttons.append(obj)
+            elif cls == "LocalizableTMPText":
+                font_types[obj.path_id] = acunity.read_localizable_tmp_text(obj.get_raw_data())[0]
+        for obj in buttons:
+            raw = obj.get_raw_data()
+            hits = [(raw.find(struct.pack("<iq", 0, pid)), pid) for pid in font_types]
+            hits = [(off, pid) for off, pid in hits if off >= 0]
+            if len(hits) != 1:
+                raise SystemExit(f"{level.name}: PasswordButton {obj.path_id}: expected 1 text PPtr, found {len(hits)}")
+            off, pid = hits[0]
+            off += 12
+            count = struct.unpack_from("<i", raw, off)[0]
+            off += 4
+            for _ in range(count):
+                key = acunity.read_string(raw, off)
+                off = acunity.skip_string(raw, off)
+                words[key] = words.get(key, False) or font_types[pid] in acunity.ASCII_ONLY_FONT_TYPES
+    return words
+
+
 def _text(ta) -> str:
     script = ta.m_Script
     if isinstance(script, (bytes, bytearray)):
@@ -112,8 +156,14 @@ def main() -> None:
     ui_text = load_english_ui(data_dir)
     (out / "raw" / f"{UI_NAME}.txt").write_text(ui_text, encoding="utf-8")
     ui_pot = new_pot(version)
+    puzzle_words = load_puzzle_words(data_dir)
     for key, value in acdialogue.parse_ui(ui_text):
-        ui_pot.append(polib.POEntry(msgctxt=key, msgid=value, msgstr=""))
+        comments = []
+        if key in puzzle_words:
+            comments.append(PUZZLE_COMMENT)
+            if puzzle_words[key]:
+                comments.append(ASCII_ONLY_COMMENT)
+        ui_pot.append(polib.POEntry(msgctxt=key, msgid=value, msgstr="", comment="\n".join(comments)))
         keys_tsv.append(f"ui\t{key}\t{UI_NAME}\t{value}")
     ui_pot.save(str(out / "pot" / "ui.pot"))
 
@@ -169,7 +219,8 @@ def main() -> None:
     (out / "keys.tsv").write_text("\n".join(keys_tsv) + "\n", encoding="utf-8")
 
     print(f"Game version {version}")
-    print(f"UI: {len(ui_pot)} strings")
+    print(f"UI: {len(ui_pot)} strings ({len(puzzle_words)} puzzle words, "
+          f"{sum(puzzle_words.values())} ASCII-only, {len(set(puzzle_words) - {e.msgctxt for e in ui_pot})} not in UI)")
     print(f"Dialogue: {len(conversations) - len(skipped)} conversations, "
           f"{n_lines} lines, {n_options} options, {n_dupes} duplicate keys merged")
     print(f"Skipped (test/trailer): {', '.join(skipped)}")

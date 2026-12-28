@@ -1529,102 +1529,152 @@ msgctxt "Quiz03.Question02.Answer04"
 msgid "It's too painful to move forwards."
 msgstr ""
 
+#. Puzzle word (PasswordButton): keep consistent with any in-game clue
+#. ASCII only: PixelifySans font has no accents (write e, not é)
 msgctxt "MillieLock.1.1"
 msgid "A"
 msgstr ""
 
+#. Puzzle word (PasswordButton): keep consistent with any in-game clue
+#. ASCII only: PixelifySans font has no accents (write e, not é)
 msgctxt "MillieLock.1.2"
 msgid "B"
 msgstr ""
 
+#. Puzzle word (PasswordButton): keep consistent with any in-game clue
+#. ASCII only: PixelifySans font has no accents (write e, not é)
 msgctxt "MillieLock.1.3"
 msgid "C"
 msgstr ""
 
+#. Puzzle word (PasswordButton): keep consistent with any in-game clue
+#. ASCII only: PixelifySans font has no accents (write e, not é)
 msgctxt "MillieLock.1.4"
 msgid "D"
 msgstr ""
 
+#. Puzzle word (PasswordButton): keep consistent with any in-game clue
+#. ASCII only: PixelifySans font has no accents (write e, not é)
 msgctxt "MillieLock.1.5"
 msgid "E"
 msgstr ""
 
+#. Puzzle word (PasswordButton): keep consistent with any in-game clue
+#. ASCII only: PixelifySans font has no accents (write e, not é)
 msgctxt "MillieLock.2.1"
 msgid "I"
 msgstr ""
 
+#. Puzzle word (PasswordButton): keep consistent with any in-game clue
+#. ASCII only: PixelifySans font has no accents (write e, not é)
 msgctxt "MillieLock.2.2"
 msgid "U"
 msgstr ""
 
+#. Puzzle word (PasswordButton): keep consistent with any in-game clue
+#. ASCII only: PixelifySans font has no accents (write e, not é)
 msgctxt "MillieLock.2.3"
 msgid "A"
 msgstr ""
 
+#. Puzzle word (PasswordButton): keep consistent with any in-game clue
+#. ASCII only: PixelifySans font has no accents (write e, not é)
 msgctxt "MillieLock.2.4"
 msgid "E"
 msgstr ""
 
+#. Puzzle word (PasswordButton): keep consistent with any in-game clue
+#. ASCII only: PixelifySans font has no accents (write e, not é)
 msgctxt "MillieLock.2.5"
 msgid "N"
 msgstr ""
 
+#. Puzzle word (PasswordButton): keep consistent with any in-game clue
+#. ASCII only: PixelifySans font has no accents (write e, not é)
 msgctxt "MillieLock.3.1"
 msgid "S"
 msgstr ""
 
+#. Puzzle word (PasswordButton): keep consistent with any in-game clue
+#. ASCII only: PixelifySans font has no accents (write e, not é)
 msgctxt "MillieLock.3.2"
 msgid "U"
 msgstr ""
 
+#. Puzzle word (PasswordButton): keep consistent with any in-game clue
+#. ASCII only: PixelifySans font has no accents (write e, not é)
 msgctxt "MillieLock.3.3"
 msgid "M"
 msgstr ""
 
+#. Puzzle word (PasswordButton): keep consistent with any in-game clue
+#. ASCII only: PixelifySans font has no accents (write e, not é)
 msgctxt "MillieLock.3.4"
 msgid "I"
 msgstr ""
 
+#. Puzzle word (PasswordButton): keep consistent with any in-game clue
+#. ASCII only: PixelifySans font has no accents (write e, not é)
 msgctxt "MillieLock.3.5"
 msgid "C"
 msgstr ""
 
+#. Puzzle word (PasswordButton): keep consistent with any in-game clue
+#. ASCII only: PixelifySans font has no accents (write e, not é)
 msgctxt "MillieLock.4.1"
 msgid "L"
 msgstr ""
 
+#. Puzzle word (PasswordButton): keep consistent with any in-game clue
+#. ASCII only: PixelifySans font has no accents (write e, not é)
 msgctxt "MillieLock.4.2"
 msgid "K"
 msgstr ""
 
+#. Puzzle word (PasswordButton): keep consistent with any in-game clue
+#. ASCII only: PixelifySans font has no accents (write e, not é)
 msgctxt "MillieLock.4.3"
 msgid "I"
 msgstr ""
 
+#. Puzzle word (PasswordButton): keep consistent with any in-game clue
+#. ASCII only: PixelifySans font has no accents (write e, not é)
 msgctxt "MillieLock.4.4"
 msgid "S"
 msgstr ""
 
+#. Puzzle word (PasswordButton): keep consistent with any in-game clue
+#. ASCII only: PixelifySans font has no accents (write e, not é)
 msgctxt "MillieLock.4.5"
 msgid "T"
 msgstr ""
 
+#. Puzzle word (PasswordButton): keep consistent with any in-game clue
+#. ASCII only: PixelifySans font has no accents (write e, not é)
 msgctxt "MillieLock.5.1"
 msgid "E"
 msgstr ""
 
+#. Puzzle word (PasswordButton): keep consistent with any in-game clue
+#. ASCII only: PixelifySans font has no accents (write e, not é)
 msgctxt "MillieLock.5.2"
 msgid "C"
 msgstr ""
 
+#. Puzzle word (PasswordButton): keep consistent with any in-game clue
+#. ASCII only: PixelifySans font has no accents (write e, not é)
 msgctxt "MillieLock.5.3"
 msgid "L"
 msgstr ""
 
+#. Puzzle word (PasswordButton): keep consistent with any in-game clue
+#. ASCII only: PixelifySans font has no accents (write e, not é)
 msgctxt "MillieLock.5.4"
 msgid "N"
 msgstr ""
 
+#. Puzzle word (PasswordButton): keep consistent with any in-game clue
+#. ASCII only: PixelifySans font has no accents (write e, not é)
 msgctxt "MillieLock.5.5"
 msgid "Y"
 msgstr ""
