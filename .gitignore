@@ -1,0 +1,4 @@
+bin/
+obj/
+# English source text is extracted locally and never committed
+en/
