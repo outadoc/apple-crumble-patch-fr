@@ -7,6 +7,8 @@ BepInEx 5 plugin that adds French to Apple Crumble, using the game's own
 
 - `src/` — the plugin (`AppleCrumbleFR.dll`).
 - `po/` — the translation, gettext `.po` files (`msgctxt` = game key).
+  `po/static.po` holds text set directly in scenes, with no game key
+  (`msgctxt` = hash of the English text).
 - `tools/` — extraction and build scripts (run with [uv](https://docs.astral.sh/uv/)).
 - `en/` — English text extracted from your own install. Git-ignored.
 - `fr/` — game CSVs generated from `po/`. Git-ignored.

@@ -4,7 +4,7 @@
 # ///
 """Build the game CSVs (fr/) from the French .po files (po/), with lint.
 
-    uv run tools/build.py          # writes fr/ui.csv, fr/dialogue/actN.csv
+    uv run tools/build.py          # writes fr/ui.csv, fr/dialogue/actN.csv, fr/static.csv
     uv run tools/build.py --check  # lint only
 
 Only translated, non-fuzzy entries are written; the game falls back to
@@ -38,7 +38,7 @@ NBSP_BEFORE = re.compile(r" ([:;!?»])|(«) ")
 ASCII_ONLY_MARK = "ASCII only:"
 
 
-def lint(entry: polib.POEntry, where: str) -> tuple[list[str], list[str]]:
+def lint(entry: polib.POEntry, where: str, static: bool = False) -> tuple[list[str], list[str]]:
     errors, warnings = [], []
     src, dst = entry.msgid, entry.msgstr
     for ch, fix in FORBIDDEN.items():
@@ -47,8 +47,10 @@ def lint(entry: polib.POEntry, where: str) -> tuple[list[str], list[str]]:
     ascii_only = ASCII_ONLY_MARK in (entry.comment or "")
     if ascii_only and not dst.isascii():
         errors.append("non-ASCII character in an ASCII-only (PixelifySans) string: drop accents, use ' not ’")
-    if "\n" in dst or "\r" in dst:
+    if "\r" in dst or ("\n" in dst and not static):
         errors.append("contains a line break (use <newLine>)")
+    if static and src.count("\n") != dst.count("\n"):
+        warnings.append(f"{src.count(chr(10))} line break(s) in English, {dst.count(chr(10))} in French")
     if len(dst) < 2:
         errors.append("is shorter than 2 characters (the game's parser would crash)")
     if Counter(TAG_RE.findall(src)) != Counter(TAG_RE.findall(dst)):
@@ -68,6 +70,11 @@ def csv_line(key: str, text: str) -> str:
     return f'{key},"{text.replace(chr(34), chr(34) * 2)}"'
 
 
+def static_line(key: str, text: str) -> str:
+    """fr/static.csv line: like csv_line, with \\ and \\n escapes (read by the plugin, not the game)."""
+    return csv_line(key, text.replace("\\", "\\\\").replace("\n", "\\n"))
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--po", type=Path, default=ROOT / "po")
@@ -85,6 +92,7 @@ def main() -> None:
         if rel == Path("ui.po"):
             # Menu label for the language itself, plus English's own label.
             lines += [csv_line(LANGUAGE_NAME, LANGUAGE_NAME), csv_line("English", "English")]
+        static = rel == Path("static.po")
         n = 0
         for e in po:
             if e.obsolete or "fuzzy" in e.flags or not e.msgstr:
@@ -92,14 +100,14 @@ def main() -> None:
             if not e.msgctxt:
                 errors.append(f"{rel}:{e.linenum}: entry without msgctxt (key)")
                 continue
-            err, warn = lint(e, f"{rel}:{e.linenum} [{e.msgctxt}]")
+            err, warn = lint(e, f"{rel}:{e.linenum} [{e.msgctxt}]", static)
             errors += err
             warnings += warn
-            lines.append(csv_line(e.msgctxt, e.msgstr))
+            lines.append((static_line if static else csv_line)(e.msgctxt, e.msgstr))
             n += 1
         total = sum(1 for e in po if not e.obsolete)
         stats.append(f"{rel}: {n}/{total}")
-        out_rel = Path("ui.csv") if rel == Path("ui.po") else Path("dialogue") / rel.relative_to("dialogue").with_suffix(".csv")
+        out_rel = rel.with_suffix(".csv")
         outputs[out_rel] = "\n".join(lines) + "\n"
 
     if not args.quiet_warnings:

@@ -41,6 +41,43 @@ def load(*paths: Path | str) -> UnityPy.Environment:
     return UnityPy.load(*map(str, paths))
 
 
+def scene_names(data: Path) -> dict[str, str]:
+    """levelN file name -> scene name (e.g. 'level2' -> 'Scene_Services'), from BuildSettings."""
+    env = load(data / "globalgamemanagers")
+    for obj in env.objects:
+        if obj.type.name == "BuildSettings":
+            scenes = obj.read_typetree().get("scenes", [])
+            return {f"level{i}": Path(s).stem for i, s in enumerate(scenes)}
+    return {}
+
+
+def hierarchy_paths(env: UnityPy.Environment, file_name: str) -> dict[int, str]:
+    """GameObject path id -> 'Root/Child/Object' for every GameObject in `file_name`.
+
+    Read before attaching a typetree generator (built-in classes only).
+    """
+    names, parent_tr, tr_go = {}, {}, {}
+    for obj in env.objects:
+        if obj.assets_file.name != file_name:
+            continue
+        if obj.type.name == "GameObject":
+            names[obj.path_id] = obj.read().m_Name
+        elif obj.type.name in ("Transform", "RectTransform"):
+            t = obj.read()
+            go = t.m_GameObject.path_id
+            tr_go[obj.path_id] = go
+            parent_tr[go] = t.m_Father.path_id
+    paths = {}
+    for go in names:
+        parts, cur, seen = [], go, set()
+        while cur in names and cur not in seen:
+            seen.add(cur)
+            parts.append(names[cur])
+            cur = tr_go.get(parent_tr.get(cur, 0))
+        paths[go] = "/".join(reversed(parts))
+    return paths
+
+
 def class_name(obj) -> str | None:
     """Script class of a MonoBehaviour, or None if it can't be resolved.
 

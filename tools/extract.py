@@ -1,6 +1,6 @@
 # /// script
 # requires-python = ">=3.11,<3.14"
-# dependencies = ["UnityPy==1.25.4", "polib==1.2.0"]
+# dependencies = ["UnityPy==1.25.4", "TypeTreeGeneratorAPI==0.0.10", "polib==1.2.0"]
 # ///
 """Extract Apple Crumble's English text from a local install and write
 gettext templates.
@@ -15,12 +15,16 @@ never committed):
     pot/ui.pot                          UI strings, msgctxt = UI key
     pot/dialogue/actN.pot               dialogue lines and choice options,
                                         msgctxt = lookup key
+    pot/static.pot                      text set in scenes without a
+                                        localization key, msgctxt =
+                                        static.<hash of the English text>
     keys.tsv                            every key + source, for update diffs
 """
 
 from __future__ import annotations
 
 import argparse
+import hashlib
 import struct
 import sys
 from collections import defaultdict
@@ -33,6 +37,7 @@ import UnityPy
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import acdialogue  # noqa: E402
 import acunity  # noqa: E402
+import scan_text  # noqa: E402
 
 UI_ASSET = "sharedassets2.assets"
 UI_NAME = "EnglishUI"
@@ -41,6 +46,45 @@ NOT_DISPLAYED = {"$SHOW_OPTIONS"}
 # Extracted comment that tools/build.py turns into a lint error on non-ASCII text.
 ASCII_ONLY_COMMENT = "ASCII only: PixelifySans font has no accents (write e, not é)"
 PUZZLE_COMMENT = "Puzzle word (PasswordButton): keep consistent with any in-game clue"
+# Debug / demo-build canvases: static text there is never shown to players.
+STATIC_SKIP = ("Canvases/ConsoleCommandsCanvas/", "Canvases/FPSCanvas/", "Canvases/DemoCanvas/")
+CREDITS_COMMENT = "Credits: leave names untranslated (English is kept), translate role and section titles"
+STATIC_COMMENT = ("Static text: no localization key in the game. The plugin swaps it "
+                  "when the on-screen text equals the English exactly. Line breaks allowed.")
+
+
+def static_key(text: str) -> str:
+    """Stable key for a static text. Changes if the English changes."""
+    return "static." + hashlib.sha1(text.encode("utf-8")).hexdigest()[:10]
+
+
+def build_static_pot(game: Path, version: str, ui: dict[str, str], dialogue: dict[str, str]) -> polib.POFile:
+    """One entry per unique static text, with where it appears and in which font."""
+    scenes = acunity.scene_names(acunity.data_dir(game))
+    by_text: dict[str, list[dict]] = defaultdict(list)
+    for row in scan_text.scan_all(game):
+        if scan_text.is_static(row) and not row["path"].startswith(STATIC_SKIP):
+            by_text[row["text"]].append(row)
+
+    def where(r: dict) -> str:
+        return f"{scenes.get(r['file'], r['file'])}: {r['path']}"
+
+    pot = new_pot(version)
+    for text, rows in sorted(by_text.items(), key=lambda kv: sorted(where(r) for r in kv[1])[0]):
+        comments = [STATIC_COMMENT]
+        comments += [f"Where: {w}" for w in sorted({where(r) for r in rows})]
+        if any("/CreditsCanvas/" in f"/{r['path']}" for r in rows):
+            comments.append(CREDITS_COMMENT)
+        comments.append("Font: " + ", ".join(sorted({r["font"] for r in rows})))
+        if any(r["localizable"] == "ignored" for r in rows):
+            comments.append("LocalizableTMPText has ignoreLocalisation set")
+        if any(r["font"].startswith("PixelifySans") for r in rows):
+            comments.append(ASCII_ONLY_COMMENT)
+        same = [k for k, v in ui.items() if v == text] + [k for k, v in dialogue.items() if v == text]
+        if same:
+            comments.append("Same English as: " + ", ".join(sorted(same)[:3]))
+        pot.append(polib.POEntry(msgctxt=static_key(text), msgid=text, msgstr="", comment="\n".join(comments)))
+    return pot
 
 
 def load_conversations(data_dir: Path) -> list[tuple[str, str, str]]:
@@ -216,6 +260,13 @@ def main() -> None:
 
     for folder, pot in pots.items():
         pot.save(str(out / "pot" / "dialogue" / f"{folder}.pot"))
+
+    # --- Static scene text ---
+    static_pot = build_static_pot(args.game, version, {e.msgctxt: e.msgid for e in ui_pot},
+                                  {k: e.msgid for k, e in seen.items()})
+    static_pot.save(str(out / "pot" / "static.pot"))
+    for e in static_pot:
+        keys_tsv.append(f"static\t{e.msgctxt}\tscene\t{scan_text.tsv_field(e.msgid)}")
     (out / "keys.tsv").write_text("\n".join(keys_tsv) + "\n", encoding="utf-8")
 
     print(f"Game version {version}")
@@ -223,6 +274,7 @@ def main() -> None:
           f"{sum(puzzle_words.values())} ASCII-only, {len(set(puzzle_words) - {e.msgctxt for e in ui_pot})} not in UI)")
     print(f"Dialogue: {len(conversations) - len(skipped)} conversations, "
           f"{n_lines} lines, {n_options} options, {n_dupes} duplicate keys merged")
+    print(f"Static: {len(static_pot)} unique texts")
     print(f"Skipped (test/trailer): {', '.join(skipped)}")
     for c in conflicts:
         print(f"WARNING key conflict: {c}")

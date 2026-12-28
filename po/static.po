@@ -1,0 +1,1156 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Apple Crumble 1.0.11\n"
+"POT-Creation-Date: 2026-12-28 14:38+0000\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Attic_Millie_Cliffs: FurnitureMillie/Interact_RD_BedJes_Monitor/MillieScreenCanvas/BG/window 01/Text (TMP) (1)
+#. Where: Attic_Millie_Cliffs: FurnitureMillie/Interact_RD_BedJes_Monitor/MillieScreenCanvas/BG/window 02/Text (TMP) (1)
+#. Font: Raleway-Bold SDF
+msgctxt "static.2317dfd87f"
+msgid "Session_12.wav"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Bedroom_Jess_Bathroom: Room_LeftSideAttic/Door_attic_stairway/RD_Quest_SecurityPanel_ON/MillieLockCanvas/Text (TMP)
+#. Where: Bedroom_Jess_Bathroom: Room_LeftSideAttic/Door_attic_stairway/RD_Quest_SecurityPanell_OFF/MillieLockCanvas/Text (TMP)
+#. Font: PixelifySans-Regular SDF
+#. ASCII only: PixelifySans font has no accents (write e, not é)
+msgctxt "static.0139615b45"
+msgid "WELCOME"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Bedroom_Jess_Bathroom: SheepScreenPasswordCanvas/wrongText
+#. Font: LiberationSans SDF
+msgctxt "static.f87ccab8d2"
+msgid "Wrong Password!!"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Forest: DreamForest1/Canvas/Prompt (1)/ActionTextBackgorund/Prompt Action Text
+#. Where: Forest: DreamForest1/Canvas/Prompt/ActionTextBackgorund/Prompt Action Text
+#. Font: IndieFlower-Regular SDF
+msgctxt "static.df06b147f7"
+msgid "walk"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Intro_Hallway: Hallway_Environment/Hallway/RD_Money_Prefab_3Pounds54/InteractObjectHUD/Text (TMP)
+#. Where: Intro_Hallway: Hallway_Environment/Hallway/RD_Money_Prefab_7Pounds2/InteractObjectHUD/Text (TMP)
+#. Font: IndieFlower-Regular SDF
+#. LocalizableTMPText has ignoreLocalisation set
+msgctxt "static.45aa94d570"
+msgid "Sample text"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (10)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (10)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.48c3cc6451"
+msgid "Laura Brosi\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (10)/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (10)/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: IndieFlower-Regular SDF
+msgctxt "static.b97a24b244"
+msgid "Additional Technical Art\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (11)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (11)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.04d160ae20"
+msgid "Cam Thy An Vo"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (11)/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (11)/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: IndieFlower-Regular SDF
+msgctxt "static.e70dbe75e8"
+msgid "Additional 3D Art\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (12)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (12)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.603f1a94dd"
+msgid "Hermine Maar"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (12)/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (12)/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: IndieFlower-Regular SDF
+msgctxt "static.b87f452664"
+msgid "Susan's Paintings\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (13)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (13)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.af2bcc151d"
+msgid "Roberto Rossato\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (13)/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (13)/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: IndieFlower-Regular SDF
+msgctxt "static.1e91da1c19"
+msgid "QA\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (4)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (4)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.3b5518c561"
+msgid "Dan Collier"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (4)/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (4)/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: IndieFlower-Regular SDF
+msgctxt "static.9086950cf9"
+msgid "Additional Programming\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (5)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (5)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.4a765460b9"
+msgid "Jacky Vintonjek\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (5)/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (5)/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: IndieFlower-Regular SDF
+msgctxt "static.9f4ab474ff"
+msgid "3D Characters, 3D Art\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (6)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (6)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.56f49af09a"
+msgid "Alois Amadeus Eisbrenner"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (6)/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (6)/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: IndieFlower-Regular SDF
+msgctxt "static.f1898f1622"
+msgid "Rigging, Technical Art\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (7)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (7)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.9a99e4c182"
+msgid "Emma Levin\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (7)/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (7)/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: IndieFlower-Regular SDF
+msgctxt "static.f9c409af3f"
+msgid "Alan's Film Script\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (8)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (8)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.98fc8535b8"
+msgid "Simone Mändl\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (8)/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (8)/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: IndieFlower-Regular SDF
+msgctxt "static.cfafab7ce9"
+msgid "Game Logo"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (9)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (9)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.cd8cdb2368"
+msgid "Natalie Behle"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (9)/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/CreditsRoleLabel (9)/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: IndieFlower-Regular SDF
+msgctxt "static.c076d48a85"
+msgid "Additional Marketing Art"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/TitleBanner (1)/Text (TMP)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Additional/TitleBanner (1)/Text (TMP)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.fe6456e816"
+msgid "Extended Team"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Airborn Studios/CreditsRoleLabel (4)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Airborn Studios/CreditsRoleLabel (4)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.37e52d3b85"
+msgid "Katarzyna Mnich"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Airborn Studios/CreditsRoleLabel (4)/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Airborn Studios/CreditsRoleLabel (4)/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: IndieFlower-Regular SDF
+msgctxt "static.8dbeead9dc"
+msgid "3D Artist & Supervision"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Airborn Studios/CreditsRoleLabel (5)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Airborn Studios/CreditsRoleLabel (5)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.af4e743982"
+msgid "Emily Van Ginneken\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Airborn Studios/CreditsRoleLabel (5)/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Airborn Studios/CreditsRoleLabel (5)/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: IndieFlower-Regular SDF
+msgctxt "static.f7f2497e08"
+msgid "3D Artist"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Airborn Studios/CreditsRoleLabel (6)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Airborn Studios/CreditsRoleLabel (6)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.48e473c977"
+msgid "Adrijana Bohinc"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Airborn Studios/CreditsRoleLabel (6)/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Airborn Studios/CreditsRoleLabel (6)/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: IndieFlower-Regular SDF
+msgctxt "static.63b7957f73"
+msgid "Junior 3D Artist \r\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Airborn Studios/CreditsRoleLabel (7)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Airborn Studios/CreditsRoleLabel (7)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.8715782cf9"
+msgid "Julian Dasgupta\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Airborn Studios/CreditsRoleLabel (7)/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Airborn Studios/CreditsRoleLabel (7)/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: IndieFlower-Regular SDF
+msgctxt "static.92e918a783"
+msgid "Project Manager"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Airborn Studios/CreditsRoleLabel (8)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Airborn Studios/CreditsRoleLabel (8)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.d17f3f83ac"
+msgid "Boris Patschull"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Airborn Studios/CreditsRoleLabel (8)/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Airborn Studios/CreditsRoleLabel (8)/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: IndieFlower-Regular SDF
+msgctxt "static.e048d7d11f"
+msgid "Managing Director"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Airborn Studios/TitleBanner (1)/Text (TMP)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Airborn Studios/TitleBanner (1)/Text (TMP)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.e9a67df3ba"
+msgid "Airborn Studios (3D Art)"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Future Friends/Image/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Future Friends/Image/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.d81878e0c3"
+msgid "Abi Le Guilcher"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Future Friends/Image/CreditsName (1)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Future Friends/Image/CreditsName (1)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.2db526d03f"
+msgid "Bethany Winters"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Future Friends/Image/CreditsName (2)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Future Friends/Image/CreditsName (2)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.5dc40ba1d1"
+msgid "Caitlin Reid"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Future Friends/Image/CreditsName (3)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Future Friends/Image/CreditsName (3)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.b3e35798ab"
+msgid "Charlie Lebrun\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Future Friends/Image/CreditsName (4)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Future Friends/Image/CreditsName (4)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.95f4fc8d5f"
+msgid "Grace Curtis\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Future Friends/Image/CreditsName (5)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Future Friends/Image/CreditsName (5)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.243103c6b5"
+msgid "Kris Wingfield-Bennett\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Future Friends/Image/CreditsName (6)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Future Friends/Image/CreditsName (6)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.51a068fa5e"
+msgid "Thomas Reisenegger\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Future Friends/Image/CreditsName (7)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Future Friends/Image/CreditsName (7)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.d7b1911d44"
+msgid "Henry Stockdale\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Future Friends/TitleBanner (3)/Text (TMP)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Future Friends/TitleBanner (3)/Text (TMP)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.9483838d61"
+msgid "Future Friends Games (PR)"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/HBG/CreditsRoleLabel
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/HBG/CreditsRoleLabel
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.da8061cdba"
+msgid "Annika Maar"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/HBG/CreditsRoleLabel (1)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/HBG/CreditsRoleLabel (1)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.ba5b0e0276"
+msgid "Joni Levinkind\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/HBG/CreditsRoleLabel (1)/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/HBG/CreditsRoleLabel (1)/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: IndieFlower-Regular SDF
+msgctxt "static.17fde83969"
+msgid "Technical Director, Programming, Game Design\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/HBG/CreditsRoleLabel (2)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/HBG/CreditsRoleLabel (2)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.652d6ef39a"
+msgid "Caroline Buchmann\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/HBG/CreditsRoleLabel (2)/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/HBG/CreditsRoleLabel (2)/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: IndieFlower-Regular SDF
+msgctxt "static.80efa2c23f"
+msgid "Concept Art, 2D Art, Animation\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/HBG/CreditsRoleLabel (3)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/HBG/CreditsRoleLabel (3)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.fad26aa769"
+msgid "Florian Gelzenleuchter\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/HBG/CreditsRoleLabel (3)/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/HBG/CreditsRoleLabel (3)/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: IndieFlower-Regular SDF
+msgctxt "static.c3c6736db4"
+msgid "Technical Art, 3D Art, Lighting\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/HBG/CreditsRoleLabel (4)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/HBG/CreditsRoleLabel (4)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.bed3f831f1"
+msgid "Marie Havemann"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/HBG/CreditsRoleLabel (4)/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/HBG/CreditsRoleLabel (4)/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: IndieFlower-Regular SDF
+msgctxt "static.d4732c2258"
+msgid "Sound Design\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/HBG/CreditsRoleLabel (5)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/HBG/CreditsRoleLabel (5)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.b1291afca7"
+msgid "Svyatoslav Petrov\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/HBG/CreditsRoleLabel (5)/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/HBG/CreditsRoleLabel (5)/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: IndieFlower-Regular SDF
+msgctxt "static.6d96b4f862"
+msgid "Music\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/HBG/CreditsRoleLabel/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/HBG/CreditsRoleLabel/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: IndieFlower-Regular SDF
+msgctxt "static.26bc6316de"
+msgid "Creative Director, Story, Game Design, 2D Art, Animation\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/HBG/TitleBanner/Text (TMP)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/HBG/TitleBanner/Text (TMP)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.5c35eb8daf"
+msgid "Happy Broccoli Games"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Musicians/CreditsRoleLabel (4)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Musicians/CreditsRoleLabel (4)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.8f50fa71b8"
+msgid "Irina Markevich \n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Musicians/CreditsRoleLabel (4)/CreditsName
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Musicians/CreditsRoleLabel (6)/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Musicians/CreditsRoleLabel (4)/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Musicians/CreditsRoleLabel (6)/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: IndieFlower-Regular SDF
+msgctxt "static.fca68cd4b1"
+msgid "Violin\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Musicians/CreditsRoleLabel (6)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Musicians/CreditsRoleLabel (6)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.b03e2a5126"
+msgid "Oleks Bozhyk \n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Musicians/CreditsRoleLabel (7)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Musicians/CreditsRoleLabel (7)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.fc0fba2fc9"
+msgid "Dmytro Faustov \n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Musicians/CreditsRoleLabel (7)/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Musicians/CreditsRoleLabel (7)/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: IndieFlower-Regular SDF
+msgctxt "static.cc302f8872"
+msgid "Clarinet/Saxophones\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Musicians/CreditsRoleLabel (8)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Musicians/CreditsRoleLabel (8)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.bb470674e8"
+msgid "Polina Faustova"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Musicians/CreditsRoleLabel (8)/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Musicians/CreditsRoleLabel (8)/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: IndieFlower-Regular SDF
+msgctxt "static.705c9442a0"
+msgid "Cello"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Musicians/CreditsRoleLabel (9)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Musicians/CreditsRoleLabel (9)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.fb99a4186d"
+msgid "Luis V."
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Musicians/CreditsRoleLabel (9)/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Musicians/CreditsRoleLabel (9)/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: IndieFlower-Regular SDF
+msgctxt "static.13cfc6c3a9"
+msgid "Flute\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Musicians/TitleBanner (1)/Text (TMP)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Musicians/TitleBanner (1)/Text (TMP)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.2723c821de"
+msgid "Musicians"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Plugins/Image/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Plugins/Image/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.00e645de63"
+msgid "Fast Outline\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Plugins/Image/CreditsName (1)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Plugins/Image/CreditsName (1)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.cebb8f42a7"
+msgid "Demigiant DOTween"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Plugins/Image/CreditsName (2)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Plugins/Image/CreditsName (2)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.87f5bf93dd"
+msgid "Febucci Text Animator"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Plugins/Image/CreditsName (3)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Plugins/Image/CreditsName (3)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.31161be0fd"
+msgid "Dustyroom Flat Kit"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Plugins/Image/CreditsName (6)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Plugins/Image/CreditsName (6)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.13a5705b3b"
+msgid "FMOD Studio by Firelight Technologies Pty Ltd."
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Plugins/TitleBanner (4)/Text (TMP)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Plugins/TitleBanner (4)/Text (TMP)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+#. Same English as: Credits.Plugins
+msgctxt "static.ab2e26dd8b"
+msgid "Plugins"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/CreditsRoleLabel (8)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/CreditsRoleLabel (8)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+#. Same English as: Demo.Thanks
+msgctxt "static.066358e943"
+msgid "Thanks for playing!"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/CreditsRoleLabel (8)/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/CreditsRoleLabel (8)/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: IndieFlower-Regular SDF
+msgctxt "static.b28b36949d"
+msgid "Emma Levin"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/Image/CreditsName (2)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/Image/CreditsName (2)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.2ae2bb577d"
+msgid "Jonathan Howe"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/Image/CreditsName (21)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/Image/CreditsName (21)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.fbdd0b1160"
+msgid ""
+"Henry Scott \n"
+"<size=26>(Game Sounds)\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/Image/CreditsName (22)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/Image/CreditsName (22)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.69ac7721e2"
+msgid "Tessa Clemens\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/Image/CreditsName (23)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/Image/CreditsName (23)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.ad838fb191"
+msgid "Nino Schwarz\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/Image/CreditsName (24)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/Image/CreditsName (24)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.94223cb7a3"
+msgid "Timo Falcke\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/Image/CreditsName (25)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/Image/CreditsName (25)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.841cbfc849"
+msgid "Jo-Mei Games"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/Image/CreditsName (26)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/Image/CreditsName (26)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.5dd924579b"
+msgid "Dennie \"ambeeins_door\""
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/Image/CreditsName (27)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/Image/CreditsName (27)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.ebb0d07dac"
+msgid "Oreo the cat"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/Image/CreditsName (28)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/Image/CreditsName (28)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.baf9c78cf3"
+msgid "Ben Woolley\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/Image/CreditsName (29)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/Image/CreditsName (29)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.c039859842"
+msgid "Kate Hann\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/Image/CreditsName (30)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/Image/CreditsName (30)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.a2fa2790c1"
+msgid "Marleen Maar\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/Image/CreditsName (31)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/Image/CreditsName (31)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.c32f8cd178"
+msgid "Fynn Levy\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/Image/CreditsName (32)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/Image/CreditsName (32)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.4aefba93a8"
+msgid "Alicia Cofalla"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/Image/CreditsName (33)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/Image/CreditsName (33)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.5670d4a793"
+msgid "Barbara Langa"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/Image/CreditsName (34)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/Image/CreditsName (34)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.ec75633a89"
+msgid "Mellow & Kiwi"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/Image/CreditsName (5)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/Image/CreditsName (5)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.4e091cb0f3"
+msgid "Tumult Kollektiv"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/Image/CreditsName - Oreo
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/Image/CreditsName - Oreo
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.a543651953"
+msgid "To our families\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/TitleBanner (5)/Text (TMP)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/SpecialThanks/TitleBanner (5)/Text (TMP)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+#. Same English as: Credits.Thanks
+msgctxt "static.1e13913c68"
+msgid "Special Thanks"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (10)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (10)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.8f37275b76"
+msgid "Billie Fulford-Brown\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (10)/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (10)/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: IndieFlower-Regular SDF
+#. Same English as: ACT1_thera_options_START_option_4, Hannah
+msgctxt "static.da427397a1"
+msgid "Hannah"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (11)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (11)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.bf3bdfdf6f"
+msgid "Nathan Chatelier\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (11)/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (11)/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: IndieFlower-Regular SDF
+msgctxt "static.26cc006d25"
+msgid "Dr Goodwin"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (12)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (12)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.a85758b664"
+msgid "Sean Chiplock\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (12)/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (12)/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: IndieFlower-Regular SDF
+msgctxt "static.9c9a7eb4b0"
+msgid "Uncle Alan"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (4)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (4)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.c53e7e93b7"
+msgid "Kathryn Vinclaire\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (4)/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (4)/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: IndieFlower-Regular SDF
+msgctxt "static.08d1eea7f8"
+msgid "Voice Casting\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (5)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (5)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.bf1fbda2f7"
+msgid "Annika Maar\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (5)/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (5)/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: IndieFlower-Regular SDF
+msgctxt "static.b8fc880b5d"
+msgid "Voice Direction\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (6)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (6)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.49bddfc897"
+msgid "Jane Wing\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (6)/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (6)/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: IndieFlower-Regular SDF
+msgctxt "static.9b2c74f82e"
+msgid "Grandma Agnes"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (7)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (7)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.1b269e5839"
+msgid "Corinne Wilkinson\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (7)/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (7)/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: IndieFlower-Regular SDF
+#. Same English as: Jess
+msgctxt "static.9f2e533e2d"
+msgid "Jess"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (8)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (8)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.8571a51dd8"
+msgid "Jess Nesling\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (8)/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (8)/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: IndieFlower-Regular SDF
+msgctxt "static.33dca1c0c1"
+msgid "Susan"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (9)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (9)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.6054743b50"
+msgid "Verity Uma Johnson\n"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (9)/CreditsName
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/CreditsRoleLabel (9)/CreditsName
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: IndieFlower-Regular SDF
+#. Same English as: ACT1_thera_options_START_option_2, Millie
+msgctxt "static.ff4d9f7251"
+msgid "Millie"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/TitleBanner (1)/Text (TMP)
+#. Where: Scene_Services: Canvases/CreditsCanvas/BG/Scroll View/Viewport/Content/PositionParent/Voice Acting/TitleBanner (1)/Text (TMP)
+#. Credits: leave names untranslated (English is kept), translate role and section titles
+#. Font: GochiHand-Regular SDF
+msgctxt "static.97b238b90f"
+msgid "Voice Acting"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: StartMenuCanvas/BuildLabel
+#. Where: Scene_Services: Canvases/PauseMenuCanvas/BuildLabel
+#. Font: GochiHand-Regular SDF
+msgctxt "static.f08d5a927d"
+msgid "Demo Build 0.1.5"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_MainMenu: StartMenuCanvas/DisclaimerBox/Text (TMP)
+#. Font: IndieFlower-Regular SDF
+msgctxt "static.e4f6ce7541"
+msgid "Full game releasing on December 3rd!"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_Services: Canvases/CutsceneDialogueCanvas/CutsceneBox/LabelBoxShadow/NameLabel
+#. Font: GochiHand-Regular SDF
+msgctxt "static.e30bb6b05b"
+msgid "Duck"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_Services: Canvases/CutsceneDialogueCanvas/CutsceneBox/OptionsMask/OptionsList/OptionButton (1)/Text (TMP)
+#. Where: Scene_Services: Canvases/CutsceneDialogueCanvas/CutsceneBox/OptionsMask/OptionsList/OptionButton (2)/Text (TMP)
+#. Where: Scene_Services: Canvases/CutsceneDialogueCanvas/CutsceneBox/OptionsMask/OptionsList/OptionButton (3)/Text (TMP)
+#. Where: Scene_Services: Canvases/CutsceneDialogueCanvas/CutsceneBox/OptionsMask/OptionsList/OptionButton/Text (TMP)
+#. Font: GochiHand-Regular SDF
+msgctxt "static.bc5a5d268d"
+msgid "Wo, I'd rather"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_Services: Canvases/CutsceneDialogueCanvas/CutsceneBox/TextBox
+#. Font: IndieFlower-Regular SDF
+msgctxt "static.006003f496"
+msgid "really long sentence goes here to test if the text box is working correctly and so we can see that for sure by typing out this long message"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_Services: Canvases/FadeAnimationCanvas/FadeAnimation/DuckFactText
+#. Font: ?
+msgctxt "static.e89e30a26e"
+msgid ""
+"Duck fact goes here.\n"
+"Duck fact goes here."
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_Services: Canvases/InspectScreenCanvas/LeftButton/Text (TMP)
+#. Where: Scene_Services: Canvases/PlayerMenuCanvas/BookBG/bookmark_area/LeftButton/Text (TMP)
+#. Where: Scene_Services: Canvases/SettingsCanvas/SettingsMenu/bookmark_area/LeftButton/Text (TMP)
+#. Font: GochiHand-Regular SDF
+msgctxt "static.2d19585e07"
+msgid "LB"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_Services: Canvases/InspectScreenCanvas/RightButton/Text (TMP)
+#. Where: Scene_Services: Canvases/PlayerMenuCanvas/BookBG/bookmark_area/RightButton/Text (TMP)
+#. Where: Scene_Services: Canvases/SettingsCanvas/SettingsMenu/bookmark_area/RightButton/Text (TMP)
+#. Font: GochiHand-Regular SDF
+msgctxt "static.38026d409f"
+msgid "RB"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: Scene_Services: Canvases/SettingsCanvas/RebindMenu/Scroll View/Viewport/Content/RebindButton (1)/Text (TMP)
+#. Where: Scene_Services: Canvases/SettingsCanvas/RebindMenu/Scroll View/Viewport/Content/RebindButton (1)/secondary button/Text (TMP) (1)
+#. Where: Scene_Services: Canvases/SettingsCanvas/RebindMenu/Scroll View/Viewport/Content/RebindButton (10)/Text (TMP)
+#. Where: Scene_Services: Canvases/SettingsCanvas/RebindMenu/Scroll View/Viewport/Content/RebindButton (10)/secondary button/Text (TMP) (1)
+#. Where: Scene_Services: Canvases/SettingsCanvas/RebindMenu/Scroll View/Viewport/Content/RebindButton (11)/Text (TMP)
+#. Where: Scene_Services: Canvases/SettingsCanvas/RebindMenu/Scroll View/Viewport/Content/RebindButton (11)/secondary button/Text (TMP) (1)
+#. Where: Scene_Services: Canvases/SettingsCanvas/RebindMenu/Scroll View/Viewport/Content/RebindButton (12)/Text (TMP)
+#. Where: Scene_Services: Canvases/SettingsCanvas/RebindMenu/Scroll View/Viewport/Content/RebindButton (12)/secondary button/Text (TMP) (1)
+#. Where: Scene_Services: Canvases/SettingsCanvas/RebindMenu/Scroll View/Viewport/Content/RebindButton (2)/Text (TMP)
+#. Where: Scene_Services: Canvases/SettingsCanvas/RebindMenu/Scroll View/Viewport/Content/RebindButton (2)/secondary button/Text (TMP) (1)
+#. Where: Scene_Services: Canvases/SettingsCanvas/RebindMenu/Scroll View/Viewport/Content/RebindButton (3)/Text (TMP)
+#. Where: Scene_Services: Canvases/SettingsCanvas/RebindMenu/Scroll View/Viewport/Content/RebindButton (3)/secondary button/Text (TMP) (1)
+#. Where: Scene_Services: Canvases/SettingsCanvas/RebindMenu/Scroll View/Viewport/Content/RebindButton (4)/Text (TMP)
+#. Where: Scene_Services: Canvases/SettingsCanvas/RebindMenu/Scroll View/Viewport/Content/RebindButton (4)/secondary button/Text (TMP) (1)
+#. Where: Scene_Services: Canvases/SettingsCanvas/RebindMenu/Scroll View/Viewport/Content/RebindButton (7)/Text (TMP)
+#. Where: Scene_Services: Canvases/SettingsCanvas/RebindMenu/Scroll View/Viewport/Content/RebindButton (7)/secondary button/Text (TMP) (1)
+#. Where: Scene_Services: Canvases/SettingsCanvas/RebindMenu/Scroll View/Viewport/Content/RebindButton (8)/Text (TMP)
+#. Where: Scene_Services: Canvases/SettingsCanvas/RebindMenu/Scroll View/Viewport/Content/RebindButton (8)/secondary button/Text (TMP) (1)
+#. Where: Scene_Services: Canvases/SettingsCanvas/RebindMenu/Scroll View/Viewport/Content/RebindButton (9)/Text (TMP)
+#. Where: Scene_Services: Canvases/SettingsCanvas/RebindMenu/Scroll View/Viewport/Content/RebindButton (9)/secondary button/Text (TMP) (1)
+#. Where: Scene_Services: Canvases/SettingsCanvas/RebindMenu/Scroll View/Viewport/Content/RebindButton/Text (TMP)
+#. Where: Scene_Services: Canvases/SettingsCanvas/RebindMenu/Scroll View/Viewport/Content/RebindButton/secondary button/Text (TMP) (1)
+#. Where: Scene_Services: Canvases/SettingsCanvas/SettingsMenu/InputMenu/SensitivityButton/Text (TMP)
+#. Where: Scene_Services: Canvases/SettingsCanvas/SettingsMenu/VideoMenu/FOVButton/Text (TMP)
+#. Where: Scene_Services: Canvases/SettingsCanvas/SettingsMenu/VideoMenu/ResolutionButton/Text (TMP)
+#. Font: IndieFlower-Regular SDF, Raleway-Bold SDF
+#. LocalizableTMPText has ignoreLocalisation set
+#. Same English as: Settings.Settings, Start.Menu.Options
+msgctxt "static.c7f73bb54d"
+msgid "Settings"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: sharedassets2.assets: NotificationBox/Text (TMP)
+#. Font: GochiHand-Regular SDF
+#. LocalizableTMPText has ignoreLocalisation set
+msgctxt "static.c3724e7423"
+msgid "Birthday added to clues go to long place"
+msgstr ""
+
+#. Static text: no localization key in the game. The plugin swaps it when the on-screen text equals the English exactly. Line breaks allowed.
+#. Where: sharedassets2.assets: QuizButtonImage/Text (TMP)
+#. Font: LiberationSans SDF
+msgctxt "static.28578faf00"
+msgid "New Text"
+msgstr ""

@@ -82,10 +82,16 @@ settings menu.
   - **Static scene text** (`tools/scan_text.py`): of 714 TMP components,
     387 are localized; 278 with letters have no `LocalizableTMPText` (or
     have `ignoreLocalisation`), so they never go through localization:
-    **131 unique texts**, mostly 2–5 words, almost all in `level2` and
-    `level4` (shared, probably one prefab), in GochiHand / IndieFlower
-    (handwriting). Only 10 match a UI or dialogue string. Some may be
-    placeholders overwritten by code at runtime.
+    **131 unique texts**. By object path: the **credits** (~110, same
+    prefab in `Scene_Services` = `level2` and `Scene_MainMenu` =
+    `level4`), the key-rebinding menu (22), the cutscene box (6), a few
+    in-world texts (money labels in `Intro_Hallway`, attic security panel,
+    sheep password screen, dream forest prompts, Millie's monitor) and
+    debug canvases (console, FPS, demo: skipped). Handwriting fonts
+    (GochiHand / IndieFlower). Some may be placeholders overwritten by
+    code at runtime.
+  - The opening scenes (`Intro_Car/Outside/Hallway` = `level6`–`8`) have
+    21 handwritten TMP texts, 19 already localized through UI keys.
   - 9 `LocalizableTMPText` keys set in scenes are missing from
     `EnglishUI` (also broken in English, so not ours to fix).
   - **Hard-coded strings** (`tools/scan_code.py`): nothing in English
@@ -203,13 +209,20 @@ All in `tools/`, run with `uv run` (see README).
 - [x] Hard-coded English strings: none on PC (see Findings).
 - [ ] Optional: `%` typography (`42 %` with U+00A0) in the 5 percentage
       labels, by postfixing their setters. Low priority.
-- [ ] **Static scene text** (131 unique texts, see Findings). To decide:
-      worth translating? If yes: `scan_text.py` exports them to a
-      `po/static.po` (msgctxt = English text, or file + object id); the
-      plugin, on scene load and on language change, replaces the text of
-      TMP components without `LocalizableTMPText` whose text matches, and
-      restores English when switching back. Check in game first which
-      ones code overwrites anyway.
+- [ ] **Static scene text** (see Findings). **Decided: translate.**
+  - [x] Extraction: `extract.py` writes `en/pot/static.pot` (125 texts
+        after skipping debug canvases), msgctxt = `static.` + first 10 hex
+        of SHA-1 of the exact English text; comments give scene + object
+        path, font, credits / ASCII-only / duplicate notes. `build.py`
+        writes `fr/static.csv` (line breaks allowed, escaped as `\n`).
+        A changed English text gets a new key (old one goes obsolete, not
+        fuzzy).
+  - [ ] Plugin: on scene load and on language change, for TMP components
+        without an active `LocalizableTMPText`, hash the text and swap in
+        the French; restore English when switching back. Also catch text
+        set later (e.g. credits opened from the menu).
+  - [ ] Check in game which ones code overwrites anyway (rebind menu,
+        cutscene box look like placeholders).
 - **Decided: don't default to French.** The game stays in English until
   the player picks French in the settings, even on a French system.
 - [x] Config: `LogMissingKeys` (prints keys not found in `fr`) to track
