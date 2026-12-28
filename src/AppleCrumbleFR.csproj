@@ -26,6 +26,7 @@
     <ItemGroup>
       <FrData Include="$(MSBuildProjectDirectory)/../fr/**/*" />
     </ItemGroup>
+    <RemoveDir Directories="$(GameDir)/BepInEx/plugins/AppleCrumbleFR/fr" />
     <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(GameDir)/BepInEx/plugins/AppleCrumbleFR" />
     <Copy SourceFiles="@(FrData)" DestinationFolder="$(GameDir)/BepInEx/plugins/AppleCrumbleFR/fr/%(RecursiveDir)" />
   </Target>

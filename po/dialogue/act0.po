@@ -1,0 +1,418 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Apple Crumble 1.0.11\n"
+"POT-Creation-Date: 2026-12-28 14:10+0000\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. Choice option
+#. Cutscene, section START
+#: act0/ACT0_NPC_options.txt:15
+msgctxt "ACT0_NPC_options_START_option_1"
+msgid "Talk"
+msgstr ""
+
+#. Choice option
+#. Cutscene, section START
+#: act0/ACT0_NPC_options.txt:17
+msgctxt "ACT0_NPC_options_START_option_2"
+msgid "Ask about..."
+msgstr ""
+
+#. Choice option
+#. Cutscene, section START
+#: act0/ACT0_NPC_options.txt:19
+msgctxt "ACT0_NPC_options_START_option_3"
+msgid "Nevermind"
+msgstr ""
+
+#. Grandma (Normal)
+#. Monologue, section START
+#: act0/ACT0_cutscene_intro_01.txt:13
+msgctxt "ACT0_cutscene_intro_01_GRA_01"
+msgid "Oh, it's... quite foggy today."
+msgstr "Oh, il y a… beaucoup de brouillard aujourd’hui."
+
+#. Grandma (Normal)
+#. Monologue, section START
+#: act0/ACT0_cutscene_intro_01.txt:17
+msgctxt "ACT0_cutscene_intro_01_GRA_02"
+msgid "Jess, make sure you hold onto that apple crumble."
+msgstr "Jess, fais bien attention à ce crumble aux pommes."
+
+#. Jess (Normal)
+#. Monologue, section START
+#: act0/ACT0_cutscene_intro_01.txt:19
+msgctxt "ACT0_cutscene_intro_01_JES_03"
+msgid "Sure thing, Grandma!"
+msgstr "Promis, Mamie !"
+
+#. Jess (Normal)
+#. Cutscene, section START
+#: act0/ACT0_cutscene_intro_02.txt:13
+msgctxt "ACT0_cutscene_intro_02_JES_01"
+msgid "Alright, we made it."
+msgstr ""
+
+#. Jess (Happy)
+#. Cutscene, section START
+#: act0/ACT0_cutscene_intro_02.txt:17
+msgctxt "ACT0_cutscene_intro_02_JES_02"
+msgid "It's your old place!"
+msgstr ""
+
+#. Jess (Normal)
+#. Cutscene, section START
+#: act0/ACT0_cutscene_intro_02.txt:19
+msgctxt "ACT0_cutscene_intro_02_JES_03"
+msgid "Do you miss it?"
+msgstr ""
+
+#. Grandma (Normal)
+#. Cutscene, section START
+#: act0/ACT0_cutscene_intro_02.txt:21
+msgctxt "ACT0_cutscene_intro_02_GRA_04"
+msgid "Hm-mh."
+msgstr ""
+
+#. Jess (Normal)
+#. Cutscene, section START
+#: act0/ACT0_cutscene_intro_02.txt:23
+msgctxt "ACT0_cutscene_intro_02_JES_05"
+msgid "Are you excited for your birthday?!"
+msgstr ""
+
+#. Jess (Happy)
+#. Cutscene, section START
+#: act0/ACT0_cutscene_intro_02.txt:25
+msgctxt "ACT0_cutscene_intro_02_JES_06"
+msgid "Everyone's gonna be there!"
+msgstr ""
+
+#. Jess (Normal)
+#. Cutscene, section START
+#: act0/ACT0_cutscene_intro_02.txt:27
+msgctxt "ACT0_cutscene_intro_02_JES_07"
+msgid "You're turning 84, right?"
+msgstr ""
+
+#. Grandma (Sad)
+#. Cutscene, section START
+#: act0/ACT0_cutscene_intro_02.txt:29
+msgctxt "ACT0_cutscene_intro_02_GRA_08"
+msgid "Oh Jess... I don't have a good feeling about this."
+msgstr ""
+
+#. Grandma (Sad)
+#. Cutscene, section START
+#: act0/ACT0_cutscene_intro_02.txt:31
+msgctxt "ACT0_cutscene_intro_02_GRA_09"
+msgid "Something... doesn't feel right."
+msgstr ""
+
+#. Jess (Surprised)
+#. Cutscene, section START
+#: act0/ACT0_cutscene_intro_02.txt:33
+msgctxt "ACT0_cutscene_intro_02_JES_10"
+msgid "Wha-...?"
+msgstr ""
+
+#. Mom (Normal)
+#. Cutscene, section START
+#: act0/ACT0_cutscene_intro_02.txt:37
+msgctxt "ACT0_cutscene_intro_02_MOM_11"
+msgid "Jess, so you did make it. Good."
+msgstr ""
+
+#. Mom (Happy)
+#. Cutscene, section START
+#: act0/ACT0_cutscene_intro_02.txt:41
+msgctxt "ACT0_cutscene_intro_02_MOM_12"
+msgid "Happy Easter!"
+msgstr ""
+
+#. Mom (Happy)
+#. Cutscene, section START
+#: act0/ACT0_cutscene_intro_02.txt:43
+msgctxt "ACT0_cutscene_intro_02_MOM_13"
+msgid "This year I've set up an even better Easter egg hunt for you girls!"
+msgstr ""
+
+#. Mom (Normal)
+#. Cutscene, section START
+#. Inner monologue (leading '_')
+#: act0/ACT0_cutscene_intro_02.txt:45
+msgctxt "ACT0_cutscene_intro_02_MOM_14"
+msgid "_Even if you're not gonna appreciate it..."
+msgstr ""
+
+#. Jess (Angry)
+#. Cutscene, section START
+#: act0/ACT0_cutscene_intro_02.txt:49
+msgctxt "ACT0_cutscene_intro_02_JES_15"
+msgid "Mum...! Aren't you going to say \"Happy Birthday\" to Grandma?"
+msgstr ""
+
+#. Mom (Normal)
+#. Cutscene, section START
+#: act0/ACT0_cutscene_intro_02.txt:53
+msgctxt "ACT0_cutscene_intro_02_MOM_16"
+msgid "......"
+msgstr ""
+
+#. Mom (Surprised)
+#. Cutscene, section START
+#: act0/ACT0_cutscene_intro_02.txt:55
+msgctxt "ACT0_cutscene_intro_02_MOM_17"
+msgid "...Yes, of course."
+msgstr ""
+
+#. Mom (Surprised)
+#. Cutscene, section START
+#: act0/ACT0_cutscene_intro_02.txt:57
+msgctxt "ACT0_cutscene_intro_02_MOM_18"
+msgid "Happy birthday, Grandma."
+msgstr ""
+
+#. Mom (Normal)
+#. Cutscene, section START
+#: act0/ACT0_cutscene_intro_02.txt:61
+msgctxt "ACT0_cutscene_intro_02_MOM_19"
+msgid "Oh, Jess..."
+msgstr ""
+
+#. Mom (Normal)
+#. Cutscene, section START
+#: act0/ACT0_cutscene_intro_02.txt:63
+msgctxt "ACT0_cutscene_intro_02_MOM_20"
+msgid "A letter came for you."
+msgstr ""
+
+#. Mom (Normal)
+#. Cutscene, section START
+#: act0/ACT0_cutscene_intro_02.txt:65
+msgctxt "ACT0_cutscene_intro_02_MOM_21"
+msgid "I put it in the cupboard right here."
+msgstr ""
+
+#. Mom (Surprised)
+#. Cutscene, section START
+#: act0/ACT0_cutscene_intro_02.txt:69
+msgctxt "ACT0_cutscene_intro_02_MOM_22"
+msgid "WAAAIT!!"
+msgstr ""
+
+#. Mom (Angry)
+#. Cutscene, section START
+#: act0/ACT0_cutscene_intro_02.txt:71
+msgctxt "ACT0_cutscene_intro_02_MOM_23"
+msgid "Take off your grubby shoes before you come in."
+msgstr ""
+
+#. Jess (Sad)
+#. Cutscene, section START
+#: act0/ACT0_cutscene_intro_02.txt:73
+msgctxt "ACT0_cutscene_intro_02_JES_24"
+msgid "Yeah, yeah..."
+msgstr ""
+
+#. Jess (Normal)
+#. Cutscene, section START
+#: act0/ACT0_cutscene_intro_02.txt:77
+msgctxt "ACT0_cutscene_intro_02_JES_25"
+msgid "They're not going to have anything prepared for Grandma's birthday, I bet."
+msgstr ""
+
+#. Jess (Normal)
+#. Cutscene, section START
+#: act0/ACT0_cutscene_intro_02.txt:79
+msgctxt "ACT0_cutscene_intro_02_JES_26"
+msgid "Hmm, Mum should have some decoration lying around somewhere..."
+msgstr ""
+
+#. Jess (Normal)
+#. Monologue, section START
+#: act0/ACT0_front_door_locked.txt:11
+msgctxt "ACT0_front_door_locked_JES_01"
+msgid "I'm not leaving yet."
+msgstr ""
+
+#. Jess (Normal)
+#. Monologue, section SHOES
+#: act0/ACT0_hallway_door_locked.txt:17
+msgctxt "ACT0_hallway_door_locked_JES_01"
+msgid "I should take off my shoes first."
+msgstr ""
+
+#. Jess (Normal)
+#. Monologue, section SHOES
+#: act0/ACT0_hallway_door_locked.txt:19
+msgctxt "ACT0_hallway_door_locked_JES_02"
+msgid "Mum will kill me."
+msgstr ""
+
+#. Jess (Normal)
+#. Monologue, section LETTER
+#: act0/ACT0_hallway_door_locked.txt:33
+msgctxt "ACT0_hallway_door_locked_JES_03"
+msgid "Where was my letter again?"
+msgstr ""
+
+#. Jess (Normal)
+#. Monologue, section LETTER
+#: act0/ACT0_hallway_door_locked.txt:35
+msgctxt "ACT0_hallway_door_locked_JES_04"
+msgid "Mum said she left it somewhere near the front door."
+msgstr ""
+
+#. Jess (Normal)
+#. Monologue, section BDAY
+#: act0/ACT0_hallway_door_locked.txt:49
+msgctxt "ACT0_hallway_door_locked_JES_05"
+msgid "I wanna find the birthday decorations before I have to face everyone."
+msgstr ""
+
+#. Jess (Normal)
+#. Monologue, section NEXT
+#: act0/ACT0_hallway_door_locked.txt:63
+msgctxt "ACT0_hallway_door_locked_JES_06"
+msgid "I'd love to get out of here...-"
+msgstr ""
+
+#. Jess (Sad)
+#. Monologue, section NEXT
+#: act0/ACT0_hallway_door_locked.txt:65
+msgctxt "ACT0_hallway_door_locked_JES_07"
+msgid "-...but I can't leave Grandma alone!"
+msgstr ""
+
+#. Jess (Normal)
+#. Monologue, section START
+#: act0/ACT0_lookat_hallway_painting.txt:11
+msgctxt "ACT0_lookat_hallway_painting_JES_01"
+msgid "Interesting color choice, Mum."
+msgstr ""
+
+#. Mom (Surprised)
+#. Monologue, section START
+#: act0/ACT0_lookat_hallway_painting.txt:15
+msgctxt "ACT0_lookat_hallway_painting_MOM_02"
+msgid "<shake>WHAT?!"
+msgstr ""
+
+#. Jess (Sad)
+#. Monologue, section START
+#: act0/ACT0_lookat_hallway_painting.txt:17
+msgctxt "ACT0_lookat_hallway_painting_JES_03"
+msgid "Nothing!"
+msgstr ""
+
+#. Jess (Sad)
+#. Monologue, section START
+#: act0/ACT0_lookat_hallway_painting.txt:19
+msgctxt "ACT0_lookat_hallway_painting_JES_04"
+msgid "Just talking to myself!"
+msgstr ""
+
+#. Mom (Normal)
+#. Monologue, section START
+#: act0/ACT0_lookat_hallway_painting.txt:23
+msgctxt "ACT0_lookat_hallway_painting_MOM_05"
+msgid "Okay!"
+msgstr ""
+
+#. Jess (Normal)
+#. Monologue, section NEXT
+#. Inner monologue (leading '_')
+#: act0/ACT0_lookat_hallway_painting.txt:37
+msgctxt "ACT0_lookat_hallway_painting_JES_06"
+msgid "_Mum really does have ears everywhere..."
+msgstr ""
+
+#. Jess (Happy)
+#. Monologue, section START
+#: act0/ACT0_pickup_book_business.txt:11
+msgctxt "ACT0_pickup_book_business_JES_01"
+msgid "*She giggles."
+msgstr ""
+
+#. Jess (Happy)
+#. Monologue, section START
+#: act0/ACT0_pickup_book_business.txt:13
+msgctxt "ACT0_pickup_book_business_JES_02"
+msgid "Really, Hannah?!"
+msgstr ""
+
+#. Jess (Normal)
+#. Monologue, section START
+#: act0/ACT0_pickup_book_business.txt:15
+msgctxt "ACT0_pickup_book_business_JES_03"
+msgid "Is this where you get the inspiration for your mantras?"
+msgstr ""
+
+#. Jess (Sad)
+#. Monologue, section START
+#: act0/ACT0_pickup_letter.txt:11
+msgctxt "ACT0_pickup_letter_JES_01"
+msgid "Of course Mum already opened the letter."
+msgstr ""
+
+#. Jess (Normal)
+#. Monologue, section START
+#: act0/ACT0_pickup_shoe_hannah.txt:11
+msgctxt "ACT0_pickup_shoe_hannah_JES_01"
+msgid "Hannah must spend a long time finding the most boring shoes possible."
+msgstr ""
+
+#. Jess (Sad)
+#. Monologue, section START
+#: act0/ACT0_pickup_shoe_millie.txt:11
+msgctxt "ACT0_pickup_shoe_millie_JES_01"
+msgid "How does Millie get all that gum on her shoes?"
+msgstr ""
+
+#. Jess (Sad)
+#. Monologue, section START
+#: act0/ACT0_pickup_shoe_mom.txt:11
+msgctxt "ACT0_pickup_shoe_mom_JES_01"
+msgid "Mum always buys shoes and then never wears them."
+msgstr ""
+
+#. Jess (Surprised)
+#. Monologue, section START
+#: act0/ACT0_pickup_usb_stick.txt:13
+msgctxt "ACT0_pickup_usb_stick_JES_01"
+msgid "Keep away from... me?!"
+msgstr ""
+
+#. Jess (Sad)
+#. Cutscene, section START
+#: act0/ACT0_pickup_usb_stick_after.txt:13
+msgctxt "ACT0_pickup_usb_stick_after_JES_01"
+msgid "I need to get a look at this on my PC..."
+msgstr ""
+
+#. Jess (Sad)
+#. Cutscene, section START
+#: act0/ACT0_pickup_usb_stick_after.txt:15
+msgctxt "ACT0_pickup_usb_stick_after_JES_02"
+msgid "It should still be in my old bedroom."
+msgstr ""
+
+#. Jess (Sad)
+#. Cutscene, section START
+#: act0/ACT0_pickup_usb_stick_after.txt:17
+msgctxt "ACT0_pickup_usb_stick_after_JES_03"
+msgid "I guess Mum is keeping the birthday decorations somewhere else."
+msgstr ""
+
+#. Jess (Normal)
+#. Monologue, section START
+#: act0/ACT0_putdown_shoe_own.txt:11
+msgctxt "ACT0_putdown_shoe_own_JES_01"
+msgid "I don't know why she thinks she has to tell me to take my shoes off every time."
+msgstr ""

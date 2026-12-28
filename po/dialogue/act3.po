@@ -1,0 +1,1711 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Apple Crumble 1.0.11\n"
+"POT-Creation-Date: 2026-12-28 14:10+0000\n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. Jess (Surprised)
+#. Monologue, section START
+#: act3/ACT3_attic_ancient_coins.txt:11
+msgctxt "ACT3_attic_ancient_coins_JES_01"
+msgid "Did Millie steal this...?"
+msgstr ""
+
+#. Jess (Normal)
+#. Monologue, section START
+#: act3/ACT3_attic_butterfly.txt:11
+msgctxt "ACT3_attic_butterfly_JES_01"
+msgid "Looks real."
+msgstr ""
+
+#. Jess (Surprised)
+#. Monologue, section START
+#: act3/ACT3_attic_cigarettes.txt:11
+msgctxt "ACT3_attic_cigarettes_JES_01"
+msgid "*She gasps."
+msgstr ""
+
+#. Jess (Surprised)
+#. Monologue, section START
+#: act3/ACT3_attic_cigarettes.txt:13
+msgctxt "ACT3_attic_cigarettes_JES_02"
+msgid "Millie SMOKES?!?"
+msgstr ""
+
+#. Jess (Sad)
+#. Monologue, section START
+#: act3/ACT3_attic_cigarettes.txt:15
+msgctxt "ACT3_attic_cigarettes_JES_03"
+msgid "Mum would totally throw a fit if she knew."
+msgstr ""
+
+#. Jess (Sad)
+#. Monologue, section START
+#: act3/ACT3_attic_door_locked.txt:11
+msgctxt "ACT3_attic_door_locked_JES_01"
+msgid "Millie is locking her room?"
+msgstr ""
+
+#. Jess (Normal)
+#. Monologue, section START
+#: act3/ACT3_attic_door_pc_locked.txt:11
+msgctxt "ACT3_attic_door_pc_locked_JES_01"
+msgid "This is my moment to see what's on that USB stick..."
+msgstr ""
+
+#. Jess (Sad)
+#. Cutscene, section START
+#: act3/ACT3_attic_enter.txt:15
+msgctxt "ACT3_attic_enter_JES_01"
+msgid "Oh geez, Millie…"
+msgstr ""
+
+#. Jess (Sad)
+#. Cutscene, section START
+#: act3/ACT3_attic_enter.txt:17
+msgctxt "ACT3_attic_enter_JES_02"
+msgid "She really needs to clean."
+msgstr ""
+
+#. Jess (Normal)
+#. Cutscene, section START
+#. Voice line override, key shared with another conversation
+#: act3/ACT3_attic_pc.txt:11
+msgctxt "ACT3_attic_see_PC_JES_01"
+msgid "Here it is..."
+msgstr ""
+
+#. Jess (Sad)
+#. Cutscene, section START
+#. Voice line override, key shared with another conversation
+#: act3/ACT3_attic_pc.txt:13
+msgctxt "ACT3_attic_see_PC_JES_02"
+msgid "Getting a bit nervous now..."
+msgstr ""
+
+#. Choice option
+#. Cutscene, section START
+#: act3/ACT3_attic_pc.txt:17
+msgctxt "ACT3_attic_pc_START_option_1"
+msgid "Use USB stick"
+msgstr ""
+
+#. Choice option
+#. Cutscene, section START
+#: act3/ACT3_attic_pc.txt:19
+msgctxt "ACT3_attic_pc_START_option_2"
+msgid "Leave"
+msgstr ""
+
+#. Jess (Normal)
+#. Cutscene, section LEAVE
+#. Voice line override, key shared with another conversation
+#: act3/ACT3_attic_pc.txt:29
+msgctxt "ACT3_attic_pc_JES_02"
+msgid "I'm not sure I'm ready for this."
+msgstr ""
+
+#. Thera (Normal)
+#. Cutscene, section USB
+#. Voice line override, key shared with another conversation
+#: act3/ACT3_attic_pc.txt:45
+msgctxt "ACT3_attic_pc_THE_03"
+msgid "Hello, Mrs. Huntsley."
+msgstr ""
+
+#. Thera (Normal)
+#. Cutscene, section USB
+#. Voice line override, key shared with another conversation
+#: act3/ACT3_attic_pc.txt:47
+msgctxt "ACT3_attic_pc_THE_04"
+msgid "Please forward this to the other family members, so they're all on the same page."
+msgstr ""
+
+#. Thera (Normal)
+#. Cutscene, section USB
+#. Voice line override, key shared with another conversation
+#: act3/ACT3_attic_pc.txt:49
+msgctxt "ACT3_attic_pc_THE_05"
+msgid "Except for Jessica, of course."
+msgstr ""
+
+#. Thera (Normal)
+#. Cutscene, section USB
+#. Voice line override, key shared with another conversation
+#: act3/ACT3_attic_pc.txt:51
+msgctxt "ACT3_attic_pc_THE_06"
+msgid "For the success of this plan it is vital that everything is kept under wraps."
+msgstr ""
+
+#. Thera (Normal)
+#. Cutscene, section USB
+#. Voice line override, key shared with another conversation
+#: act3/ACT3_attic_pc.txt:53
+msgctxt "ACT3_attic_pc_THE_07"
+msgid "The instruction I would like to give is as follows:"
+msgstr ""
+
+#. Thera (Normal)
+#. Cutscene, section USB
+#. Voice line override, key shared with another conversation
+#: act3/ACT3_attic_pc.txt:55
+msgctxt "ACT3_attic_pc_THE_08"
+msgid "When the day comes, please play into Jessica's delusions."
+msgstr ""
+
+#. Thera (Normal)
+#. Cutscene, section USB
+#. Voice line override, key shared with another conversation
+#: act3/ACT3_attic_pc.txt:57
+msgctxt "ACT3_attic_pc_THE_09"
+msgid "Pretend that your grandmother is in the room with you."
+msgstr ""
+
+#. Thera (Normal)
+#. Cutscene, section USB
+#. Voice line override, key shared with another conversation
+#: act3/ACT3_attic_pc.txt:59
+msgctxt "ACT3_attic_pc_THE_10"
+msgid "The key to this is, that someone bakes the apple crumble."
+msgstr ""
+
+#. Thera (Normal)
+#. Cutscene, section USB
+#. Voice line override, key shared with another conversation
+#: act3/ACT3_attic_pc.txt:61
+msgctxt "ACT3_attic_pc_THE_11"
+msgid "I will pass this duty to Millie."
+msgstr ""
+
+#. Thera (Normal)
+#. Cutscene, section USB
+#. Voice line override, key shared with another conversation
+#: act3/ACT3_attic_pc.txt:63
+msgctxt "ACT3_attic_pc_THE_12"
+msgid "If everything goes correctly..."
+msgstr ""
+
+#. Thera (Normal)
+#. Cutscene, section USB
+#. Voice line override, key shared with another conversation
+#: act3/ACT3_attic_pc.txt:65
+msgctxt "ACT3_attic_pc_THE_13"
+msgid "Jessica should be able to face the truth."
+msgstr ""
+
+#. Thera (Normal)
+#. Cutscene, section USB
+#. Voice line override, key shared with another conversation
+#: act3/ACT3_attic_pc.txt:67
+msgctxt "ACT3_attic_pc_THE_14"
+msgid "And break the cycle."
+msgstr ""
+
+#. Jess (Sad)
+#. Cutscene, section START
+#: act3/ACT3_attic_pc_after.txt:11
+msgctxt "ACT3_attic_pc_after_JES_01"
+msgid "W-What..."
+msgstr ""
+
+#. Jess (Angry)
+#. Cutscene, section START
+#: act3/ACT3_attic_pc_after.txt:15
+msgctxt "ACT3_attic_pc_after_JES_02"
+msgid "<shake>Delusions?!"
+msgstr ""
+
+#. Jess (Angry)
+#. Cutscene, section START
+#: act3/ACT3_attic_pc_after.txt:17
+msgctxt "ACT3_attic_pc_after_JES_03"
+msgid "That is just so rude!!"
+msgstr ""
+
+#. Jess (Angry)
+#. Cutscene, section START
+#: act3/ACT3_attic_pc_after.txt:19
+msgctxt "ACT3_attic_pc_after_JES_04"
+msgid "Isn't it normal to care about your grandma?!"
+msgstr ""
+
+#. Jess (Angry)
+#. Cutscene, section START
+#: act3/ACT3_attic_pc_after.txt:21
+msgctxt "ACT3_attic_pc_after_JES_05"
+msgid "And they..."
+msgstr ""
+
+#. Jess (Sad)
+#. Cutscene, section START
+#: act3/ACT3_attic_pc_after.txt:23
+msgctxt "ACT3_attic_pc_after_JES_06"
+msgid "They lied to me..."
+msgstr ""
+
+#. Jess (Sad)
+#. Cutscene, section START
+#: act3/ACT3_attic_pc_after.txt:27
+msgctxt "ACT3_attic_pc_after_JES_07"
+msgid "<shake>W-Why would they lie to me?!"
+msgstr ""
+
+#. Jess (Sad)
+#. Cutscene, section START
+#: act3/ACT3_attic_pc_after.txt:29
+msgctxt "ACT3_attic_pc_after_JES_08"
+msgid "........."
+msgstr ""
+
+#. Jess (Angry)
+#. Cutscene, section START
+#: act3/ACT3_attic_pc_after.txt:31
+msgctxt "ACT3_attic_pc_after_JES_09"
+msgid "Dr. Goodwin lied to me too...?!"
+msgstr ""
+
+#. Jess (Angry)
+#. Cutscene, section START
+#: act3/ACT3_attic_pc_after.txt:35
+msgctxt "ACT3_attic_pc_after_JES_10"
+msgid "I need to speak to him."
+msgstr ""
+
+#. Jess (Happy)
+#. Monologue, section START
+#: act3/ACT3_attic_plushie.txt:11
+msgctxt "ACT3_attic_plushie_JES_01"
+msgid "Cute!"
+msgstr ""
+
+#. Jess (Sad)
+#. Monologue, section NEXT
+#: act3/ACT3_attic_plushie.txt:25
+msgctxt "ACT3_attic_plushie_JES_02"
+msgid "Millie has way too many of these."
+msgstr ""
+
+#. Jess (Normal)
+#. Monologue, section AFTER
+#: act3/ACT3_attic_plushie.txt:39
+msgctxt "ACT3_attic_plushie_JES_03"
+msgid "Would she notice if one went missing...?"
+msgstr ""
+
+#. Jess (Normal)
+#. Monologue, section CAN_OPEN
+#. Voice line override, key shared with another conversation
+#: act3/ACT3_attic_postit_note.txt:13 act3/ACT3_attic_security_panel.txt:29
+msgctxt "ACT3_attic_security_panel_JES_05"
+msgid "That sticker..."
+msgstr ""
+
+#. Jess (Surprised)
+#. Monologue, section CAN_OPEN
+#. Voice line override, key shared with another conversation
+#: act3/ACT3_attic_postit_note.txt:15 act3/ACT3_attic_security_panel.txt:31 act3/ACT3_attic_security_panel_note.txt:11
+msgctxt "ACT3_attic_security_panel_JES_06"
+msgid "Wyvern Sphere??"
+msgstr ""
+
+#. Jess (Sad)
+#. Monologue, section CAN_OPEN
+#. Voice line override, key shared with another conversation
+#: act3/ACT3_attic_postit_note.txt:17 act3/ACT3_attic_security_panel.txt:33
+msgctxt "ACT3_attic_security_panel_JES_08"
+msgid "I should have a look around the house."
+msgstr ""
+
+#. Jess (Surprised)
+#. Monologue, section CANT_OPEN
+#: act3/ACT3_attic_security_panel.txt:11
+msgctxt "ACT3_attic_security_panel_JES_01"
+msgid "Password locked, really?!"
+msgstr ""
+
+#. Jess (Sad)
+#. Monologue, section CANT_OPEN
+#. Voice line override, key shared with another conversation
+#: act3/ACT3_attic_security_panel.txt:13
+msgctxt "ACT3_attic_security_panel_JES_03"
+msgid "No idea what this could be..."
+msgstr ""
+
+#. Jess (Sad)
+#. Monologue, section CANT_OPEN
+#. Voice line override, key shared with another conversation
+#: act3/ACT3_attic_security_panel.txt:15 act3/ACT3_attic_security_panel_note.txt:13
+msgctxt "ACT3_attic_security_panel_JES_04"
+msgid "Maybe I'll come back later."
+msgstr ""
+
+#. Jess (Happy)
+#. Cutscene, section START
+#: act3/ACT3_attic_security_panel_unlock.txt:11
+msgctxt "ACT3_attic_security_panel_unlock_JES_01"
+msgid "<shake>AHA!!"
+msgstr ""
+
+#. Jess (Happy)
+#. Cutscene, section START
+#: act3/ACT3_attic_security_panel_unlock.txt:13
+msgctxt "ACT3_attic_security_panel_unlock_JES_02"
+msgid "That actually worked, amazing!!"
+msgstr ""
+
+#. Jess (Normal)
+#. Cutscene, section START
+#: act3/ACT3_attic_security_panel_unlock.txt:15
+msgctxt "ACT3_attic_security_panel_unlock_JES_03"
+msgid "Sorry Millie, but I need to have a look around..."
+msgstr ""
+
+#. Jess (Surprised)
+#. Cutscene, section START
+#. Voice line override, key shared with another conversation
+#: act3/ACT3_attic_see_PC.txt:15
+msgctxt "ACT3_attic_pc_JES_01"
+msgid "This is where my PC went..."
+msgstr ""
+
+#. Jess (Surprised)
+#. Cutscene, section START
+#: act3/ACT3_attic_see_cliff.txt:11
+msgctxt "ACT3_attic_see_cliff_JES_01"
+msgid "*She gasps."
+msgstr ""
+
+#. Jess (Surprised)
+#. Cutscene, section START
+#: act3/ACT3_attic_see_cliff.txt:13
+msgctxt "ACT3_attic_see_cliff_JES_02"
+msgid "That cliff is a lot closer than I realised..."
+msgstr ""
+
+#. Jess (Surprised)
+#. Monologue, section START
+#: act3/ACT3_bedhannah_bandshirt.txt:11
+msgctxt "ACT3_bedhannah_bandshirt_JES_01"
+msgid "*She gasps."
+msgstr ""
+
+#. Jess (Surprised)
+#. Monologue, section START
+#: act3/ACT3_bedhannah_bandshirt.txt:13
+msgctxt "ACT3_bedhannah_bandshirt_JES_02"
+msgid "Hannah is a Kicking Turnips fan?!"
+msgstr ""
+
+#. Jess (Happy)
+#. Monologue, section START
+#: act3/ACT3_bedhannah_cartridge.txt:11
+msgctxt "ACT3_bedhannah_cartridge_JES_01"
+msgid "<shake>Pretty Princess Battle!!"
+msgstr ""
+
+#. Jess (Happy)
+#. Monologue, section START
+#: act3/ACT3_bedhannah_cartridge.txt:13
+msgctxt "ACT3_bedhannah_cartridge_JES_02"
+msgid "Hannah doesn't like to admit it...-"
+msgstr ""
+
+#. Jess (Happy)
+#. Monologue, section START
+#: act3/ACT3_bedhannah_cartridge.txt:15
+msgctxt "ACT3_bedhannah_cartridge_JES_03"
+msgid "-...but I used to kick her butt in this!"
+msgstr ""
+
+#. Jess (Sad)
+#. Monologue, section START
+#: act3/ACT3_bedhannah_enter.txt:11
+msgctxt "ACT3_bedhannah_enter_JES_01"
+msgid "Hmm, Hannah's room has always reminded me of a prison."
+msgstr ""
+
+#. Jess (Happy)
+#. Monologue, section START
+#: act3/ACT3_bedhannah_fanart_drawing.txt:13
+msgctxt "ACT3_bedhannah_fanart_drawing_JES_01"
+msgid "Hannah drew this?!"
+msgstr ""
+
+#. Jess (Happy)
+#. Monologue, section START
+#: act3/ACT3_bedhannah_fanart_drawing.txt:15
+msgctxt "ACT3_bedhannah_fanart_drawing_JES_02"
+msgid "It's all our favourite Wyvern Sphere characters, amazing!!"
+msgstr ""
+
+#. Jess (Normal)
+#. Monologue, section START
+#: act3/ACT3_bedhannah_lock.txt:11
+msgctxt "ACT3_bedhannah_lock_JES_01"
+msgid "There must be more to find in here."
+msgstr ""
+
+#. Jess (Sad)
+#. Monologue, section START
+#: act3/ACT3_bedhannah_phone.txt:11
+msgctxt "ACT3_bedhannah_phone_JES_01"
+msgid "Huh, how many phones does Hannah have...?"
+msgstr ""
+
+#. Jess (Sad)
+#. Monologue, section START
+#: act3/ACT3_bedhannah_phone.txt:13
+msgctxt "ACT3_bedhannah_phone_JES_02"
+msgid "......"
+msgstr ""
+
+#. Jess (Sad)
+#. Monologue, section START
+#: act3/ACT3_bedhannah_phone.txt:15
+msgctxt "ACT3_bedhannah_phone_JES_03"
+msgid "The cliff...?"
+msgstr ""
+
+#. Jess (Sad)
+#. Monologue, section START
+#: act3/ACT3_bedhannah_phone.txt:17
+msgctxt "ACT3_bedhannah_phone_JES_04"
+msgid "What are they on about?"
+msgstr ""
+
+#. Jess (Happy)
+#. Monologue, section START
+#: act3/ACT3_bedhannah_phone_eduardo.txt:13
+msgctxt "ACT3_bedhannah_phone_eduardo_JES_01"
+msgid "*She laughs."
+msgstr ""
+
+#. Jess (Happy)
+#. Monologue, section START
+#: act3/ACT3_bedhannah_phone_eduardo.txt:15
+msgctxt "ACT3_bedhannah_phone_eduardo_JES_02"
+msgid "Brutal!"
+msgstr ""
+
+#. Jess (Happy)
+#. Monologue, section START
+#: act3/ACT3_bedhannah_recipe_book.txt:11
+msgctxt "ACT3_bedhannah_recipe_book_JES_01"
+msgid "Here it is!"
+msgstr ""
+
+#. Jess (Normal)
+#. Monologue, section START
+#: act3/ACT3_bedhannah_recipe_book.txt:13
+msgctxt "ACT3_bedhannah_recipe_book_JES_02"
+msgid "Mum should have all the ingredients at home..."
+msgstr ""
+
+#. Jess (Sad)
+#. Monologue, section START
+#: act3/ACT3_bedhannah_trophy_bee.txt:11
+msgctxt "ACT3_bedhannah_trophy_bee_JES_01"
+msgid "Heh."
+msgstr ""
+
+#. Jess (Sad)
+#. Monologue, section START
+#: act3/ACT3_bedhannah_trophy_bee.txt:13
+msgctxt "ACT3_bedhannah_trophy_bee_JES_02"
+msgid "They obviously gave all the kids in her class that trophy."
+msgstr ""
+
+#. Jess (Sad)
+#. Monologue, section START
+#: act3/ACT3_bedhannah_trophy_geography.txt:11
+msgctxt "ACT3_bedhannah_trophy_geography_JES_01"
+msgid "I took geography too, I didn't get a trophy for that."
+msgstr ""
+
+#. Jess (Sad)
+#. Monologue, section START
+#: act3/ACT3_bedhannah_trophy_math.txt:11
+msgctxt "ACT3_bedhannah_trophy_math_JES_01"
+msgid "Oh, wowie."
+msgstr ""
+
+#. Jess (Sad)
+#. Monologue, section START
+#: act3/ACT3_bedhannah_trophy_math.txt:13
+msgctxt "ACT3_bedhannah_trophy_math_JES_02"
+msgid "Hannah can count to 10, congratulations."
+msgstr ""
+
+#. Jess (Normal)
+#. Monologue, section START
+#: act3/ACT3_bedjess_candles.txt:13
+msgctxt "ACT3_bedjess_candles_JES_01"
+msgid "Finally I can make the birthday cake for Grandma."
+msgstr ""
+
+#. Jess (Normal)
+#. Monologue, section START
+#: act3/ACT3_bedjess_candles.txt:15
+msgctxt "ACT3_bedjess_candles_JES_02"
+msgid "There should be a recipe book somewhere."
+msgstr ""
+
+#. Jess (Angry)
+#. Cutscene, section START
+#: act3/ACT3_bedjess_confront_thera.txt:13
+msgctxt "ACT3_bedjess_confront_thera_JES_01"
+msgid "Dr. Goodwin!!"
+msgstr ""
+
+#. Thera (Happy)
+#. Cutscene, section START
+#: act3/ACT3_bedjess_confront_thera.txt:15
+msgctxt "ACT3_bedjess_confront_thera_THE_02"
+msgid "Jessica."
+msgstr ""
+
+#. Jess (Angry)
+#. Cutscene, section START
+#: act3/ACT3_bedjess_confront_thera.txt:17
+msgctxt "ACT3_bedjess_confront_thera_JES_03"
+msgid "I know EVERYTHING."
+msgstr ""
+
+#. Thera (Surprised)
+#. Cutscene, section START
+#: act3/ACT3_bedjess_confront_thera.txt:21
+msgctxt "ACT3_bedjess_confront_thera_THE_04"
+msgid "You do?"
+msgstr ""
+
+#. Jess (Angry)
+#. Cutscene, section START
+#: act3/ACT3_bedjess_confront_thera.txt:25
+msgctxt "ACT3_bedjess_confront_thera_JES_05"
+msgid "Yes."
+msgstr ""
+
+#. Jess (Angry)
+#. Cutscene, section START
+#: act3/ACT3_bedjess_confront_thera.txt:27
+msgctxt "ACT3_bedjess_confront_thera_JES_06"
+msgid "I found your voice message to my family!!"
+msgstr ""
+
+#. Thera (Sad)
+#. Cutscene, section START
+#: act3/ACT3_bedjess_confront_thera.txt:31
+msgctxt "ACT3_bedjess_confront_thera_THE_07"
+msgid "Oh."
+msgstr ""
+
+#. Jess (Angry)
+#. Cutscene, section START
+#: act3/ACT3_bedjess_confront_thera.txt:35
+msgctxt "ACT3_bedjess_confront_thera_JES_08"
+msgid "You.... you specifically instructed Millie to bake an apple crumble?!"
+msgstr ""
+
+#. Jess (Angry)
+#. Cutscene, section START
+#: act3/ACT3_bedjess_confront_thera.txt:37
+msgctxt "ACT3_bedjess_confront_thera_JES_09"
+msgid "Why?!"
+msgstr ""
+
+#. Jess (Angry)
+#. Cutscene, section START
+#: act3/ACT3_bedjess_confront_thera.txt:39
+msgctxt "ACT3_bedjess_confront_thera_JES_10"
+msgid "And what do you mean by \"delusions\"?!"
+msgstr ""
+
+#. Thera (Sad)
+#. Cutscene, section START
+#: act3/ACT3_bedjess_confront_thera.txt:43
+msgctxt "ACT3_bedjess_confront_thera_THE_11"
+msgid "*He sighs."
+msgstr ""
+
+#. Thera (Sad)
+#. Cutscene, section START
+#: act3/ACT3_bedjess_confront_thera.txt:45
+msgctxt "ACT3_bedjess_confront_thera_THE_12"
+msgid "Jessica, would you please do one last relaxation exercise with me?"
+msgstr ""
+
+#. Jess (Angry)
+#. Cutscene, section START
+#: act3/ACT3_bedjess_confront_thera.txt:49
+msgctxt "ACT3_bedjess_confront_thera_JES_13"
+msgid "Absolutely not."
+msgstr ""
+
+#. Thera (Normal)
+#. Cutscene, section START
+#: act3/ACT3_bedjess_confront_thera.txt:53
+msgctxt "ACT3_bedjess_confront_thera_THE_14"
+msgid "Aren't you curious to know the truth?"
+msgstr ""
+
+#. Jess (Sad)
+#. Cutscene, section START
+#: act3/ACT3_bedjess_confront_thera.txt:55
+msgctxt "ACT3_bedjess_confront_thera_JES_15"
+msgid "..........."
+msgstr ""
+
+#. Jess (Sad)
+#. Cutscene, section START
+#: act3/ACT3_bedjess_confront_thera.txt:57
+msgctxt "ACT3_bedjess_confront_thera_JES_16"
+msgid "I can't believe everyone kept this from me."
+msgstr ""
+
+#. Thera (Normal)
+#. Cutscene, section START
+#: act3/ACT3_bedjess_confront_thera.txt:61
+msgctxt "ACT3_bedjess_confront_thera_THE_17"
+msgid "It will all make sense, I promise."
+msgstr ""
+
+#. Jess (Sad)
+#. Cutscene, section START
+#: act3/ACT3_bedjess_confront_thera.txt:65
+msgctxt "ACT3_bedjess_confront_thera_JES_18"
+msgid "*She sighs."
+msgstr ""
+
+#. Jess (Normal)
+#. Monologue, section START
+#: act3/ACT3_bedjess_key_hannah.txt:11
+msgctxt "ACT3_bedjess_key_hannah_JES_01"
+msgid "I guess I'll take it and not question it..."
+msgstr ""
+
+#. Jess (Sad)
+#. Monologue, section START
+#: act3/ACT3_bedjess_tea_thera_cold.txt:11
+msgctxt "ACT3_bedjess_tea_thera_cold_JES_01"
+msgid "Well, now your tea is cold and you didn't drink anything."
+msgstr ""
+
+#. Thera (Normal)
+#. Monologue, section START
+#: act3/ACT3_bedjess_tea_thera_cold.txt:13
+msgctxt "ACT3_bedjess_tea_thera_cold_THE_02"
+msgid "Ah, such is life."
+msgstr ""
+
+#. Thera (Happy)
+#. Cutscene, section START
+#: act3/ACT3_bedjess_thera.txt:13
+msgctxt "ACT3_bedjess_thera_THE_01"
+msgid "Oh, I have to say I'm enjoying this \"Wyvern Sphere\" comic."
+msgstr ""
+
+#. Thera (Normal)
+#. Cutscene, section START
+#: act3/ACT3_bedjess_thera.txt:15
+msgctxt "ACT3_bedjess_thera_THE_02"
+msgid "It's very exciting that Basil has reached Ascension level 3!"
+msgstr ""
+
+#. Thera (Surprised)
+#. Cutscene, section START
+#: act3/ACT3_bedjess_thera.txt:17
+msgctxt "ACT3_bedjess_thera_THE_03"
+msgid "I do hope he'll be able to defeat Boiler with his new secret technique!"
+msgstr ""
+
+#. Jess (Normal)
+#. Cutscene, section START
+#: act3/ACT3_bedjess_thera.txt:19
+msgctxt "ACT3_bedjess_thera_JES_04"
+msgid "You know that's volume 99, right?"
+msgstr ""
+
+#. Jess (Normal)
+#. Cutscene, section START
+#: act3/ACT3_bedjess_thera.txt:21
+msgctxt "ACT3_bedjess_thera_JES_05"
+msgid "You should really start with the first one..."
+msgstr ""
+
+#. Thera (Happy)
+#. Cutscene, section AFTER
+#: act3/ACT3_bedjess_thera.txt:39
+msgctxt "ACT3_bedjess_thera_THE_06"
+msgid "How are you feeling, Jessica?"
+msgstr ""
+
+#. Jess (Sad)
+#. Cutscene, section AFTER
+#: act3/ACT3_bedjess_thera.txt:41
+msgctxt "ACT3_bedjess_thera_JES_07"
+msgid "How much is my mum paying you?"
+msgstr ""
+
+#. Thera (Surprised)
+#. Cutscene, section AFTER
+#: act3/ACT3_bedjess_thera.txt:43
+msgctxt "ACT3_bedjess_thera_THE_08"
+msgid "Oh..."
+msgstr ""
+
+#. Thera (Normal)
+#. Cutscene, section AFTER
+#: act3/ACT3_bedjess_thera.txt:45
+msgctxt "ACT3_bedjess_thera_THE_09"
+msgid "I'm not really supposed to talk about these things."
+msgstr ""
+
+#. Thera (Normal)
+#. Cutscene, section AFTER
+#: act3/ACT3_bedjess_thera.txt:47
+msgctxt "ACT3_bedjess_thera_THE_10"
+msgid "Today I'm working on a bank holiday weekend, so..."
+msgstr ""
+
+#. Thera (Happy)
+#. Cutscene, section AFTER
+#: act3/ACT3_bedjess_thera.txt:49
+msgctxt "ACT3_bedjess_thera_THE_11"
+msgid "Let's just say my renumeration is appropriate."
+msgstr ""
+
+#. Jess (Angry)
+#. Cutscene, section START
+#: act3/ACT3_bedjess_thera_car_after.txt:13
+msgctxt "ACT3_bedjess_thera_car_after_JES_01"
+msgid "They... They think that I killed her!!"
+msgstr ""
+
+#. Jess (Angry)
+#. Cutscene, section START
+#: act3/ACT3_bedjess_thera_car_after.txt:15
+msgctxt "ACT3_bedjess_thera_car_after_JES_02"
+msgid "B-but it... but it wasn't my fault!!"
+msgstr ""
+
+#. Jess (Angry)
+#. Cutscene, section START
+#: act3/ACT3_bedjess_thera_car_after.txt:17
+msgctxt "ACT3_bedjess_thera_car_after_JES_03"
+msgid "Really!"
+msgstr ""
+
+#. Jess (Angry)
+#. Cutscene, section START
+#: act3/ACT3_bedjess_thera_car_after.txt:19
+msgctxt "ACT3_bedjess_thera_car_after_JES_04"
+msgid "And then there was this bend and I-"
+msgstr ""
+
+#. Thera (Normal)
+#. Cutscene, section START
+#: act3/ACT3_bedjess_thera_car_after.txt:23
+msgctxt "ACT3_bedjess_thera_car_after_THE_05"
+msgid "Look at me."
+msgstr ""
+
+#. Thera (Normal)
+#. Cutscene, section START
+#: act3/ACT3_bedjess_thera_car_after.txt:25
+msgctxt "ACT3_bedjess_thera_car_after_THE_06"
+msgid "It's okay, just look at me, Jessica."
+msgstr ""
+
+#. Jess (Sad)
+#. Cutscene, section START
+#: act3/ACT3_bedjess_thera_car_after.txt:29
+msgctxt "ACT3_bedjess_thera_car_after_JES_07"
+msgid "......."
+msgstr ""
+
+#. Jess (Sad)
+#. Cutscene, section START
+#: act3/ACT3_bedjess_thera_car_after.txt:31
+msgctxt "ACT3_bedjess_thera_car_after_JES_08"
+msgid "Y-yes?"
+msgstr ""
+
+#. Thera (Normal)
+#. Cutscene, section START
+#: act3/ACT3_bedjess_thera_car_after.txt:35
+msgctxt "ACT3_bedjess_thera_car_after_THE_09"
+msgid "You should speak to your family."
+msgstr ""
+
+#. Jess (Sad)
+#. Cutscene, section START
+#: act3/ACT3_bedjess_thera_car_after.txt:39
+msgctxt "ACT3_bedjess_thera_car_after_JES_10"
+msgid "I'm not sure that I can..."
+msgstr ""
+
+#. Thera (Normal)
+#. Cutscene, section START
+#: act3/ACT3_bedjess_thera_car_after.txt:43
+msgctxt "ACT3_bedjess_thera_car_after_THE_11"
+msgid "You can."
+msgstr ""
+
+#. Thera (Normal)
+#. Cutscene, section START
+#: act3/ACT3_bedjess_thera_car_after.txt:45
+msgctxt "ACT3_bedjess_thera_car_after_THE_12"
+msgid "And you have to."
+msgstr ""
+
+#. Jess (Sad)
+#. Cutscene, section START
+#: act3/ACT3_bedjess_thera_car_after.txt:49
+msgctxt "ACT3_bedjess_thera_car_after_JES_13"
+msgid "*She groans."
+msgstr ""
+
+#. Jess (Sad)
+#. Cutscene, section START
+#: act3/ACT3_cutscene_thera_after_forest.txt:15
+msgctxt "ACT3_cutscene_thera_after_forest_JES_01"
+msgid "Ugh......."
+msgstr ""
+
+#. Jess (Sad)
+#. Cutscene, section START
+#: act3/ACT3_cutscene_thera_after_forest.txt:17
+msgctxt "ACT3_cutscene_thera_after_forest_JES_02"
+msgid "That was weird..."
+msgstr ""
+
+#. Thera (Normal)
+#. Cutscene, section START
+#: act3/ACT3_cutscene_thera_after_forest.txt:21
+msgctxt "ACT3_cutscene_thera_after_forest_THE_03"
+msgid "Do you feel more relaxed now?"
+msgstr ""
+
+#. Jess (Sad)
+#. Cutscene, section START
+#: act3/ACT3_cutscene_thera_after_forest.txt:25
+msgctxt "ACT3_cutscene_thera_after_forest_JES_04"
+msgid "No, the opposite."
+msgstr ""
+
+#. Thera (Sad)
+#. Cutscene, section START
+#: act3/ACT3_cutscene_thera_after_forest.txt:29
+msgctxt "ACT3_cutscene_thera_after_forest_THE_05"
+msgid "Ah, is that so? Hmm..."
+msgstr ""
+
+#. Thera (Normal)
+#. Cutscene, section START
+#: act3/ACT3_cutscene_thera_after_forest.txt:35
+msgctxt "ACT3_cutscene_thera_after_forest_THE_06"
+msgid "Oh, I found this by the way, it might be of interest to you."
+msgstr ""
+
+#. Jess (Surprised)
+#. Cutscene, section START
+#: act3/ACT3_cutscene_thera_after_forest.txt:37
+msgctxt "ACT3_cutscene_thera_after_forest_JES_07"
+msgid "Is that a key?!"
+msgstr ""
+
+#. Thera (Normal)
+#. Cutscene, section START
+#: act3/ACT3_cutscene_thera_after_forest.txt:39
+msgctxt "ACT3_cutscene_thera_after_forest_THE_08"
+msgid "For one of your sister's rooms, yes."
+msgstr ""
+
+#. Jess (Angry)
+#. Cutscene, section START
+#: act3/ACT3_cutscene_thera_after_forest.txt:43
+msgctxt "ACT3_cutscene_thera_after_forest_JES_09"
+msgid "Where do you have that from?!"
+msgstr ""
+
+#. Jess (Angry)
+#. Cutscene, section START
+#: act3/ACT3_cutscene_thera_after_forest.txt:45
+msgctxt "ACT3_cutscene_thera_after_forest_JES_10"
+msgid "You're a creepy man, do you know that?!"
+msgstr ""
+
+#. Thera (Happy)
+#. Cutscene, section START
+#: act3/ACT3_cutscene_thera_after_forest.txt:47
+msgctxt "ACT3_cutscene_thera_after_forest_THE_11"
+msgid "No need to get personal."
+msgstr ""
+
+#. Thera (Normal)
+#. Cutscene, section START
+#: act3/ACT3_cutscene_thera_after_forest.txt:49
+msgctxt "ACT3_cutscene_thera_after_forest_THE_12"
+msgid "How will you know what your family is truly thinking...-"
+msgstr ""
+
+#. Thera (Normal)
+#. Cutscene, section START
+#: act3/ACT3_cutscene_thera_after_forest.txt:51
+msgctxt "ACT3_cutscene_thera_after_forest_THE_13"
+msgid "-...if you can't see what they're hiding?"
+msgstr ""
+
+#. Jess (Sad)
+#. Cutscene, section START
+#: act3/ACT3_cutscene_thera_after_forest.txt:55
+msgctxt "ACT3_cutscene_thera_after_forest_JES_14"
+msgid "Well... I do wonder why Millie has such intense security for her room..."
+msgstr ""
+
+#. Thera (Happy)
+#. Cutscene, section START
+#: act3/ACT3_cutscene_thera_after_forest.txt:59
+msgctxt "ACT3_cutscene_thera_after_forest_THE_15"
+msgid "It's decided then."
+msgstr ""
+
+#. Thera (Happy)
+#. Cutscene, section START
+#: act3/ACT3_cutscene_thera_after_forest.txt:61
+msgctxt "ACT3_cutscene_thera_after_forest_THE_16"
+msgid "Come back to me with your reports."
+msgstr ""
+
+#. Thera (Normal)
+#. Cutscene, section START
+#: act3/ACT3_cutscene_thera_after_forest.txt:65
+msgctxt "ACT3_cutscene_thera_after_forest_THE_17"
+msgid "Also..."
+msgstr ""
+
+#. Thera (Normal)
+#. Cutscene, section START
+#: act3/ACT3_cutscene_thera_after_forest.txt:67
+msgctxt "ACT3_cutscene_thera_after_forest_THE_18"
+msgid "I think it's time... for the cake."
+msgstr ""
+
+#. Jess (Happy)
+#. Cutscene, section START
+#: act3/ACT3_cutscene_thera_after_forest.txt:71
+msgctxt "ACT3_cutscene_thera_after_forest_JES_19"
+msgid "Birthday candles!!"
+msgstr ""
+
+#. Jess (Normal)
+#. Cutscene, section START
+#: act3/ACT3_cutscene_thera_after_forest.txt:73
+msgctxt "ACT3_cutscene_thera_after_forest_JES_20"
+msgid "I've been looking everywhere for these."
+msgstr ""
+
+#. Thera (Normal)
+#. Cutscene, section START
+#: act3/ACT3_cutscene_thera_after_quiz.txt:15
+msgctxt "ACT3_cutscene_thera_after_quiz_THE_01"
+msgid "Good, thank you."
+msgstr ""
+
+#. Thera (Normal)
+#. Cutscene, section START
+#: act3/ACT3_cutscene_thera_after_quiz.txt:17
+msgctxt "ACT3_cutscene_thera_after_quiz_THE_02"
+msgid "Let's do another relaxation exercise."
+msgstr ""
+
+#. Thera (Happy)
+#. Cutscene, section START
+#: act3/ACT3_cutscene_thera_after_quiz.txt:19
+msgctxt "ACT3_cutscene_thera_after_quiz_THE_03"
+msgid "It seems to have been a helpful approach."
+msgstr ""
+
+#. Jess (Sad)
+#. Cutscene, section START
+#: act3/ACT3_cutscene_thera_after_quiz.txt:23
+msgctxt "ACT3_cutscene_thera_after_quiz_JES_04"
+msgid "*She sighs."
+msgstr ""
+
+#. Thera (Surprised)
+#. Cutscene, section CONFIDENCE
+#: act3/ACT3_cutscene_thera_after_quiz.txt:41
+msgctxt "ACT3_cutscene_thera_after_quiz_THE_05"
+msgid "Oh!"
+msgstr ""
+
+#. Thera (Happy)
+#. Cutscene, section CONFIDENCE
+#: act3/ACT3_cutscene_thera_after_quiz.txt:43
+msgctxt "ACT3_cutscene_thera_after_quiz_THE_06"
+msgid "We might have to work a bit on your confidence..."
+msgstr ""
+
+#. Thera (Normal)
+#. Cutscene, section START
+#: act3/ACT3_cutscene_thera_car.txt:13
+msgctxt "ACT3_cutscene_thera_car_THE_01"
+msgid "Relax, Jessica."
+msgstr ""
+
+#. Thera (Normal)
+#. Cutscene, section START
+#: act3/ACT3_cutscene_thera_car.txt:15
+msgctxt "ACT3_cutscene_thera_car_THE_02"
+msgid "Sometimes things have to get worse, before they can get better."
+msgstr ""
+
+#. Grandma (Normal)
+#. Monologue, section START
+#: act3/ACT3_cutscene_thera_forest.txt:11
+msgctxt "ACT3_cutscene_thera_forest_GRA_01"
+msgid "Are you listening, pumpkin?"
+msgstr ""
+
+#. Jess (Normal)
+#. Monologue, section START
+#: act3/ACT3_cutscene_thera_forest.txt:13
+msgctxt "ACT3_cutscene_thera_forest_JES_02"
+msgid "It's Grandma again..."
+msgstr ""
+
+#. Grandma (Normal)
+#. Monologue, section START
+#. Voice line override, key shared with another conversation
+#: act3/ACT3_cutscene_thera_forest_02.txt:11
+msgctxt "ACT3_cutscene_thera_forest_GRA_03"
+msgid "It's all going to come crashing down and crumble into the sea."
+msgstr ""
+
+#. Jess (Normal)
+#. Monologue, section START
+#. Voice line override, key shared with another conversation
+#: act3/ACT3_cutscene_thera_forest_03.txt:13
+msgctxt "ACT3_cutscene_thera_forest_JES_04"
+msgid "That's her car..."
+msgstr ""
+
+#. Grandma (Normal)
+#. Monologue, section START
+#. Voice line override, key shared with another conversation
+#: act3/ACT3_cutscene_thera_forest_03.txt:15
+msgctxt "ACT3_cutscene_thera_forest_GRA_05"
+msgid "She'll end up bitterly regretting it."
+msgstr ""
+
+#. Uncle (Normal)
+#. Cutscene, section START
+#: act3/ACT3_garden_uncle.txt:11
+msgctxt "ACT3_garden_uncle_UNC_01"
+msgid "After this I'll go on a beach holiday with this girl I'm seeing."
+msgstr ""
+
+#. Uncle (Happy)
+#. Cutscene, section START
+#: act3/ACT3_garden_uncle.txt:13
+msgctxt "ACT3_garden_uncle_UNC_02"
+msgid "I'm paying for everything, cause..."
+msgstr ""
+
+#. Uncle (Happy)
+#. Cutscene, section START
+#: act3/ACT3_garden_uncle.txt:15
+msgctxt "ACT3_garden_uncle_UNC_03"
+msgid "-...well, she's still studying."
+msgstr ""
+
+#. Jess (Sad)
+#. Cutscene, section START
+#: act3/ACT3_garden_uncle.txt:17
+msgctxt "ACT3_garden_uncle_JES_04"
+msgid "Isn't she a bit young?"
+msgstr ""
+
+#. Uncle (Sad)
+#. Cutscene, section START
+#: act3/ACT3_garden_uncle.txt:19
+msgctxt "ACT3_garden_uncle_UNC_05"
+msgid "Ah, age is just a number, Jess."
+msgstr ""
+
+#. Uncle (Sad)
+#. Cutscene, section AFTER
+#: act3/ACT3_garden_uncle.txt:33
+msgctxt "ACT3_garden_uncle_UNC_06"
+msgid "Chloe's very mature for her age."
+msgstr ""
+
+#. Jess (Angry)
+#. Cutscene, section START
+#: act3/ACT3_kitchen_apple_crumble.txt:13
+msgctxt "ACT3_kitchen_apple_crumble_JES_01"
+msgid "UGH!!"
+msgstr ""
+
+#. Jess (Angry)
+#. Cutscene, section START
+#: act3/ACT3_kitchen_apple_crumble.txt:17
+msgctxt "ACT3_kitchen_apple_crumble_JES_02"
+msgid "WHAT. IS. THIS?!?"
+msgstr ""
+
+#. Mom (Normal)
+#. Cutscene, section START
+#: act3/ACT3_kitchen_apple_crumble.txt:21
+msgctxt "ACT3_kitchen_apple_crumble_MOM_03"
+msgid "Millie made another apple crumble."
+msgstr ""
+
+#. Jess (Angry)
+#. Cutscene, section START
+#: act3/ACT3_kitchen_apple_crumble.txt:25
+msgctxt "ACT3_kitchen_apple_crumble_JES_04"
+msgid "How many times do I have to say it?!"
+msgstr ""
+
+#. Jess (Angry)
+#. Cutscene, section START
+#: act3/ACT3_kitchen_apple_crumble.txt:27
+msgctxt "ACT3_kitchen_apple_crumble_JES_05"
+msgid "Apple. Crumble."
+msgstr ""
+
+#. Jess (Angry)
+#. Cutscene, section START
+#: act3/ACT3_kitchen_apple_crumble.txt:29
+msgctxt "ACT3_kitchen_apple_crumble_JES_06"
+msgid "Is. NOT."
+msgstr ""
+
+#. Jess (Angry)
+#. Cutscene, section START
+#: act3/ACT3_kitchen_apple_crumble.txt:33
+msgctxt "ACT3_kitchen_apple_crumble_JES_07"
+msgid "A birthday cake!!"
+msgstr ""
+
+#. Mom (Sad)
+#. Cutscene, section START
+#: act3/ACT3_kitchen_apple_crumble.txt:37
+msgctxt "ACT3_kitchen_apple_crumble_MOM_08"
+msgid ".........."
+msgstr ""
+
+#. Jess (Angry)
+#. Cutscene, section START
+#: act3/ACT3_kitchen_apple_crumble_pickup.txt:11
+msgctxt "ACT3_kitchen_apple_crumble_pickup_JES_01"
+msgid "This needs to go."
+msgstr ""
+
+#. Jess (Angry)
+#. Cutscene, section START
+#: act3/ACT3_kitchen_apple_crumble_throw.txt:13
+msgctxt "ACT3_kitchen_apple_crumble_throw_JES_01"
+msgid "Good."
+msgstr ""
+
+#. Jess (Normal)
+#. Cutscene, section START
+#: act3/ACT3_kitchen_apple_crumble_throw.txt:15
+msgctxt "ACT3_kitchen_apple_crumble_throw_JES_02"
+msgid "Now, where was I?"
+msgstr ""
+
+#. Jess (Normal)
+#. Cutscene, section START
+#: act3/ACT3_kitchen_apple_crumble_throw.txt:17
+msgctxt "ACT3_kitchen_apple_crumble_throw_JES_03"
+msgid "Right, the beautiful birthday cake."
+msgstr ""
+
+#. Jess (Happy)
+#. Cutscene, section START
+#: act3/ACT3_kitchen_cake_place_candles.txt:11
+msgctxt "ACT3_kitchen_cake_place_candles_JES_01"
+msgid "Hehe, too bad there weren't 84 candles in the pack."
+msgstr ""
+
+#. Jess (Happy)
+#. Cutscene, section START
+#: act3/ACT3_kitchen_cake_place_candles.txt:13
+msgctxt "ACT3_kitchen_cake_place_candles_JES_02"
+msgid "But 36 will do."
+msgstr ""
+
+#. Jess (Normal)
+#. Cutscene, section START
+#: act3/ACT3_kitchen_cake_place_candles.txt:15
+msgctxt "ACT3_kitchen_cake_place_candles_JES_03"
+msgid "This is all prepped for later then."
+msgstr ""
+
+#. Jess (Normal)
+#. Cutscene, section START
+#: act3/ACT3_kitchen_cake_place_candles.txt:17
+msgctxt "ACT3_kitchen_cake_place_candles_JES_04"
+msgid "Right, so uhm, what was it again that Dr. Goodwin said...?"
+msgstr ""
+
+#. Jess (Normal)
+#. Cutscene, section START
+#: act3/ACT3_kitchen_cake_place_candles.txt:19
+msgctxt "ACT3_kitchen_cake_place_candles_JES_05"
+msgid "I should find out what's on Millie's mind..."
+msgstr ""
+
+#. Jess (Normal)
+#. Cutscene, section START
+#: act3/ACT3_kitchen_cake_place_candles.txt:21
+msgctxt "ACT3_kitchen_cake_place_candles_JES_06"
+msgid "I really want to see what she's hiding in the attic."
+msgstr ""
+
+#. Jess (Happy)
+#. Cutscene, section START
+#: act3/ACT3_kitchen_cake_place_in_oven.txt:13
+msgctxt "ACT3_kitchen_cake_place_in_oven_JES_01"
+msgid "In you go."
+msgstr ""
+
+#. Jess (Happy)
+#. Cutscene, section START
+#: act3/ACT3_kitchen_cake_place_in_oven_after.txt:13
+msgctxt "ACT3_kitchen_cake_place_in_oven_after_JES_01"
+msgid "Ah, of course."
+msgstr ""
+
+#. Jess (Happy)
+#. Cutscene, section START
+#: act3/ACT3_kitchen_cake_place_in_oven_after.txt:15
+msgctxt "ACT3_kitchen_cake_place_in_oven_after_JES_02"
+msgid "How could I forget?"
+msgstr ""
+
+#. Jess (Normal)
+#. Cutscene, section START
+#: act3/ACT3_kitchen_cake_place_in_oven_after.txt:17
+msgctxt "ACT3_kitchen_cake_place_in_oven_after_JES_03"
+msgid "The candles."
+msgstr ""
+
+#. Jess (Normal)
+#. Monologue, section START
+#: act3/ACT3_kitchen_eggs.txt:11
+msgctxt "ACT3_kitchen_eggs_JES_01"
+msgid "Got the eggs."
+msgstr ""
+
+#. Jess (Normal)
+#. Monologue, section START
+#: act3/ACT3_kitchen_flour.txt:11
+msgctxt "ACT3_kitchen_flour_JES_01"
+msgid "Flour, very good."
+msgstr ""
+
+#. Jess (Happy)
+#. Monologue, section START
+#: act3/ACT3_kitchen_golden_syrup.txt:11
+msgctxt "ACT3_kitchen_golden_syrup_JES_01"
+msgid "The most important ingredient!"
+msgstr ""
+
+#. Jess (Sad)
+#. Monologue, section START
+#: act3/ACT3_kitchen_golden_syrup.txt:13
+msgctxt "ACT3_kitchen_golden_syrup_JES_02"
+msgid "...What actually IS golden syrup?"
+msgstr ""
+
+#. Jess (Sad)
+#. Cutscene, section START
+#: act3/ACT3_kitchen_golden_syrup_after.txt:15
+msgctxt "ACT3_kitchen_golden_syrup_after_JES_01"
+msgid ".........."
+msgstr ""
+
+#. Jess (Sad)
+#. Cutscene, section START
+#: act3/ACT3_kitchen_golden_syrup_after.txt:17
+msgctxt "ACT3_kitchen_golden_syrup_after_JES_02"
+msgid "Nooo... I can't open it!!"
+msgstr ""
+
+#. Jess (Sad)
+#. Cutscene, section START
+#: act3/ACT3_kitchen_golden_syrup_after.txt:19
+msgctxt "ACT3_kitchen_golden_syrup_after_JES_03"
+msgid "What do I do now...?"
+msgstr ""
+
+#. Jess (Normal)
+#. Monologue, section START
+#: act3/ACT3_kitchen_milk.txt:11
+msgctxt "ACT3_kitchen_milk_JES_01"
+msgid "Milk, nice."
+msgstr ""
+
+#. Jess (Normal)
+#. Cutscene, section MISSING
+#: act3/ACT3_kitchen_mix.txt:23
+msgctxt "ACT3_kitchen_mix_JES_01"
+msgid "Hmmm."
+msgstr ""
+
+#. Jess (Normal)
+#. Cutscene, section MISSING
+#: act3/ACT3_kitchen_mix.txt:25
+msgctxt "ACT3_kitchen_mix_JES_02"
+msgid "This is still missing something."
+msgstr ""
+
+#. Jess (Normal)
+#. Cutscene, section ONE
+#: act3/ACT3_kitchen_mix.txt:39
+msgctxt "ACT3_kitchen_mix_JES_03"
+msgid "That's a good start."
+msgstr ""
+
+#. Jess (Normal)
+#. Cutscene, section TWO
+#: act3/ACT3_kitchen_mix.txt:53
+msgctxt "ACT3_kitchen_mix_JES_04"
+msgid "Looking great."
+msgstr ""
+
+#. Jess (Normal)
+#. Cutscene, section THREE
+#: act3/ACT3_kitchen_mix.txt:67
+msgctxt "ACT3_kitchen_mix_JES_05"
+msgid "Almost there."
+msgstr ""
+
+#. Jess (Normal)
+#. Cutscene, section FOUR
+#: act3/ACT3_kitchen_mix.txt:85
+msgctxt "ACT3_kitchen_mix_JES_06"
+msgid "Alright, the mix looks done!"
+msgstr ""
+
+#. Jess (Happy)
+#. Cutscene, section FOUR
+#: act3/ACT3_kitchen_mix.txt:87
+msgctxt "ACT3_kitchen_mix_JES_07"
+msgid "Let me open the oven first."
+msgstr ""
+
+#. Jess (Normal)
+#. Cutscene, section MISSING_ONE
+#: act3/ACT3_kitchen_mix.txt:101
+msgctxt "ACT3_kitchen_mix_JES_08"
+msgid "This doesn't seem right."
+msgstr ""
+
+#. Jess (Normal)
+#. Cutscene, section MISSING_ONE
+#: act3/ACT3_kitchen_mix.txt:103
+msgctxt "ACT3_kitchen_mix_JES_09"
+msgid "I think there's one thing missing still."
+msgstr ""
+
+#. Jess (Sad)
+#. Cutscene, section SYRUP
+#: act3/ACT3_kitchen_mix.txt:117
+msgctxt "ACT3_kitchen_mix_JES_10"
+msgid "Ugh..."
+msgstr ""
+
+#. Jess (Sad)
+#. Cutscene, section SYRUP
+#: act3/ACT3_kitchen_mix.txt:119
+msgctxt "ACT3_kitchen_mix_JES_11"
+msgid "How do I get that jar open...?"
+msgstr ""
+
+#. Jess (Sad)
+#. Cutscene, section SYRUP
+#: act3/ACT3_kitchen_mix.txt:121
+msgctxt "ACT3_kitchen_mix_JES_12"
+msgid "Maybe I need some help."
+msgstr ""
+
+#. Jess (Normal)
+#. Monologue, section START
+#: act3/ACT3_kitchen_pick_up_cake.txt:11
+msgctxt "ACT3_kitchen_pick_up_cake_JES_01"
+msgid "This baby just needs to be popped into the oven."
+msgstr ""
+
+#. Jess (Normal)
+#. Monologue, section START
+#: act3/ACT3_living_cake_lock.txt:11
+msgctxt "ACT3_living_cake_lock_JES_01"
+msgid "I need to sort out Grandma's birthday cake first."
+msgstr ""
+
+#. Jess (Angry)
+#. Monologue, section START
+#: act3/ACT3_living_goodwin_locked.txt:11
+msgctxt "ACT3_living_goodwin_locked_JES_01"
+msgid "I really need to talk to Dr. Goodwin."
+msgstr ""
+
+#. Hannah (Angry)
+#. Cutscene, section START
+#: act3/ACT3_living_hannah.txt:11
+msgctxt "ACT3_living_hannah_HAN_01"
+msgid "Ugh, it's frustrating how bad Mum is with money..."
+msgstr ""
+
+#. Jess (Normal)
+#. Cutscene, section START
+#: act3/ACT3_living_hannah.txt:13
+msgctxt "ACT3_living_hannah_JES_02"
+msgid "Millie must've inherited it."
+msgstr ""
+
+#. Jess (Angry)
+#. Cutscene, section START
+#: act3/ACT3_living_hannah.txt:15
+msgctxt "ACT3_living_hannah_JES_03"
+msgid "But of course Mum always bails her out."
+msgstr ""
+
+#. Hannah (Sad)
+#. Cutscene, section START
+#. Voice line override, key shared with another conversation
+#: act3/ACT3_living_hannah.txt:17
+msgctxt "ACT3_living_hannah_HAN_04_OCT"
+msgid "Alan isn't much help either..."
+msgstr ""
+
+#. Hannah (Sad)
+#. Cutscene, section START
+#. Voice line override, key shared with another conversation
+#: act3/ACT3_living_hannah.txt:19
+msgctxt "ACT3_living_hannah_HAN_05_OCT"
+msgid "Maybe he really should've stayed home."
+msgstr ""
+
+#. Hannah (Angry)
+#. Cutscene, section AFTER
+#. Voice line override, key shared with another conversation
+#: act3/ACT3_living_hannah.txt:33
+msgctxt "ACT3_living_hannah_HAN_04"
+msgid "Not now, Jess."
+msgstr ""
+
+#. Hannah (Angry)
+#. Cutscene, section AFTER
+#. Voice line override, key shared with another conversation
+#: act3/ACT3_living_hannah.txt:35
+msgctxt "ACT3_living_hannah_HAN_05"
+msgid "I'm writing an email."
+msgstr ""
+
+#. Millie (Happy)
+#. Cutscene, section START
+#: act3/ACT3_living_millie_portfolio.txt:15
+msgctxt "ACT3_living_millie_portfolio_MIL_01"
+msgid "Look, look!"
+msgstr ""
+
+#. Millie (Happy)
+#. Cutscene, section START
+#: act3/ACT3_living_millie_portfolio.txt:17
+msgctxt "ACT3_living_millie_portfolio_MIL_02"
+msgid "I’m almost done with my portfolio!"
+msgstr ""
+
+#. Millie (Normal)
+#. Cutscene, section START
+#: act3/ACT3_living_millie_portfolio.txt:19
+msgctxt "ACT3_living_millie_portfolio_MIL_03"
+msgid "The application deadline is in 2 days…"
+msgstr ""
+
+#. Millie (Happy)
+#. Cutscene, section START
+#: act3/ACT3_living_millie_portfolio.txt:21
+msgctxt "ACT3_living_millie_portfolio_MIL_04"
+msgid "Wanna give me some feedback??"
+msgstr ""
+
+#. Jess (Sad)
+#. Cutscene, section START
+#: act3/ACT3_living_millie_portfolio.txt:23
+msgctxt "ACT3_living_millie_portfolio_JES_05"
+msgid "Now you're into photography...?"
+msgstr ""
+
+#. Jess (Sad)
+#. Cutscene, section START
+#: act3/ACT3_living_millie_portfolio.txt:25
+msgctxt "ACT3_living_millie_portfolio_JES_06"
+msgid "Weren't you applying for an archeology course?"
+msgstr ""
+
+#. Millie (Surprised)
+#. Cutscene, section START
+#: act3/ACT3_living_millie_portfolio.txt:27
+msgctxt "ACT3_living_millie_portfolio_MIL_07"
+msgid "Yeeahh..."
+msgstr ""
+
+#. Millie (Happy)
+#. Cutscene, section START
+#: act3/ACT3_living_millie_portfolio.txt:29
+msgctxt "ACT3_living_millie_portfolio_MIL_08"
+msgid "But now I wanna become a photographer!"
+msgstr ""
+
+#. Millie (Happy)
+#. Cutscene, section START
+#: act3/ACT3_living_millie_portfolio.txt:31
+msgctxt "ACT3_living_millie_portfolio_MIL_09"
+msgid "I feel like I would really regret it if I didn't try."
+msgstr ""
+
+#. Millie (Happy)
+#. Cutscene, section START
+#: act3/ACT3_living_millie_portfolio.txt:33
+msgctxt "ACT3_living_millie_portfolio_MIL_10"
+msgid "And then I'll finally move out!"
+msgstr ""
+
+#. Jess (Sad)
+#. Cutscene, section START
+#: act3/ACT3_living_millie_portfolio.txt:35
+msgctxt "ACT3_living_millie_portfolio_JES_11"
+msgid "....."
+msgstr ""
+
+#. Jess (Normal)
+#. Cutscene, section START
+#: act3/ACT3_living_millie_portfolio.txt:37
+msgctxt "ACT3_living_millie_portfolio_JES_12"
+msgid "Uh, sure…"
+msgstr ""
+
+#. Jess (Normal)
+#. Cutscene, section START
+#: act3/ACT3_living_millie_portfolio.txt:39
+msgctxt "ACT3_living_millie_portfolio_JES_13"
+msgid "Let me have a look."
+msgstr ""
+
+#. Millie (Sad)
+#. Cutscene, section AFTER
+#: act3/ACT3_living_millie_portfolio.txt:55
+msgctxt "ACT3_living_millie_portfolio_MIL_14"
+msgid "I've worked so long on this..."
+msgstr ""
+
+#. Mom (Happy)
+#. Cutscene, section START
+#: act3/ACT3_living_mom.txt:11
+msgctxt "ACT3_living_mom_MOM_01"
+msgid "I'd love to renovate the bathroom next..."
+msgstr ""
+
+#. Mom (Sad)
+#. Cutscene, section START
+#: act3/ACT3_living_mom.txt:13
+msgctxt "ACT3_living_mom_MOM_02"
+msgid "-...but finances are a bit tight..."
+msgstr ""
+
+#. Jess (Normal)
+#. Cutscene, section START
+#: act3/ACT3_living_mom.txt:15
+msgctxt "ACT3_living_mom_JES_03"
+msgid "Oh good, that pink is hideous."
+msgstr ""
+
+#. Mom (Normal)
+#. Cutscene, section START
+#: act3/ACT3_living_mom.txt:17
+msgctxt "ACT3_living_mom_MOM_04"
+msgid "You think you could lend me 10,000 pounds?"
+msgstr ""
+
+#. Mom (Surprised)
+#. Cutscene, section START
+#: act3/ACT3_living_mom.txt:19
+msgctxt "ACT3_living_mom_MOM_05"
+msgid "There's a few paintings that I'm really close to selling."
+msgstr ""
+
+#. Jess (Angry)
+#. Cutscene, section START
+#: act3/ACT3_living_mom.txt:21
+msgctxt "ACT3_living_mom_JES_06"
+msgid "What?!?"
+msgstr ""
+
+#. Jess (Angry)
+#. Cutscene, section START
+#: act3/ACT3_living_mom.txt:23
+msgctxt "ACT3_living_mom_JES_07"
+msgid "<shake>No!!"
+msgstr ""
+
+#. Mom (Happy)
+#. Cutscene, section AFTER
+#: act3/ACT3_living_mom.txt:37
+msgctxt "ACT3_living_mom_MOM_08"
+msgid "Oh, did you apply for that job I sent you?"
+msgstr ""
+
+#. Jess (Angry)
+#. Cutscene, section AFTER
+#: act3/ACT3_living_mom.txt:39
+msgctxt "ACT3_living_mom_JES_09"
+msgid "<shake>Ughhh, Mum!!"
+msgstr ""
+
+#. Jess (Angry)
+#. Cutscene, section AFTER
+#: act3/ACT3_living_mom.txt:41
+msgctxt "ACT3_living_mom_JES_10"
+msgid "Stop bothering me with that!"
+msgstr ""
+
+#. Mom (Sad)
+#. Cutscene, section AFTER
+#: act3/ACT3_living_mom.txt:43
+msgctxt "ACT3_living_mom_MOM_11"
+msgid "I take that as a 'no'."
+msgstr ""
+
+#. Mom (Sad)
+#. Cutscene, section NEXT
+#: act3/ACT3_living_mom.txt:59
+msgctxt "ACT3_living_mom_MOM_12"
+msgid "No one in this family ever helps me."
+msgstr ""
+
+#. Jess (Normal)
+#. Monologue, section START
+#: act3/ACT3_locked_bedjess_items.txt:11
+msgctxt "ACT3_locked_bedjess_items_JES_01"
+msgid "Before I forget...-"
+msgstr ""
+
+#. Jess (Normal)
+#. Monologue, section START
+#: act3/ACT3_locked_bedjess_items.txt:13
+msgctxt "ACT3_locked_bedjess_items_JES_02"
+msgid "-...I should really grab those things that Dr. Goodwin left for me."
+msgstr ""

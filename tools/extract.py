@@ -1,0 +1,182 @@
+# /// script
+# requires-python = ">=3.11,<3.14"
+# dependencies = ["UnityPy==1.25.4", "polib==1.2.0"]
+# ///
+"""Extract Apple Crumble's English text from a local install and write
+gettext templates.
+
+    uv run tools/extract.py --game "/path/to/Apple Crumble"
+
+Output (under --out, default en/, which is git-ignored: English text is
+never committed):
+
+    raw/EnglishUI.txt                   UI source as shipped
+    raw/conversations/actN/<id>.txt     conversation sources as shipped
+    pot/ui.pot                          UI strings, msgctxt = UI key
+    pot/dialogue/actN.pot               dialogue lines and choice options,
+                                        msgctxt = lookup key
+    keys.tsv                            every key + source, for update diffs
+"""
+
+from __future__ import annotations
+
+import argparse
+import sys
+from collections import defaultdict
+from datetime import datetime, timezone
+from pathlib import Path
+
+import polib
+import UnityPy
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import acdialogue  # noqa: E402
+
+UI_ASSET = "sharedassets2.assets"
+UI_NAME = "EnglishUI"
+# Speech values the game treats as directives, never displayed (BaseDialogue).
+NOT_DISPLAYED = {"$SHOW_OPTIONS"}
+
+
+def load_conversations(data_dir: Path) -> list[tuple[str, str, str]]:
+    """Return (folder, id, text) for every conversation under Resources/Conversations/actN."""
+    ggm = UnityPy.load(str(data_dir / "globalgamemanagers"))
+    ggm_file = next(iter(ggm.files.values()))
+    externals = [e.path for e in ggm_file.externals]
+
+    wanted: dict[str, dict[int, str]] = defaultdict(dict)  # asset file -> path_id -> resource path
+    for obj in ggm.objects:
+        if obj.type.name != "ResourceManager":
+            continue
+        for path, ptr in obj.read_typetree()["m_Container"]:
+            if not path.startswith("conversations/"):
+                continue
+            asset_file = externals[ptr["m_FileID"] - 1]
+            wanted[asset_file][ptr["m_PathID"]] = path
+
+    out = []
+    for asset_file, ids in wanted.items():
+        env = UnityPy.load(str(data_dir / asset_file))
+        for obj in env.objects:
+            if obj.path_id not in ids or obj.type.name != "TextAsset":
+                continue
+            ta = obj.read()
+            folder = ids[obj.path_id].split("/")[1] if ids[obj.path_id].count("/") == 2 else ""
+            out.append((folder, ta.m_Name, _text(ta)))
+    return out
+
+
+def load_english_ui(data_dir: Path) -> str:
+    env = UnityPy.load(str(data_dir / UI_ASSET))
+    for obj in env.objects:
+        if obj.type.name == "TextAsset":
+            ta = obj.read()
+            if ta.m_Name == UI_NAME:
+                return _text(ta)
+    raise SystemExit(f"{UI_NAME} not found in {UI_ASSET}")
+
+
+def _text(ta) -> str:
+    script = ta.m_Script
+    if isinstance(script, (bytes, bytearray)):
+        return script.decode("utf-8-sig")
+    return script.encode("utf-8", "surrogateescape").decode("utf-8-sig")
+
+
+def new_pot(game_version: str) -> polib.POFile:
+    pot = polib.POFile(wrapwidth=0)
+    pot.metadata = {
+        "Project-Id-Version": f"Apple Crumble {game_version}",
+        "POT-Creation-Date": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M+0000"),
+        "MIME-Version": "1.0",
+        "Content-Type": "text/plain; charset=UTF-8",
+        "Content-Transfer-Encoding": "8bit",
+    }
+    return pot
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--game", required=True, type=Path, help="Apple Crumble install directory")
+    ap.add_argument("--out", type=Path, default=Path(__file__).resolve().parent.parent / "en")
+    args = ap.parse_args()
+
+    data_dir = args.game / "Apple Crumble_Data"
+    version = (args.game / "BundleVersion.txt").read_text().strip()
+    out: Path = args.out
+    (out / "raw" / "conversations").mkdir(parents=True, exist_ok=True)
+    (out / "pot" / "dialogue").mkdir(parents=True, exist_ok=True)
+    keys_tsv = ["kind\tkey\tsource\ttext"]
+
+    # --- UI ---
+    ui_text = load_english_ui(data_dir)
+    (out / "raw" / f"{UI_NAME}.txt").write_text(ui_text, encoding="utf-8")
+    ui_pot = new_pot(version)
+    for key, value in acdialogue.parse_ui(ui_text):
+        ui_pot.append(polib.POEntry(msgctxt=key, msgid=value, msgstr=""))
+        keys_tsv.append(f"ui\t{key}\t{UI_NAME}\t{value}")
+    ui_pot.save(str(out / "pot" / "ui.pot"))
+
+    # --- Dialogue ---
+    conversations = load_conversations(data_dir)
+    skipped = []
+    pots: dict[str, polib.POFile] = {}
+    seen: dict[str, polib.POEntry] = {}
+    n_lines = n_options = n_dupes = 0
+    conflicts = []
+
+    for folder, conv_id, text in sorted(conversations):
+        if not folder:  # root of Conversations/: test, camera and trailer files
+            skipped.append(conv_id)
+            continue
+        (out / "raw" / "conversations" / folder).mkdir(exist_ok=True)
+        (out / "raw" / "conversations" / folder / f"{conv_id}.txt").write_text(text, encoding="utf-8")
+
+        conv = acdialogue.parse(conv_id, text)
+        pot = pots.setdefault(folder, new_pot(version))
+        for e in conv.entries:
+            if e.text in NOT_DISPLAYED:
+                continue
+            ref = f"{folder}/{conv_id}.txt:{e.source_line}"
+            if e.key in seen:
+                prev = seen[e.key]
+                if prev.msgid != e.text:
+                    conflicts.append(f"{e.key}: {prev.msgid!r} vs {e.text!r} ({ref})")
+                prev.occurrences.append((ref, ""))
+                n_dupes += 1
+                continue
+            comments = [f"{conv.type}, section {e.section}"]
+            if e.kind == "line":
+                comments.insert(0, f"{e.speaker} ({e.emotion})")
+                if e.text.startswith("_"):
+                    comments.append("Inner monologue (leading '_')")
+                if e.voice_override:
+                    comments.append("Voice line override, key shared with another conversation")
+                n_lines += 1
+            else:
+                comments.insert(0, "Choice option")
+                n_options += 1
+            entry = polib.POEntry(
+                msgctxt=e.key, msgid=e.text, msgstr="",
+                comment="\n".join(comments), occurrences=[(ref, "")],
+            )
+            pot.append(entry)
+            seen[e.key] = entry
+            keys_tsv.append(f"{e.kind}\t{e.key}\t{folder}/{conv_id}\t{e.text}")
+
+    for folder, pot in pots.items():
+        pot.save(str(out / "pot" / "dialogue" / f"{folder}.pot"))
+    (out / "keys.tsv").write_text("\n".join(keys_tsv) + "\n", encoding="utf-8")
+
+    print(f"Game version {version}")
+    print(f"UI: {len(ui_pot)} strings")
+    print(f"Dialogue: {len(conversations) - len(skipped)} conversations, "
+          f"{n_lines} lines, {n_options} options, {n_dupes} duplicate keys merged")
+    print(f"Skipped (test/trailer): {', '.join(skipped)}")
+    for c in conflicts:
+        print(f"WARNING key conflict: {c}")
+    print(f"Written to {out}")
+
+
+if __name__ == "__main__":
+    main()
