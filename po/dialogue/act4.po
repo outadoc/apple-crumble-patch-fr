@@ -183,7 +183,7 @@ msgstr "À fixer ce pommier."
 #: act4/ACT4_forest_mom.txt:55
 msgctxt "ACT4_forest_mom_JES_11"
 msgid "'These are my last thoughts.'"
-msgstr "’Ce sont mes dernières pensées.’"
+msgstr "« Ce sont mes dernières pensées. »"
 
 #. Jess (Sad)
 #. Cutscene, section START
