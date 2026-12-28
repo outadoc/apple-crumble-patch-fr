@@ -24,7 +24,7 @@ import polib
 ROOT = Path(__file__).resolve().parent.parent
 LANGUAGE_NAME = "Français"
 
-# Characters the game fonts lack (see LOCALIZATION_PLAN.md, Findings > Fonts).
+# Characters the game fonts lack (see PLAN.md, Findings > Fonts).
 FORBIDDEN = {
     "œ": "write 'oe'",
     "Œ": "write 'OE'",

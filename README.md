@@ -10,6 +10,8 @@ BepInEx 5 plugin that adds French to Apple Crumble, using the game's own
 - `tools/` — extraction and build scripts (run with [uv](https://docs.astral.sh/uv/)).
 - `en/` — English text extracted from your own install. Git-ignored.
 - `fr/` — game CSVs generated from `po/`. Git-ignored.
+- `package/` — files shipped in the release zip (player README, changelog,
+  icon). `dist/` holds the built zips (git-ignored).
 - `PLAN.md` — the localization plan: findings about the game, decisions,
   progress.
 
@@ -48,6 +50,9 @@ uv run tools/build.py
 
 # 5. Build the plugin and copy it with fr/ into the game's BepInEx/plugins
 cd src && dotnet build -c Release -p:Deploy=true -p:GameDir="$GAME"
+
+# 6. Release zip (Thunderstore layout) -> dist/
+python3 tools/package.py
 ```
 
 After a game update, keep the old `en/keys.tsv`, re-extract, and run

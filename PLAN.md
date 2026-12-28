@@ -126,8 +126,11 @@ BepInEx/plugins/AppleCrumbleFR/
       Done: BepInEx 5.4.23.6 linux_x64, `executable_name="Apple Crumble"`
       in `run_bepinex.sh`. Log shows "Detected Unity version:
       v6000.3.6f1" and "Chainloader startup complete".
-- [ ] Check whether Apple Crumble has a Thunderstore community. If not,
+- [x] Check whether Apple Crumble has a Thunderstore community. If not,
       ask Thunderstore to add one, and publish on GitHub/Nexus meanwhile.
+      Checked 2026-12-28: **no community** (none of the 409 in the
+      Thunderstore API matches). Next: request one (Thunderstore Discord),
+      ship on GitHub Releases first.
 - [x] Test plugin (`src/`, build with `mise exec dotnet@8.0.428 --
       dotnet build -c Release -p:Deploy=true` in `src/`):
   - [x] add a dummy `Français` language;
@@ -220,7 +223,8 @@ All in `tools/`, run with `uv run` (see README).
       (U+00A0 non-breaking space before `: ; ! ?` and inside « », never
       U+202F; ’ apostrophe; write `oe`/`OE` instead of `œ`/`Œ`, which
       the fonts lack).
-- [ ] Build step lint: reject `œ Œ Ÿ`, U+202F and 1-character lines.
+- [x] Build step lint: reject `œ Œ Ÿ`, U+202F and 1-character lines
+      (done in `tools/build.py`, step 1).
 - [ ] Check length in fixed-width UI (buttons, settings rows, journal).
 - [ ] In-game images with text (post-its, polaroids, signs, title):
       no `Localizable*` image components are used, so list the textures
@@ -243,13 +247,17 @@ All in `tools/`, run with `uv run` (see README).
 - [ ] GitHub repo: plugin source, `.po` files, build scripts. No game
       files.
 - [ ] GitHub Actions: build DLL → generate CSVs → zip Thunderstore package.
-- [ ] `manifest.json`: name, version (semver), website_url, description,
-      dependency on the game community's `BepInExPack` package.
-- [ ] README:
-  - install instructions for native Linux, Proton
-    (`WINEDLLOVERRIDES="winhttp=n,b" %command%`) and Windows;
-  - credit Happy Broccoli Games;
-  - "unofficial fan translation" disclaimer.
+      Blocker: the plugin references game DLLs that can't be committed.
+      Options: stub/publicized reference assemblies, or build locally and
+      only upload in CI.
+- [x] Package: `tools/package.py` → `dist/AppleCrumbleFR-<version>.zip`
+      (version from `Plugin.Version`, generated `manifest.json`, files from
+      `package/`). Left: `icon.png` (256x256), `website_url` (once the repo
+      is public), the BepInExPack dependency string (placeholder until a
+      community exists).
+- [x] Player README (`package/README.md`):
+  install for native Linux, Proton and Windows, credit to Happy Broccoli
+  Games, "unofficial fan translation" disclaimer.
 - [ ] Contact the developer. The language system is already in the game,
       so they might ship the translation officially.
 
