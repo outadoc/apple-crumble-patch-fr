@@ -1,6 +1,6 @@
 # Everything specific to this translation. To translate the game into
 # another language, fork the repo, edit this file, empty po/ and run the
-# workflow in README.md. The plugin code and tools read their settings from
+# workflow in CONTRIBUTING.md. The plugin code and tools read their settings from
 # here; nothing else should need to change.
 #
 # Read by tools/*.py (tomllib) and by src/AppleCrumbleFR.csproj (regex on

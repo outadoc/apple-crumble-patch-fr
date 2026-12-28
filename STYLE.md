@@ -2,7 +2,7 @@
 
 Conventions used in `po/`. Follow them when translating new or changed
 strings so the translation stays consistent. The technical rules that
-`tools/build.py` enforces are in README, "Translation rules for French".
+`tools/build.py` enforces are in CONTRIBUTING.md, "Translation rules for French".
 
 ## Tone
 

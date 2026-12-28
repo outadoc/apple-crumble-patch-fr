@@ -25,8 +25,8 @@ import aclanguage as lang
 
 ROOT = Path(__file__).resolve().parent.parent
 
-# Characters the game fonts lack (see PLAN.md, Findings > Fonts; recheck
-# with tools/scan_fonts.py for another language).
+# Characters the game fonts lack, found with tools/scan_fonts.py (recheck
+# for another language). PixelifySans is ASCII only: see ASCII_ONLY_MARK.
 FORBIDDEN = {
     "œ": "write 'oe'",
     "Œ": "write 'OE'",
